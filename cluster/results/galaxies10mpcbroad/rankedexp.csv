@@ -1,0 +1,721 @@
+﻿rank,target,total_overlap_exposure_ks,kind,catalogue,catalogue_id,ra_deg,dec_deg,distance_mpc,radius_arcmin,archive_status,csc_status,center_status,n_observations,n_center_observations,longest_observation_ks,longest_center_observation_ks,n_csc_sources,n_csc_observations,n_both,webchaser_query_status,n_webchaser_csc_matches
+1,MESSIER031,2912.42,galaxy,Karachentsev et al. 2013 (UNGC),MESSIER031,10.6854051274,41.2691652077,0.77,3.0,ok,ok,ok,220,213,76.15,76.15,183,185,185,ok,185
+2,MESSIER033,1793.79,galaxy,Karachentsev et al. 2013 (UNGC),MESSIER033,23.4616567029,30.6602776598,0.85,3.0,ok,ok,ok,51,37,110.23,97.85,38,40,40,ok,40
+3,NGC5128,1781.1,galaxy,Karachentsev et al. 2013 (UNGC),NGC5128,201.370404643,-43.016666327,3.75,3.0,ok,ok,ok,72,72,107.24,107.24,250,46,46,ok,46
+4,MESSIER081,1668.69,galaxy,Karachentsev et al. 2013 (UNGC),MESSIER081,148.8895859301,69.066671687,3.63,3.0,ok,ok,ok,62,54,100.43,100.43,124,41,41,ok,41
+5,MESSIER082,1475.07,galaxy,Karachentsev et al. 2013 (UNGC),MESSIER082,148.9745862471,69.6825050153,3.53,3.0,ok,ok,ok,57,57,118.61,118.61,124,47,47,ok,47
+6,NGC5194,1254.67,galaxy,Karachentsev et al. 2013 (UNGC),NGC5194,202.4695835397,47.2344446676,8.4,3.0,ok,ok,ok,27,26,189.85,189.85,200,26,26,ok,26
+7,NGC5195,1253.85,galaxy,Karachentsev et al. 2013 (UNGC),NGC5195,202.4945835475,47.2680557761,7.66,3.0,ok,ok,ok,26,24,189.85,189.85,68,25,25,ok,25
+8,MESSIER101,1211.91,galaxy,Karachentsev et al. 2013 (UNGC),MESSIER101,210.8033353968,54.350554896,7.38,3.0,ok,ok,ok,33,32,98.38,98.38,109,32,32,ok,32
+9,KDG065,1138.64,galaxy,Karachentsev et al. 2013 (UNGC),KDG065,151.3933264765,-7.7491618008,9.7,3.0,ok,ok,ok,11,3,184.21,184.21,13,11,11,ok,11
+9,NGC3115,1138.64,galaxy,Karachentsev et al. 2013 (UNGC),NGC3115,151.3083264795,-7.7186062398,9.68,3.0,ok,ok,ok,11,11,184.21,184.21,213,11,11,ok,11
+11,KKSG18,1101.66,galaxy,Karachentsev et al. 2013 (UNGC),KKSG18,151.4233264611,-7.9813840249,9.7,3.0,ok,ok,ok,10,5,184.21,184.21,0,0,0,ok,0
+12,CIRCINUS,1096.9,galaxy,Karachentsev et al. 2013 (UNGC),CIRCINUS,213.2887305527,-65.3391675876,4.2,3.0,ok,ok,ok,30,30,152.36,152.36,106,11,11,ok,11
+13,HolmIX,996.17,galaxy,Karachentsev et al. 2013 (UNGC),HolmIX,149.3850026987,69.0430605461,3.61,3.0,ok,ok,ok,33,20,100.43,100.43,23,14,14,ok,14
+14,NGC5236,840.06,galaxy,Karachentsev et al. 2013 (UNGC),NGC5236,204.250406815,-29.8677777435,4.92,3.0,ok,ok,ok,14,14,150.06,150.06,219,14,14,ok,14
+15,BK3N,808.14,galaxy,Karachentsev et al. 2013 (UNGC),BK3N,148.4520857847,68.969171713,4.02,3.0,ok,ok,ok,34,28,78.05,78.05,19,22,22,ok,22
+16,MESSIER032,727.03,galaxy,Karachentsev et al. 2013 (UNGC),MESSIER032,10.6754052006,40.8663874289,0.49,3.0,ok,ok,ok,52,30,113.02,113.02,23,19,19,ok,19
+17,UGC07636,650.59,galaxy,Karachentsev et al. 2013 (UNGC),UGC07636,187.5041611149,7.9294462287,5.2,3.0,ok,ok,ok,17,10,159.31,159.31,49,14,14,ok,14
+18,LMC,611.63,galaxy,Karachentsev et al. 2013 (UNGC),LMC,80.8941694453,-69.756106053,0.05,3.0,ok,ok,ok,27,16,51.37,44.59,5,7,7,ok,7
+19,NGC1313,577.15,galaxy,Karachentsev et al. 2013 (UNGC),NGC1313,49.5641729745,-66.4974974321,4.07,3.0,ok,ok,ok,29,27,50.09,50.09,24,11,11,ok,11
+20,NGC4945,541.66,galaxy,Karachentsev et al. 2013 (UNGC),NGC4945,196.3587366023,-49.4711102426,3.8,3.0,ok,ok,ok,9,8,128.76,128.76,84,6,6,ok,6
+21,NGC0253,451.49,galaxy,Karachentsev et al. 2013 (UNGC),NGC0253,11.8929131077,-25.2922235566,3.94,3.0,ok,ok,ok,18,18,151.59,151.59,118,16,16,ok,16
+22,NGC4485,417.42,galaxy,Karachentsev et al. 2013 (UNGC),NGC4485,187.6299988194,41.7000017714,5.8,3.0,ok,ok,ok,15,15,39.63,39.63,31,14,14,ok,14
+22,NGC4490,417.42,galaxy,Karachentsev et al. 2013 (UNGC),NGC4490,187.6516654764,41.6436128804,5.8,3.0,ok,ok,ok,15,15,39.63,39.63,61,14,14,ok,14
+24,IC0010,409.99,galaxy,Karachentsev et al. 2013 (UNGC),IC0010,5.1020673239,59.2916646405,0.66,3.0,ok,ok,ok,13,12,134.34,43.57,56,12,12,ok,12
+25,SMC,386.0,galaxy,Karachentsev et al. 2013 (UNGC),SMC,13.15834622,-72.8002789808,0.06,3.0,ok,ok,ok,9,5,49.32,48.43,9,5,5,ok,5
+26,NGC4258,355.9,galaxy,Karachentsev et al. 2013 (UNGC),NGC4258,184.7395831693,47.3038909513,7.83,3.0,ok,ok,ok,7,7,149.26,149.26,40,4,4,ok,4
+27,A0952+69,347.69,galaxy,Karachentsev et al. 2013 (UNGC),A0952+69,149.3708361384,69.2722272136,3.87,3.0,ok,ok,ok,15,8,100.43,15.93,3,5,5,ok,5
+28,NGC0628,322.18,galaxy,Karachentsev et al. 2013 (UNGC),NGC0628,24.1720752538,15.786666624,7.31,3.0,ok,ok,ok,15,14,46.36,46.36,67,13,13,ok,13
+29,NGC6946,290.2,galaxy,Karachentsev et al. 2013 (UNGC),NGC6946,308.7129077178,60.1541607725,5.89,3.0,ok,ok,ok,11,11,58.29,58.29,99,9,9,ok,9
+30,NGC0891,289.49,galaxy,Karachentsev et al. 2013 (UNGC),NGC0891,35.6366548686,42.346667833,9.77,3.0,ok,ok,ok,9,9,118.88,118.88,86,5,5,ok,5
+31,SexA,286.83,galaxy,Karachentsev et al. 2013 (UNGC),SexA,152.7533266638,-4.6927729997,1.32,3.0,ok,ok,ok,16,16,29.56,29.56,20,1,1,ok,1
+32,IC0342,284.63,galaxy,Karachentsev et al. 2013 (UNGC),IC0342,56.703730837,68.095836566,3.28,3.0,ok,ok,ok,10,8,57.8,57.8,34,8,8,ok,8
+33,NGC0300,279.31,galaxy,Karachentsev et al. 2013 (UNGC),NGC0300,13.7229149165,-37.6825011443,2.15,3.0,ok,ok,ok,8,6,64.24,64.24,34,8,8,ok,8
+34,NGC4627,276.2,galaxy,Karachentsev et al. 2013 (UNGC),NGC4627,190.4987474056,32.5736125893,7.3,3.0,ok,ok,ok,12,12,59.21,59.21,35,1,1,ok,1
+34,NGC4631,276.2,galaxy,Karachentsev et al. 2013 (UNGC),NGC4631,190.5333307348,32.5413903636,7.38,3.0,ok,ok,ok,12,12,59.21,59.21,39,1,1,ok,1
+36,ClumpI,268.75,galaxy,Karachentsev et al. 2013 (UNGC),ClumpI,149.3383358687,68.7152827711,3.6,3.0,ok,ok,ok,12,2,39.55,14.76,0,0,0,ok,0
+37,ESO121-020,241.25,galaxy,Karachentsev et al. 2013 (UNGC),ESO121-020,93.9770803581,-57.7263831991,6.05,3.0,ok,ok,ok,12,12,35.6,35.6,29,12,12,ok,12
+37,LV J0616-5745,241.25,galaxy,Karachentsev et al. 2013 (UNGC),LV J0616-5745,94.0383303536,-57.7652720857,6.0,3.0,ok,ok,ok,12,12,35.6,35.6,28,12,12,ok,12
+39,NGC7793,229.9,galaxy,Karachentsev et al. 2013 (UNGC),NGC7793,359.4558304905,-32.5900025802,3.91,3.0,ok,ok,ok,6,6,58.84,58.84,38,6,6,ok,6
+40,NGC2403,220.28,galaxy,Karachentsev et al. 2013 (UNGC),NGC2403,114.2141602214,65.5994505226,3.18,3.0,ok,ok,ok,6,5,49.93,49.93,57,6,6,ok,6
+41,ESO495-021,216.41,galaxy,Karachentsev et al. 2013 (UNGC),ESO495-021,129.063326217,-26.4094385594,7.96,3.0,ok,ok,ok,3,3,159.07,159.07,46,3,3,ok,3
+42,NGC1637,211.7,galaxy,Karachentsev et al. 2013 (UNGC),NGC1637,70.3674938505,-2.8580511984,9.29,3.0,ok,ok,ok,7,7,38.55,38.55,40,4,4,ok,4
+43,KKSG32,194.16,galaxy,Karachentsev et al. 2013 (UNGC),KKSG32,189.9791590824,-11.746665135,9.3,3.0,ok,ok,ok,4,2,88.97,84.91,17,3,3,ok,3
+43,NGC4594,194.16,galaxy,Karachentsev et al. 2013 (UNGC),NGC4594,189.9962424289,-11.6230540257,9.3,3.0,ok,ok,ok,4,4,88.97,88.97,213,3,3,ok,3
+43,SUCD1,194.16,galaxy,Karachentsev et al. 2013 (UNGC),SUCD1,190.0129090907,-11.6677762496,9.3,3.0,ok,ok,ok,4,3,88.97,88.97,125,3,3,ok,3
+46,NGC1291,194.09,galaxy,Karachentsev et al. 2013 (UNGC),NGC1291,49.3274984555,-41.1080530105,8.8,3.0,ok,ok,ok,4,4,69.07,69.07,65,3,3,ok,3
+47,NGC5253,191.52,galaxy,Karachentsev et al. 2013 (UNGC),NGC5253,204.9824898937,-31.6400000433,3.56,3.0,ok,ok,ok,3,3,68.25,68.25,30,3,3,ok,3
+48,HIPASS J1441-62,179.15,galaxy,Karachentsev et al. 2013 (UNGC),HIPASS J1441-62,220.4278989443,-62.7672238827,6.02,3.0,ok,ok,ok,5,4,91.95,91.95,4,4,4,ok,4
+49,Maffei1,177.42,galaxy,Karachentsev et al. 2013 (UNGC),Maffei1,39.1479002566,59.6550015295,3.01,3.0,ok,ok,ok,9,9,55.04,55.04,132,9,9,ok,9
+50,Sculptor,175.23,galaxy,Karachentsev et al. 2013 (UNGC),Sculptor,15.0391643047,-33.7091676735,0.09,3.0,ok,ok,ok,22,22,49.53,49.53,29,22,22,ok,22
+51,NGC4861,168.23,galaxy,Karachentsev et al. 2013 (UNGC),NGC4861,194.7583311443,34.860278814,7.3,3.0,ok,ok,ok,5,5,58.46,58.46,24,5,5,ok,5
+52,NGC5477,165.67,galaxy,Karachentsev et al. 2013 (UNGC),NGC5477,211.3879187546,54.4608326122,7.7,3.0,ok,ok,ok,5,4,77.35,77.35,2,1,1,ok,1
+53,HIPASS J0607-34,150.24,galaxy,Karachentsev et al. 2013 (UNGC),HIPASS J0607-34,91.8320785694,-34.2044388387,7.4,3.0,ok,ok,ok,2,0,124.59,0,0,0,0,ok,0
+54,NGC4214,141.5,galaxy,Karachentsev et al. 2013 (UNGC),NGC4214,183.9120811542,36.3275021448,2.94,3.0,ok,ok,ok,4,4,59.28,59.28,45,4,4,ok,4
+55,NGC0404,137.43,galaxy,Karachentsev et al. 2013 (UNGC),NGC0404,17.3620726363,35.7174992369,3.05,3.0,ok,ok,ok,4,4,98.26,98.26,25,3,3,ok,3
+56,NGC5204,133.06,galaxy,Karachentsev et al. 2013 (UNGC),NGC5204,202.4016701855,58.4177780082,4.66,3.0,ok,ok,ok,15,15,46.23,46.23,17,15,15,ok,15
+57,VCC0841,132.75,galaxy,Karachentsev et al. 2013 (UNGC),VCC0841,186.4458285149,14.9519463357,7.9,3.0,ok,ok,ok,7,3,39.59,19.85,1,3,3,ok,3
+58,HolmII,128.29,galaxy,Karachentsev et al. 2013 (UNGC),HolmII,124.7666633795,70.7141726491,3.39,3.0,ok,ok,ok,5,3,96.96,96.96,4,3,3,ok,3
+59,DDO068,118.86,galaxy,Karachentsev et al. 2013 (UNGC),DDO068,149.1904122058,28.8250050023,9.8,3.0,ok,ok,ok,5,5,49.46,49.46,23,5,5,ok,5
+60,NGC4559,118.41,galaxy,Karachentsev et al. 2013 (UNGC),NGC4559,188.9904134134,27.9597238551,8.1,3.0,ok,ok,ok,8,8,23.83,23.83,13,3,3,ok,3
+61,NGC2366,117.24,galaxy,Karachentsev et al. 2013 (UNGC),NGC2366,112.2274929836,69.205283851,3.19,3.0,ok,ok,ok,5,5,30.44,30.44,0,0,0,ok,0
+62,NGC4395,115.7,galaxy,Karachentsev et al. 2013 (UNGC),NGC4395,186.4574974693,33.5461130012,4.61,3.0,ok,ok,ok,6,5,32.71,28.23,17,5,5,ok,5
+63,LV J1228+4358,112.67,galaxy,Karachentsev et al. 2013 (UNGC),LV J1228+4358,187.1870825683,43.971668483,4.07,3.0,ok,ok,ok,4,4,59.39,59.39,1,1,1,ok,1
+63,NGC4449,112.67,galaxy,Karachentsev et al. 2013 (UNGC),NGC4449,187.0466659213,44.094446275,4.21,3.0,ok,ok,ok,4,4,59.39,59.39,41,3,3,ok,3
+65,DDO187,110.43,galaxy,Karachentsev et al. 2013 (UNGC),DDO187,213.9854128578,23.0552767838,2.2,3.0,ok,ok,ok,5,4,81.14,81.14,4,5,5,ok,5
+66,IC5332,107.38,galaxy,Karachentsev et al. 2013 (UNGC),IC5332,353.6145807734,-36.1016697935,7.8,3.0,ok,ok,ok,2,2,55.24,55.24,35,2,2,ok,2
+67,NGC6744,107.26,galaxy,Karachentsev et al. 2013 (UNGC),NGC6744,287.4412421012,-63.8577838091,8.3,3.0,ok,ok,ok,3,3,52.79,52.79,57,3,3,ok,3
+67,[KK2000] 71,107.26,galaxy,Karachentsev et al. 2013 (UNGC),[KK2000] 71,287.183325388,-63.7313949167,8.3,3.0,ok,ok,ok,3,1,52.79,5.01,2,2,2,ok,2
+69,NGC1569,106.81,galaxy,Karachentsev et al. 2013 (UNGC),NGC1569,67.7045675248,64.8480597111,3.06,3.0,ok,ok,ok,2,2,96.78,96.78,33,2,2,ok,2
+70,UGC07639,106.17,galaxy,Karachentsev et al. 2013 (UNGC),UGC07639,187.4708333189,47.5300017876,7.14,3.0,ok,ok,ok,7,2,27.03,9.96,0,0,0,ok,0
+71,NGC2903,103.51,galaxy,Karachentsev et al. 2013 (UNGC),NGC2903,143.0399947801,21.500560899,8.87,3.0,ok,ok,ok,2,1,93.55,93.55,71,1,1,ok,1
+72,Willman1,101.44,galaxy,Karachentsev et al. 2013 (UNGC),Willman1,162.3374992062,51.0500040858,0.04,3.0,ok,ok,ok,1,1,101.44,101.44,22,1,1,ok,1
+73,NGC3109,100.49,galaxy,Karachentsev et al. 2013 (UNGC),NGC3109,150.7799918753,-26.1599950954,1.32,3.0,ok,ok,ok,6,6,27.72,27.72,0,0,0,ok,0
+74,VCC0169,95.51,galaxy,Karachentsev et al. 2013 (UNGC),VCC0169,183.984161273,9.6491688043,9.4,3.0,ok,ok,ok,6,1,28.01,27.14,0,0,0,ok,0
+75,NGC0205,89.47,galaxy,Karachentsev et al. 2013 (UNGC),NGC0205,10.0937383978,41.686387369,0.82,3.0,ok,ok,ok,3,3,40.54,40.54,16,3,3,ok,3
+76,WLM,85.54,galaxy,Karachentsev et al. 2013 (UNGC),WLM,0.4920785071,-15.4611135913,0.97,3.0,ok,ok,ok,7,7,15.57,15.57,0,0,0,ok,0
+77,KDG090,82.22,galaxy,Karachentsev et al. 2013 (UNGC),KDG090,183.7412477996,36.2188910506,2.86,3.0,ok,ok,ok,3,2,28.59,28.59,6,3,3,ok,3
+78,NGC4736,74.02,galaxy,Karachentsev et al. 2013 (UNGC),NGC4736,192.7229154985,41.1194456927,4.66,3.0,ok,ok,ok,3,3,47.37,47.37,58,3,3,ok,3
+79,NGC0055,68.93,galaxy,Karachentsev et al. 2013 (UNGC),NGC0055,3.7854149435,-39.2202799351,2.13,3.0,ok,ok,ok,2,2,59.36,59.36,21,2,2,ok,2
+80,KK35,68.53,galaxy,Karachentsev et al. 2013 (UNGC),KK35,56.3024809299,67.8638920854,3.16,3.0,ok,ok,ok,4,1,44.39,12.05,0,0,0,ok,0
+81,NGC4625,67.94,galaxy,Karachentsev et al. 2013 (UNGC),NGC4625,190.4695821464,41.2738903701,7.9,3.0,ok,ok,ok,4,3,54.85,54.85,17,4,4,ok,4
+82,NGC5408,67.01,galaxy,Karachentsev et al. 2013 (UNGC),NGC5408,210.8395716499,-41.3763895523,4.81,3.0,ok,ok,ok,9,9,11.05,11.05,12,9,9,ok,9
+83,NGC0045,65.06,galaxy,Karachentsev et al. 2013 (UNGC),NGC0045,3.516246068,-23.1822244062,9.2,3.0,ok,ok,ok,3,3,34.41,34.41,15,3,3,ok,3
+84,GARLAND,63.21,galaxy,Karachentsev et al. 2013 (UNGC),GARLAND,150.9250028764,68.6933382288,3.82,3.0,ok,ok,ok,2,2,53.43,53.43,22,1,1,ok,1
+84,NGC3077,63.21,galaxy,Karachentsev et al. 2013 (UNGC),NGC3077,150.8375028766,68.7338937899,3.82,3.0,ok,ok,ok,2,2,53.43,53.43,26,2,2,ok,2
+86,NGC5206,62.32,galaxy,Karachentsev et al. 2013 (UNGC),NGC5206,203.4329035203,-48.1511109901,3.47,3.0,ok,ok,ok,2,2,32.64,32.64,0,0,0,ok,0
+87,NGC0855,60.46,galaxy,Karachentsev et al. 2013 (UNGC),NGC0855,33.5154071294,27.8772231669,9.73,3.0,ok,ok,ok,2,2,58.73,58.73,16,2,2,ok,2
+88,NGC0625,60.3,galaxy,Karachentsev et al. 2013 (UNGC),NGC0625,23.7708323373,-41.4363889741,3.89,3.0,ok,ok,ok,1,1,60.3,60.3,18,1,1,ok,1
+89,Sag dSph,59.48,galaxy,Karachentsev et al. 2013 (UNGC),Sag dSph,283.7629096346,-30.4783393038,0.02,3.0,ok,ok,ok,2,2,29.75,29.75,24,1,1,ok,1
+90,NGC3556,59.36,galaxy,Karachentsev et al. 2013 (UNGC),NGC3556,167.8791674433,55.673892521,9.9,3.0,ok,ok,ok,1,1,59.36,59.36,53,1,1,ok,1
+91,DDO154,59.29,galaxy,Karachentsev et al. 2013 (UNGC),DDO154,193.5216633647,27.1486122764,4.04,3.0,ok,ok,ok,1,1,59.29,59.29,17,1,1,ok,1
+92,KDG229,58.31,galaxy,Karachentsev et al. 2013 (UNGC),KDG229,208.4233374981,60.0511107031,8.0,3.0,ok,ok,ok,1,0,58.31,0,0,0,0,ok,0
+93,LV J1203+3257,57.55,galaxy,Karachentsev et al. 2013 (UNGC),LV J1203+3257,180.7954139117,32.9561135619,7.55,3.0,ok,ok,ok,5,0,16.72,0,0,0,0,ok,0
+94,DDO161,57.38,galaxy,Karachentsev et al. 2013 (UNGC),DDO161,195.8199917536,-17.4230546305,7.3,3.0,ok,ok,ok,6,6,10.13,10.13,2,1,1,ok,1
+95,NGC1705,56.94,galaxy,Karachentsev et al. 2013 (UNGC),NGC1705,73.557082336,-53.3613843027,5.11,3.0,ok,ok,ok,1,1,56.94,56.94,16,1,1,ok,1
+96,NGC7090,56.71,galaxy,Karachentsev et al. 2013 (UNGC),NGC7090,324.1191645165,-54.5572275102,6.7,3.0,ok,ok,ok,2,2,30.63,30.63,21,2,2,ok,2
+97,NGC4248,55.44,galaxy,Karachentsev et al. 2013 (UNGC),NGC4248,184.4579165144,47.4091687571,7.4,3.0,ok,ok,ok,4,4,20.94,20.94,3,2,2,ok,2
+98,MB1,55.04,galaxy,Karachentsev et al. 2013 (UNGC),MB1,38.8983170219,59.3797237261,3.0,3.0,ok,ok,ok,1,0,55.04,0,0,0,0,ok,0
+99,NGC5068,54.11,galaxy,Karachentsev et al. 2013 (UNGC),NGC5068,199.7304079759,-21.0391661534,5.45,3.0,ok,ok,ok,2,2,47.44,47.44,19,2,2,ok,2
+100,NGC3344,53.68,galaxy,Karachentsev et al. 2013 (UNGC),NGC3344,160.8758290143,24.9236153104,6.85,3.0,ok,ok,ok,3,3,47.44,47.44,28,3,3,ok,3
+101,NGC2683,51.68,galaxy,Karachentsev et al. 2013 (UNGC),NGC2683,133.1704115845,33.4172279832,7.73,3.0,ok,ok,ok,3,3,38.53,38.53,24,3,3,ok,3
+102,NGC3621,50.65,galaxy,Karachentsev et al. 2013 (UNGC),NGC3621,169.5670737623,-32.8116631797,6.7,3.0,ok,ok,ok,3,3,21.19,21.19,5,1,1,ok,1
+103,NGC4136,49.99,galaxy,Karachentsev et al. 2013 (UNGC),NGC4136,182.3237468774,29.9275023016,7.9,3.0,ok,ok,ok,3,3,19.71,19.71,19,2,2,ok,2
+104,HIZSS003,49.41,galaxy,Karachentsev et al. 2013 (UNGC),HIZSS003,105.1220770457,-4.2083273375,1.67,3.0,ok,ok,ok,1,0,49.41,0,0,0,0,ok,0
+105,LeoT,49.39,galaxy,Karachentsev et al. 2013 (UNGC),LeoT,143.7224945469,17.0513941975,0.42,3.0,ok,ok,ok,1,1,49.39,49.39,21,1,1,ok,1
+106,IC1613,49.32,galaxy,Karachentsev et al. 2013 (UNGC),IC1613,16.1991600815,2.133332448,0.73,3.0,ok,ok,ok,1,1,49.32,49.32,13,1,1,ok,1
+107,KK27,49.25,galaxy,Karachentsev et al. 2013 (UNGC),KK27,50.2625061288,-66.3197195874,3.98,3.0,ok,ok,ok,3,1,27.59,19.9,0,0,0,ok,0
+108,NGC4244,49.21,galaxy,Karachentsev et al. 2013 (UNGC),NGC4244,184.3745813983,37.8075020988,4.49,3.0,ok,ok,ok,1,1,49.21,49.21,24,1,1,ok,1
+109,NGC1800,46.15,galaxy,Karachentsev et al. 2013 (UNGC),NGC1800,76.6070793047,-31.9541618747,8.0,3.0,ok,ok,ok,1,1,46.15,46.15,14,1,1,ok,1
+110,IC4710,45.93,galaxy,Karachentsev et al. 2013 (UNGC),IC4710,277.15832269,-66.9822280219,7.94,3.0,ok,ok,ok,2,2,30.68,30.68,15,2,2,ok,2
+111,NGC5102,43.88,galaxy,Karachentsev et al. 2013 (UNGC),NGC5102,200.4908224646,-36.6297217894,3.4,3.0,ok,ok,ok,2,2,34.21,34.21,18,1,1,ok,1
+112,NGC0024,43.22,galaxy,Karachentsev et al. 2013 (UNGC),NGC0024,2.4849962608,-24.9633356191,9.9,3.0,ok,ok,ok,1,1,43.22,43.22,21,1,1,ok,1
+113,NGC3738,42.06,galaxy,Karachentsev et al. 2013 (UNGC),NGC3738,173.9525009782,54.5227808739,4.9,3.0,ok,ok,ok,3,2,22.79,22.79,3,1,1,ok,1
+114,IC3583,40.84,galaxy,Karachentsev et al. 2013 (UNGC),IC3583,189.1812450198,13.2594460578,7.6,3.0,ok,ok,ok,2,1,39.15,1.69,4,2,2,ok,2
+115,DDO088,39.64,galaxy,Karachentsev et al. 2013 (UNGC),DDO088,161.8429114246,14.0702819023,7.73,3.0,ok,ok,ok,1,0,39.64,0,1,1,1,ok,1
+116,DDO046,38.76,galaxy,Karachentsev et al. 2013 (UNGC),DDO046,115.3574937089,40.1125060778,6.85,3.0,ok,ok,ok,2,0,28.81,0,0,0,0,ok,0
+117,Draco,36.49,galaxy,Karachentsev et al. 2013 (UNGC),Draco,260.005832472,57.9094394392,0.08,3.0,ok,ok,ok,2,2,24.5,24.5,7,2,2,ok,2
+118,NGC2283,35.4,galaxy,Karachentsev et al. 2013 (UNGC),NGC2283,101.4695774256,-18.2102718577,10.0,3.0,ok,ok,ok,2,2,25.57,25.57,8,1,1,ok,1
+119,KK134,34.98,galaxy,Karachentsev et al. 2013 (UNGC),KK134,184.8908332074,47.451668714,7.8,3.0,ok,ok,ok,2,1,20.94,20.94,2,1,1,ok,1
+120,NGC3239,34.62,galaxy,Karachentsev et al. 2013 (UNGC),NGC3239,156.2704115543,17.1636156497,7.9,3.0,ok,ok,ok,4,4,12.9,12.9,11,2,2,ok,2
+121,GR34,33.96,galaxy,Karachentsev et al. 2013 (UNGC),GR34,185.5316619313,15.7991686498,8.9,3.0,ok,ok,ok,3,1,14.92,11.09,0,0,0,ok,0
+122,ESO409-015,32.15,galaxy,Karachentsev et al. 2013 (UNGC),ESO409-015,1.3824966219,-28.0980579492,7.7,3.0,ok,ok,ok,1,1,32.15,32.15,4,1,1,ok,1
+123,NGC2787,32.0,galaxy,Karachentsev et al. 2013 (UNGC),NGC2787,139.8275004666,69.2033388307,7.48,3.0,ok,ok,ok,2,2,30.85,30.85,27,1,1,ok,1
+124,NGC5474,31.52,galaxy,Karachentsev et al. 2013 (UNGC),NGC5474,211.2587518462,53.663054848,7.2,3.0,ok,ok,ok,2,2,29.79,29.79,22,2,2,ok,2
+125,LeoI,31.4,galaxy,Karachentsev et al. 2013 (UNGC),LeoI,152.1120777803,12.3080603753,0.25,3.0,ok,ok,ok,2,2,18.99,18.99,9,2,2,ok,2
+126,ESO115-021,30.96,galaxy,Karachentsev et al. 2013 (UNGC),ESO115-021,39.437504388,-61.3411095519,4.99,3.0,ok,ok,ok,1,0,30.96,0,0,0,0,ok,0
+127,DDO053,30.57,galaxy,Karachentsev et al. 2013 (UNGC),DDO053,128.527080292,66.1791725656,3.56,3.0,ok,ok,ok,2,2,25.86,25.86,9,1,1,ok,1
+128,NGC5055,30.42,galaxy,Karachentsev et al. 2013 (UNGC),NGC5055,198.9554157578,42.0291672618,8.99,3.0,ok,ok,ok,2,2,28.0,28.0,63,2,2,ok,2
+129,KDG061,29.51,galaxy,Karachentsev et al. 2013 (UNGC),KDG061,149.2612524618,68.5916716647,3.6,3.0,ok,ok,ok,2,0,14.76,0,0,0,0,ok,0
+130,NGC6822,28.11,galaxy,Karachentsev et al. 2013 (UNGC),NGC6822,296.2404103523,-14.8030616313,0.5,3.0,ok,ok,ok,1,1,28.11,28.11,9,1,1,ok,1
+131,NGC4826,27.76,galaxy,Karachentsev et al. 2013 (UNGC),NGC4826,194.1841626829,21.6847233184,4.37,3.0,ok,ok,ok,2,2,25.96,25.96,35,2,2,ok,2
+132,UGC07242,27.52,galaxy,Karachentsev et al. 2013 (UNGC),UGC07242,183.5308397693,66.0922244048,5.42,3.0,ok,ok,ok,2,2,17.56,17.56,0,0,0,ok,0
+133,UGCA281,26.88,galaxy,Karachentsev et al. 2013 (UNGC),UGCA281,186.5666668375,48.4919463235,5.68,3.0,ok,ok,ok,2,2,23.77,23.77,1,1,1,ok,1
+134,HolmI,25.92,galaxy,Karachentsev et al. 2013 (UNGC),HolmI,145.1345860435,71.1863941229,3.84,3.0,ok,ok,ok,1,1,25.92,25.92,11,1,1,ok,1
+134,KDG052,25.92,galaxy,Karachentsev et al. 2013 (UNGC),KDG052,125.9833304701,71.0294504027,3.55,3.0,ok,ok,ok,1,1,25.92,25.92,9,1,1,ok,1
+134,[CKT2009]d0939+71,25.92,galaxy,Karachentsev et al. 2013 (UNGC),[CKT2009]d0939+71,144.8162526895,71.3116719177,3.63,3.0,ok,ok,ok,1,1,25.92,25.92,2,1,1,ok,1
+137,IC0559,25.31,galaxy,Karachentsev et al. 2013 (UNGC),IC0559,146.1829108453,9.6152829544,9.4,3.0,ok,ok,ok,3,3,9.94,9.94,1,1,1,ok,1
+138,Dw1,25.29,galaxy,Karachentsev et al. 2013 (UNGC),Dw1,44.2337341457,58.9116687116,2.8,3.0,ok,ok,ok,1,1,25.29,25.29,11,1,1,ok,1
+138,Dw2,25.29,galaxy,Karachentsev et al. 2013 (UNGC),Dw2,43.5354007365,59.0052797528,3.0,3.0,ok,ok,ok,1,0,25.29,0,0,0,0,ok,0
+138,MB3,25.29,galaxy,Karachentsev et al. 2013 (UNGC),MB3,43.9316508134,58.8616686814,3.0,3.0,ok,ok,ok,1,1,25.29,25.29,4,1,1,ok,1
+141,NGC4190,24.95,galaxy,Karachentsev et al. 2013 (UNGC),NGC4190,183.4358311878,36.6333355253,2.82,3.0,ok,ok,ok,1,1,24.95,24.95,6,1,1,ok,1
+142,And IV,24.94,galaxy,Karachentsev et al. 2013 (UNGC),And IV,10.6254052537,40.5758318681,6.31,3.0,ok,ok,ok,15,5,5.06,5.06,0,0,0,ok,0
+143,UGC05423,24.93,galaxy,Karachentsev et al. 2013 (UNGC),UGC05423,151.377503845,70.3644493113,8.71,3.0,ok,ok,ok,1,1,24.93,24.93,11,1,1,ok,1
+144,Maffei2,24.69,galaxy,Karachentsev et al. 2013 (UNGC),Maffei2,40.4770670073,59.6030572211,2.8,3.0,ok,ok,ok,2,2,12.6,12.6,29,2,2,ok,2
+145,NGC4656,24.46,galaxy,Karachentsev et al. 2013 (UNGC),NGC4656,190.9899973553,32.1702792054,5.4,3.0,ok,ok,ok,1,1,24.46,24.46,0,0,0,ok,0
+146,DDO165,24.12,galaxy,Karachentsev et al. 2013 (UNGC),DDO165,196.6116749862,67.7041675086,4.57,3.0,ok,ok,ok,2,2,13.54,13.54,11,2,2,ok,2
+147,IC4247,22.87,galaxy,Karachentsev et al. 2013 (UNGC),IC4247,201.6849900826,-30.3624996936,4.97,3.0,ok,ok,ok,3,2,11.93,11.93,0,0,0,ok,0
+148,KKH67,22.68,galaxy,Karachentsev et al. 2013 (UNGC),KKH67,170.764578944,21.3269478266,10.0,3.0,ok,ok,ok,1,1,22.68,22.68,1,1,1,ok,1
+149,NGC0672,21.82,galaxy,Karachentsev et al. 2013 (UNGC),NGC0672,26.9716571531,27.4336113654,7.2,3.0,ok,ok,ok,4,3,9.96,9.96,1,1,1,ok,1
+150,DDO120,21.68,galaxy,Karachentsev et al. 2013 (UNGC),DDO120,185.3124995418,45.811390894,7.06,3.0,ok,ok,ok,1,1,21.68,21.68,0,0,0,ok,0
+151,IC2574,21.28,galaxy,Karachentsev et al. 2013 (UNGC),IC2574,157.0933373563,68.4161155911,4.02,3.0,ok,ok,ok,2,2,11.24,11.24,8,1,1,ok,1
+152,DDO167,19.8,galaxy,Karachentsev et al. 2013 (UNGC),DDO167,198.3449999663,46.3197228817,4.19,3.0,ok,ok,ok,1,1,19.8,19.8,7,1,1,ok,1
+153,UMin,19.78,galaxy,Karachentsev et al. 2013 (UNGC),UMin,227.2970903191,67.2144420965,0.06,3.0,ok,ok,ok,1,1,19.78,19.78,13,1,1,ok,1
+154,IC1727,19.67,galaxy,Karachentsev et al. 2013 (UNGC),IC1727,26.8754071667,27.3311113552,7.2,3.0,ok,ok,ok,3,3,9.96,9.96,2,1,1,ok,1
+155,KK196,19.52,galaxy,Karachentsev et al. 2013 (UNGC),KK196,200.4462375629,-45.0633328958,3.98,3.0,ok,ok,ok,1,1,19.52,19.52,9,1,1,ok,1
+156,NGC5238,16.87,galaxy,Karachentsev et al. 2013 (UNGC),NGC5238,203.6779179774,51.6138889839,4.51,3.0,ok,ok,ok,1,1,16.87,16.87,0,0,0,ok,0
+157,VCC1725,15.57,galaxy,Karachentsev et al. 2013 (UNGC),VCC1725,189.4216611886,8.5591682555,8.5,3.0,ok,ok,ok,2,1,9.94,9.94,0,0,0,ok,0
+158,UGC00685,15.4,galaxy,Karachentsev et al. 2013 (UNGC),UGC00685,16.8429085004,16.6838880712,4.51,3.0,ok,ok,ok,1,1,15.4,15.4,0,0,0,ok,0
+159,NGC2915,15.35,galaxy,Karachentsev et al. 2013 (UNGC),NGC2915,141.547898709,-76.6263834718,3.78,3.0,ok,ok,ok,1,1,15.35,15.35,10,1,1,ok,1
+160,NGC6503,15.21,galaxy,Karachentsev et al. 2013 (UNGC),NGC6503,267.3650013352,70.1447168165,5.27,3.0,ok,ok,ok,2,2,13.19,13.19,16,2,2,ok,2
+161,ApplesI,15.03,galaxy,Karachentsev et al. 2013 (UNGC),ApplesI,348.763748162,-42.5394480009,8.32,3.0,ok,ok,ok,2,2,9.95,9.95,0,0,0,ok,0
+162,DDO082,14.08,galaxy,Karachentsev et al. 2013 (UNGC),DDO082,157.6458387723,70.6194488846,4.0,3.0,ok,ok,ok,2,1,13.0,1.08,1,1,1,ok,1
+163,NGC4618,13.09,galaxy,Karachentsev et al. 2013 (UNGC),NGC4618,190.3866654555,41.1508348231,7.9,3.0,ok,ok,ok,3,2,9.31,9.31,12,2,2,ok,2
+164,NGC0925,12.22,galaxy,Karachentsev et al. 2013 (UNGC),NGC0925,36.8166563622,33.5780568445,9.29,3.0,ok,ok,ok,2,2,9.98,9.98,14,2,2,ok,2
+164,d0226+3325,12.22,galaxy,Karachentsev et al. 2013 (UNGC),d0226+3325,36.7199897167,33.4269457233,9.3,3.0,ok,ok,ok,2,1,9.98,2.24,0,0,0,ok,0
+166,NGC1156,11.71,galaxy,Karachentsev et al. 2013 (UNGC),NGC1156,44.9266576193,25.237502114,7.8,3.0,ok,ok,ok,2,2,9.78,9.78,7,2,2,ok,2
+166,NGC2337,11.71,galaxy,Karachentsev et al. 2013 (UNGC),NGC2337,107.5566595769,44.4569504772,7.87,3.0,ok,ok,ok,2,2,9.78,9.78,2,1,1,ok,1
+168,NGC5229,11.6,galaxy,Karachentsev et al. 2013 (UNGC),NGC5229,203.5120837017,47.9152778904,8.0,3.0,ok,ok,ok,1,1,11.6,11.6,2,1,1,ok,1
+169,NGC3274,11.31,galaxy,Karachentsev et al. 2013 (UNGC),NGC3274,158.0712458325,27.6686155204,7.98,3.0,ok,ok,ok,2,2,9.58,9.58,3,1,1,ok,1
+170,NGC4236,11.01,galaxy,Karachentsev et al. 2013 (UNGC),NGC4236,184.1804255159,69.4655576736,4.45,3.0,ok,ok,ok,1,1,11.01,11.01,4,1,1,ok,1
+171,KK65,10.94,galaxy,Karachentsev et al. 2013 (UNGC),KK65,115.6299936722,16.5611171884,8.02,3.0,ok,ok,ok,1,1,10.94,10.94,0,0,0,ok,0
+172,ESO321-014,10.44,galaxy,Karachentsev et al. 2013 (UNGC),ESO321-014,183.4566558386,-38.231386699,3.18,3.0,ok,ok,ok,1,1,10.44,10.44,0,0,0,ok,0
+173,UGC06456,10.25,galaxy,Karachentsev et al. 2013 (UNGC),UGC06456,172.0025199699,78.9913921612,4.35,3.0,ok,ok,ok,1,1,10.25,10.25,0,0,0,ok,0
+174,ESO273-014,10.17,galaxy,Karachentsev et al. 2013 (UNGC),ESO273-014,224.6262373641,-47.6986131952,9.9,3.0,ok,ok,ok,1,1,10.17,10.17,2,1,1,ok,1
+175,NGC4460,10.08,galaxy,Karachentsev et al. 2013 (UNGC),NGC4460,187.1908327456,44.8644462604,9.59,3.0,ok,ok,ok,1,1,10.08,10.08,7,1,1,ok,1
+176,MCG +09-16-010,10.04,galaxy,Karachentsev et al. 2013 (UNGC),MCG +09-16-010,140.8208304095,51.9730610072,7.35,3.0,ok,ok,ok,1,0,10.04,0,0,0,0,ok,0
+176,NGC5585,10.04,galaxy,Karachentsev et al. 2013 (UNGC),NGC5585,214.9512527514,56.7302766829,5.7,3.0,ok,ok,ok,2,2,5.31,5.31,10,2,2,ok,2
+178,NGC0247,10.0,galaxy,Karachentsev et al. 2013 (UNGC),NGC0247,11.7845792191,-20.7600013455,3.65,3.0,ok,ok,ok,2,2,5.01,5.01,14,2,2,ok,2
+179,A0554+07,9.96,galaxy,Karachentsev et al. 2013 (UNGC),A0554+07,89.4029099656,7.4919499456,5.5,3.0,ok,ok,ok,1,1,9.96,9.96,0,0,0,ok,0
+179,ESO320-014,9.96,galaxy,Karachentsev et al. 2013 (UNGC),ESO320-014,174.4724893469,-39.2205525071,6.08,3.0,ok,ok,ok,1,1,9.96,9.96,0,0,0,ok,0
+179,KKSG29,9.96,galaxy,Karachentsev et al. 2013 (UNGC),KKSG29,189.3087425524,-10.4974983997,7.7,3.0,ok,ok,ok,1,1,9.96,9.96,5,1,1,ok,1
+179,NGC7713,9.96,galaxy,Karachentsev et al. 2013 (UNGC),NGC7713,354.0624977212,-37.9388919749,7.8,3.0,ok,ok,ok,1,1,9.96,9.96,0,0,0,ok,0
+179,UGC05086,9.96,galaxy,Karachentsev et al. 2013 (UNGC),UGC05086,143.2037447841,21.4650053351,8.9,3.0,ok,ok,ok,1,1,9.96,9.96,0,0,0,ok,0
+179,UGC05797,9.96,galaxy,Karachentsev et al. 2013 (UNGC),UGC05797,159.8549937685,1.718615388,7.0,3.0,ok,ok,ok,1,1,9.96,9.96,0,0,0,ok,0
+185,IC4316,9.94,galaxy,Karachentsev et al. 2013 (UNGC),IC4316,205.075406951,-28.8944444976,4.41,3.0,ok,ok,ok,1,1,9.94,9.94,4,1,1,ok,1
+185,NGC4242,9.94,galaxy,Karachentsev et al. 2013 (UNGC),NGC4242,184.3758328015,45.6194465431,7.9,3.0,ok,ok,ok,1,1,9.94,9.94,8,1,1,ok,1
+185,UGC7678,9.94,galaxy,Karachentsev et al. 2013 (UNGC),UGC7678,188.001665165,39.8319461781,6.9,3.0,ok,ok,ok,1,1,9.94,9.94,5,1,1,ok,1
+188,ESO501-023,9.93,galaxy,Karachentsev et al. 2013 (UNGC),ESO501-023,158.8466583491,-24.7541623144,7.0,3.0,ok,ok,ok,1,1,9.93,9.93,7,1,1,ok,1
+189,ESO364-029,9.83,galaxy,Karachentsev et al. 2013 (UNGC),ESO364-029,91.4391618613,-33.0816610771,7.59,3.0,ok,ok,ok,1,1,9.83,9.83,6,1,1,ok,1
+189,KK49,9.83,galaxy,Karachentsev et al. 2013 (UNGC),KK49,85.4229099587,6.6816719751,5.15,3.0,ok,ok,ok,1,1,9.83,9.83,2,1,1,ok,1
+191,NGC2976,9.82,galaxy,Karachentsev et al. 2013 (UNGC),NGC2976,146.8150016301,67.9136162522,3.56,3.0,ok,ok,ok,1,1,9.82,9.82,11,1,1,ok,1
+192,ClumpIII,9.78,galaxy,Karachentsev et al. 2013 (UNGC),ClumpIII,150.1683360278,68.6602827204,3.6,3.0,ok,ok,ok,1,1,9.78,9.78,1,1,1,ok,1
+192,DDO226,9.78,galaxy,Karachentsev et al. 2013 (UNGC),DDO226,10.7658293871,-22.2502792285,4.92,3.0,ok,ok,ok,1,1,9.78,9.78,0,0,0,ok,0
+192,PGC170257,9.78,galaxy,Karachentsev et al. 2013 (UNGC),PGC170257,202.3374912856,-21.1791664295,6.5,3.0,ok,ok,ok,1,1,9.78,9.78,0,0,0,ok,0
+192,UGC03698,9.78,galaxy,Karachentsev et al. 2013 (UNGC),UGC03698,107.328326222,44.3800060298,7.24,3.0,ok,ok,ok,1,1,9.78,9.78,0,0,0,ok,0
+192,UGC08215,9.78,galaxy,Karachentsev et al. 2013 (UNGC),UGC08215,197.0150000617,46.8280563551,4.55,3.0,ok,ok,ok,1,0,9.78,0,0,0,0,ok,0
+192,[CKT2009]d0959+68,9.78,galaxy,Karachentsev et al. 2013 (UNGC),[CKT2009]d0959+68,149.8879192975,68.6569494043,3.6,3.0,ok,ok,ok,1,1,9.78,9.78,0,0,0,ok,0
+198,NGC4605,9.67,galaxy,Karachentsev et al. 2013 (UNGC),NGC4605,190.0012545225,61.6080570849,5.47,3.0,ok,ok,ok,1,1,9.67,9.67,11,1,1,ok,1
+199,KKR25,9.2,galaxy,Karachentsev et al. 2013 (UNGC),KKR25,243.4483335749,54.3711072963,1.86,3.0,ok,ok,ok,2,1,4.6,4.6,3,1,1,ok,1
+200,MRK0036,7.96,galaxy,Karachentsev et al. 2013 (UNGC),MRK0036,166.2437462971,29.1394482142,8.02,3.0,ok,ok,ok,1,1,7.96,7.96,0,0,0,ok,0
+200,VCC0114,7.96,galaxy,Karachentsev et al. 2013 (UNGC),VCC0114,183.64666087,5.6772243933,8.2,3.0,ok,ok,ok,1,1,7.96,7.96,3,1,1,ok,1
+202,ESO486-021,7.45,galaxy,Karachentsev et al. 2013 (UNGC),ESO486-021,75.8320787803,-25.4230508146,10.0,3.0,ok,ok,ok,1,1,7.45,7.45,0,0,0,ok,0
+203,KK227,5.39,galaxy,Karachentsev et al. 2013 (UNGC),KK227,209.042082112,40.3033328598,10.0,3.0,ok,ok,ok,1,1,5.39,5.39,3,1,1,ok,1
+204,VCC2037,5.28,galaxy,Karachentsev et al. 2013 (UNGC),VCC2037,191.5637447048,10.2033347017,7.4,3.0,ok,ok,ok,1,0,5.28,0,0,0,0,ok,0
+205,IC3077,5.11,galaxy,Karachentsev et al. 2013 (UNGC),IC3077,183.9845784367,14.4330576931,9.1,3.0,ok,ok,ok,1,1,5.11,5.11,0,0,0,ok,0
+206,CGCG 262-028,5.07,galaxy,Karachentsev et al. 2013 (UNGC),CGCG 262-028,116.8837439435,51.1913949623,7.1,3.0,ok,ok,ok,1,1,5.07,5.07,2,1,1,ok,1
+207,NGC4700,5.04,galaxy,Karachentsev et al. 2013 (UNGC),NGC4700,192.2816591068,-11.4113875948,7.3,3.0,ok,ok,ok,1,1,5.04,5.04,2,1,1,ok,1
+208,UGCA292,5.01,galaxy,Karachentsev et al. 2013 (UNGC),UGCA292,189.6666640861,32.7666682304,3.61,3.0,ok,ok,ok,1,1,5.01,5.01,2,1,1,ok,1
+209,[KK2000] 58,4.89,galaxy,Karachentsev et al. 2013 (UNGC),[KK2000] 58,206.5033225051,-36.3288890935,3.6,3.0,ok,ok,ok,1,0,4.89,0,0,0,0,ok,0
+210,NGC4517,4.31,galaxy,Karachentsev et al. 2013 (UNGC),NGC4517,188.1895769839,0.1150017146,9.7,3.0,ok,ok,ok,1,1,4.31,4.31,6,1,1,ok,1
+211,IC3591,4.03,galaxy,Karachentsev et al. 2013 (UNGC),IC3591,189.2624943511,6.9266682717,9.8,3.0,ok,ok,ok,1,0,4.03,0,0,0,0,ok,0
+212,And XXIII,3.11,galaxy,Karachentsev et al. 2013 (UNGC),And XXIII,22.340822103,38.718888652,0.73,3.0,ok,ok,ok,1,1,3.11,3.11,0,0,0,ok,0
+213,UGC04483,3.09,galaxy,Karachentsev et al. 2013 (UNGC),UGC04483,129.2624978223,69.7752836575,3.21,3.0,ok,ok,ok,1,1,3.09,3.09,1,1,1,ok,1
+214,LV J1205+2813,2.15,galaxy,Karachentsev et al. 2013 (UNGC),LV J1205+2813,181.392496639,28.2322246149,6.74,3.0,ok,ok,ok,1,0,2.15,0,0,0,0,ok,0
+215,KK251,2.08,galaxy,Karachentsev et al. 2013 (UNGC),KK251,307.633324559,60.35360519,5.89,3.0,ok,ok,ok,1,1,2.08,2.08,0,0,0,ok,0
+215,UGC11583,2.08,galaxy,Karachentsev et al. 2013 (UNGC),UGC11583,307.5637412299,60.440271855,5.89,3.0,ok,ok,ok,1,1,2.08,2.08,2,1,1,ok,1
+217,NGC4204,1.98,galaxy,Karachentsev et al. 2013 (UNGC),NGC4204,183.8099957818,20.658613266,8.0,3.0,ok,ok,ok,1,1,1.98,1.98,4,1,1,ok,1
+218,LV J1052+3628,1.93,galaxy,Karachentsev et al. 2013 (UNGC),LV J1052+3628,163.0229136686,36.4766706983,9.2,3.0,ok,ok,ok,1,1,1.93,1.93,0,0,0,ok,0
+218,LV J1052+3639,1.93,galaxy,Karachentsev et al. 2013 (UNGC),LV J1052+3639,163.1699970328,36.66500402,9.2,3.0,ok,ok,ok,1,1,1.93,1.93,2,1,1,ok,1
+218,NGC3432,1.93,galaxy,Karachentsev et al. 2013 (UNGC),NGC3432,163.1295803584,36.6188929121,9.2,3.0,ok,ok,ok,1,1,1.93,1.93,3,1,1,ok,1
+218,NGC7640,1.93,galaxy,Karachentsev et al. 2013 (UNGC),NGC7640,350.5274892846,40.8455521525,7.9,3.0,ok,ok,ok,1,1,1.93,1.93,2,1,1,ok,1
+218,UGC05983,1.93,galaxy,Karachentsev et al. 2013 (UNGC),UGC05983,163.0729136856,36.593337361,9.2,3.0,ok,ok,ok,1,1,1.93,1.93,1,1,1,ok,1
+223,KK69,1.73,galaxy,Karachentsev et al. 2013 (UNGC),KK69,133.2112449392,33.7977835374,7.7,3.0,ok,ok,ok,1,0,1.73,0,0,0,0,ok,0
+224,NGC5264,1.1,galaxy,Karachentsev et al. 2013 (UNGC),NGC5264,205.4041568088,-29.913888977,4.53,3.0,ok,ok,ok,1,1,1.1,1.1,1,1,1,ok,1
+225,NGC4144,1.05,galaxy,Karachentsev et al. 2013 (UNGC),NGC4144,182.4970828989,46.4572245068,7.24,3.0,ok,ok,ok,1,1,1.05,1.05,2,1,1,ok,1
+225,NGC5023,1.05,galaxy,Karachentsev et al. 2013 (UNGC),NGC5023,198.0495828118,44.0386118018,6.61,3.0,ok,ok,ok,1,1,1.05,1.05,1,1,1,ok,1
+227,IC5052,1.02,galaxy,Karachentsev et al. 2013 (UNGC),IC5052,313.0258320378,-69.2038946547,6.03,3.0,ok,ok,ok,1,1,1.02,1.02,4,1,1,ok,1
+,AGC112521,0,galaxy,Karachentsev et al. 2013 (UNGC),AGC112521,25.2829071653,27.3238889641,6.52,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,AGC122226,0,galaxy,Karachentsev et al. 2013 (UNGC),AGC122226,41.6620739185,27.726390675,8.56,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,AGC174585,0,galaxy,Karachentsev et al. 2013 (UNGC),AGC174585,114.0429102956,9.9863949669,6.1,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,AGC174605,0,galaxy,Karachentsev et al. 2013 (UNGC),AGC174605,117.5904103493,7.7944505143,6.0,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,AGC182595,0,galaxy,Karachentsev et al. 2013 (UNGC),AGC182595,132.8004113113,27.8800057734,6.1,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,AGC238890,0,galaxy,Karachentsev et al. 2013 (UNGC),AGC238890,203.1262464883,25.1236112647,6.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,AGC731457,0,galaxy,Karachentsev et al. 2013 (UNGC),AGC731457,157.9824958623,28.0258377491,9.2,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,AGC732602,0,galaxy,Karachentsev et al. 2013 (UNGC),AGC732602,200.2699963557,24.1433337895,7.2,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,AGC748778,0,galaxy,Karachentsev et al. 2013 (UNGC),AGC748778,1.6433254186,15.5108309651,5.4,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,AGC749241,0,galaxy,Karachentsev et al. 2013 (UNGC),AGC749241,190.0070798826,26.3219459732,9.2,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,AM0106-382,0,galaxy,Karachentsev et al. 2013 (UNGC),AM0106-382,17.0916650496,-38.2091674582,8.2,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,AM1320-230,0,galaxy,Karachentsev et al. 2013 (UNGC),AM1320-230,200.8745743483,-23.3930551634,4.6,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,AM2220-460,0,galaxy,Karachentsev et al. 2013 (UNGC),AM2220-460,335.9291644473,-45.8822267848,8.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,And I,0,galaxy,Karachentsev et al. 2013 (UNGC),And I,11.4166556751,38.0372208386,0.73,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,And II,0,galaxy,Karachentsev et al. 2013 (UNGC),And II,19.1241563129,33.4191660894,0.65,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,And III,0,galaxy,Karachentsev et al. 2013 (UNGC),And III,8.8908226423,36.4977761347,0.75,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,And IX,0,galaxy,Karachentsev et al. 2013 (UNGC),And IX,13.2199880427,43.1999988034,0.79,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,And V,0,galaxy,Karachentsev et al. 2013 (UNGC),And V,17.5712370254,47.6280548145,0.81,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,And X,0,galaxy,Karachentsev et al. 2013 (UNGC),And X,16.6404043264,44.8044436055,0.63,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,And XI,0,galaxy,Karachentsev et al. 2013 (UNGC),And XI,11.5833230071,33.8013875225,0.73,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,And XII,0,galaxy,Karachentsev et al. 2013 (UNGC),And XII,11.8624895828,34.3747208847,0.83,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,And XIII,0,galaxy,Karachentsev et al. 2013 (UNGC),And XIII,12.9624897717,33.004443221,0.84,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,And XIV,0,galaxy,Karachentsev et al. 2013 (UNGC),And XIV,12.8958235774,29.6969432141,0.73,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,And XIX,0,galaxy,Karachentsev et al. 2013 (UNGC),And XIX,4.8837396252,35.0436090631,0.93,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,And XV,0,galaxy,Karachentsev et al. 2013 (UNGC),And XV,18.5779055626,38.1174993651,0.76,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,And XVI,0,galaxy,Karachentsev et al. 2013 (UNGC),And XVI,14.8741565067,32.3766656426,0.52,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,And XVII,0,galaxy,Karachentsev et al. 2013 (UNGC),And XVII,9.2791545796,44.3222206188,0.74,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,And XVIII,0,galaxy,Karachentsev et al. 2013 (UNGC),And XVIII,0.5604047361,45.0888864153,1.36,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,And XX,0,galaxy,Karachentsev et al. 2013 (UNGC),And XX,1.8779063597,35.1322198769,0.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,And XXI,0,galaxy,Karachentsev et al. 2013 (UNGC),And XXI,358.6987386326,42.4708306807,0.86,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,And XXII,0,galaxy,Karachentsev et al. 2013 (UNGC),And XXII,21.9166570648,28.090277496,0.79,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,And XXIV,0,galaxy,Karachentsev et al. 2013 (UNGC),And XXIV,19.6249872873,46.3661105867,0.6,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,And XXIX,0,galaxy,Karachentsev et al. 2013 (UNGC),And XXIX,359.7316570232,30.7555530019,0.73,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,And XXV,0,galaxy,Karachentsev et al. 2013 (UNGC),And XXV,7.5370707723,46.8519426636,0.81,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,And XXVI,0,galaxy,Karachentsev et al. 2013 (UNGC),And XXVI,5.9399872609,47.916109169,0.76,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,And XXVII,0,galaxy,Karachentsev et al. 2013 (UNGC),And XXVII,9.3629043604,45.3869428496,0.83,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,And XXVIII,0,galaxy,Karachentsev et al. 2013 (UNGC),And XXVIII,338.1716577655,31.2161067092,0.65,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,And XXX,0,galaxy,Karachentsev et al. 2013 (UNGC),And XXX,9.1454034096,49.6466650496,0.68,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,Antlia,0,galaxy,Karachentsev et al. 2013 (UNGC),Antlia,151.0166584394,-27.3319395547,1.32,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,Arp211,0,galaxy,Karachentsev et al. 2013 (UNGC),Arp211,189.338748345,38.7452793751,6.61,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,BK5N,0,galaxy,Karachentsev et al. 2013 (UNGC),BK5N,151.1679193906,68.2555604357,3.78,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,BK6N,0,galaxy,Karachentsev et al. 2013 (UNGC),BK6N,158.6329198044,66.0116710347,3.85,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,BTS132,0,galaxy,Karachentsev et al. 2013 (UNGC),BTS132,185.9424999597,47.6588908308,7.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,BTS142,0,galaxy,Karachentsev et al. 2013 (UNGC),BTS142,188.2808315495,38.1161128164,10.0,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,BTS146,0,galaxy,Karachentsev et al. 2013 (UNGC),BTS146,190.0087482353,38.0005570841,8.5,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,BTS151,0,galaxy,Karachentsev et al. 2013 (UNGC),BTS151,190.8524973981,32.482223664,7.3,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,BTS157,0,galaxy,Karachentsev et al. 2013 (UNGC),BTS157,192.8054167026,47.0708345731,8.83,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,BTS76,0,galaxy,Karachentsev et al. 2013 (UNGC),BTS76,179.6837465196,27.5850025583,5.57,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,Bol520,0,galaxy,Karachentsev et al. 2013 (UNGC),Bol520,12.6766564554,32.9163876358,0.63,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,BootesI,0,galaxy,Karachentsev et al. 2013 (UNGC),BootesI,209.9999952038,14.4999994252,0.07,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,BootesII,0,galaxy,Karachentsev et al. 2013 (UNGC),BootesII,209.4999950185,12.8333328114,0.04,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,BootesIII,0,galaxy,Karachentsev et al. 2013 (UNGC),BootesIII,209.2808300289,26.7749995012,0.05,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,CGCG 014-054,0,galaxy,Karachentsev et al. 2013 (UNGC),CGCG 014-054,187.7658271425,1.675835091,9.6,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,CGCG 095-078,0,galaxy,Karachentsev et al. 2013 (UNGC),CGCG 095-078,164.5091619533,19.5052816901,7.37,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,CGCG 189-050,0,galaxy,Karachentsev et al. 2013 (UNGC),CGCG 189-050,199.2704150261,37.9525005618,5.04,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,CGCG 217-018,0,galaxy,Karachentsev et al. 2013 (UNGC),CGCG 217-018,198.2158321395,40.5430562287,8.33,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,CGMW2-3473,0,galaxy,Karachentsev et al. 2013 (UNGC),CGMW2-3473,126.303742978,-28.1402718264,7.4,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,CVnHI,0,galaxy,Karachentsev et al. 2013 (UNGC),CVnHI,185.1808329529,46.209168685,6.5,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,CVnI,0,galaxy,Karachentsev et al. 2013 (UNGC),CVnI,202.0145809999,33.5558336048,0.22,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,CVnII,0,galaxy,Karachentsev et al. 2013 (UNGC),CVnII,194.2916643885,34.3208344183,0.16,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,CamA,0,galaxy,Karachentsev et al. 2013 (UNGC),CamA,66.3149789821,72.8058373801,3.93,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,CamB,0,galaxy,Karachentsev et al. 2013 (UNGC),CamB,73.2787341431,67.0991712334,3.34,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,Carina,0,galaxy,Karachentsev et al. 2013 (UNGC),Carina,100.402912141,-50.9661052178,0.1,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,Cas dSph,0,galaxy,Karachentsev et al. 2013 (UNGC),Cas dSph,351.632487412,50.6755522503,0.79,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,Cas1,0,galaxy,Karachentsev et al. 2013 (UNGC),Cas1,31.5328945794,69.0100007364,3.3,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,CenN,0,galaxy,Karachentsev et al. 2013 (UNGC),CenN,207.0383203299,-47.5650002614,3.66,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,Centaurus A-dE5,0,galaxy,Karachentsev et al. 2013 (UNGC),Centaurus A-dE5,217.5208230544,-33.4791680285,9.0,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,Cepheus1,0,galaxy,Karachentsev et al. 2013 (UNGC),Cepheus1,312.7904073919,56.8899942263,6.0,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,Cetus,0,galaxy,Karachentsev et al. 2013 (UNGC),Cetus,6.5458281004,-11.0444463256,0.78,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ComaI,0,galaxy,Karachentsev et al. 2013 (UNGC),ComaI,186.7458295369,23.9041685276,0.04,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO006,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO006,12.4554125887,-21.0161123872,3.34,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO013,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO013,25.0399919069,15.9047222717,9.04,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO019,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO019,36.2508226415,36.037779008,9.3,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO022,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO022,38.2249889101,38.6805569901,9.3,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO024,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO024,38.4291552602,40.5280570111,9.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO025,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO025,38.3258230657,33.491112556,9.3,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO043,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO043,112.0716600767,40.7702838503,5.73,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO044,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO044,113.547076717,66.8861171885,3.19,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO047,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO047,115.4791603345,16.8005616331,8.05,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO056,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO056,137.4441593024,-23.0091610662,9.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO064,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO064,147.593329001,31.4875050966,7.11,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO078,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO078,156.6162535425,67.6566711807,3.72,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO084,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO084,160.6745799766,34.4488931036,8.11,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO087,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO087,162.4020868712,65.5305596363,7.45,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO092,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO092,168.3587502893,53.5950035912,9.9,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO099,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO099,177.7208313449,38.8805583012,2.64,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO125,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO125,186.924165801,43.4938907318,2.74,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO126,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO126,186.7712480225,37.1425018584,4.88,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO127,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO127,187.1187480455,37.2333351566,6.89,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO129,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO129,187.1841657572,43.2241684833,8.9,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO131,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO131,187.9941636297,29.7097239567,8.1,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO133,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO133,188.2208305518,31.5391683781,4.85,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO143,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO143,191.1045810176,34.3863903047,9.1,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO147,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO147,191.7491646873,36.4763902381,5.4,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO148,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO148,192.1795764263,-5.2538875842,9.0,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO153,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO153,193.4895756925,-12.1086099425,8.0,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO168,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO168,198.6191665483,45.919445075,4.33,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO169,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO169,198.8779169053,47.4963894922,4.41,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO169NW,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO169NW,198.833750249,47.5436117191,4.2,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO181,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO181,204.9741655408,40.7391666242,3.01,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO182,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO182,205.6358320102,39.6583332207,8.9,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO183,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO183,207.7129150509,38.0211107783,3.22,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO190,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO190,216.1812494952,44.5258321104,2.74,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO194,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO194,218.8525027991,57.2566651675,8.02,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO210,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO210,311.7158273808,-12.8480613639,0.94,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,DDO217,0,galaxy,Karachentsev et al. 2013 (UNGC),DDO217,352.4945724967,40.9902745496,9.7,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO006-001,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO006-001,124.8470642086,-85.1455495747,6.7,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO059-001,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO059-001,112.8304107676,-68.1861050356,4.57,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO104-022,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO104-022,283.9216579167,-64.8108393069,6.7,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO104-044,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO104-044,287.8462421646,-64.2191727031,8.3,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO137-018,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO137-018,245.2470688281,-60.4875039615,6.4,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO149-003,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO149-003,358.0116674107,-52.577502718,5.9,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO154-023,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO154-023,44.2100016865,-54.573053513,5.55,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO174-001,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO174-001,206.9904021429,-53.3511113674,3.6,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO199-007,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO199-007,44.5170836345,-49.3824979268,6.56,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO215-009,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO215-009,164.3758217835,-48.1788849657,5.25,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO219-010,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO219-010,194.0399864807,-50.1438877777,4.29,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO222-010,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO222-010,218.7624867583,-49.4216681565,5.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO223-009,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO223-009,225.285403926,-48.2925021497,6.49,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO238-005,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO238-005,335.6254148025,-48.4050045838,7.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO245-005,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO245-005,26.2649994243,-43.5980553762,4.43,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO269-037,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO269-037,195.8899872884,-46.5841657489,3.48,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO269-058,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO269-058,197.6370705038,-46.9908325992,3.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO269-066,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO269-066,198.2883209536,-44.8899993345,3.82,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO270-017,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO270-017,203.6970707773,-45.547499907,3.6,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO272-025,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO272-025,220.8562378641,-44.705279482,5.88,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO274-001,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO274-001,228.5562377223,-46.8125024706,3.09,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO294-010,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO294-010,6.6387488195,-41.8555574273,1.92,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO300-014,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO300-014,47.4074985139,-41.0305531968,9.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO300-016,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO300-016,47.5437483353,-40.0030531835,8.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO318-013,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO318-013,161.9245733707,-38.8541625485,6.5,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO324-024,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO324-024,201.9058216041,-41.4805552726,3.73,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO325-011,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO325-011,206.2533215287,-41.858889067,3.4,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO347-017,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO347-017,351.7337475359,-37.3469477407,7.6,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO349-031,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO349-031,2.0554141759,-34.5783356612,3.21,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO373-007,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO373-007,143.1891583973,-33.2455502197,8.3,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO376-016,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO376-016,160.8629069896,-37.0424957997,7.1,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO379-007,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO379-007,178.6791566784,-33.558052901,5.22,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO379-024,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO379-024,181.2362396222,-35.7430531476,4.88,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO381-018,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO381-018,191.1779060148,-35.9666652584,5.32,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO381-020,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO381-020,191.5016563362,-33.8380541808,5.45,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO383-087,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO383-087,207.3283225512,-36.061389181,3.45,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO384-016,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO384-016,209.2566560108,-35.3338893851,4.53,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO410-005,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO410-005,3.8808305502,-32.1800021479,1.92,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO443-009,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO443-009,193.7233237524,-28.3408321891,5.78,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO444-084,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO444-084,204.3341570674,-28.0461110857,4.61,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO473-024,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO473-024,7.8437460817,-22.7658350831,9.9,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO483-013,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO483-013,63.1712456709,-23.158885097,7.4,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO489-056,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO489-056,96.5708278993,-26.2655497748,4.99,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO490-017,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO490-017,99.4858277439,-25.9997163534,4.23,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO496-010,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO496-010,132.2749927247,-26.3199942095,7.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO540-032,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO540-032,12.6024957922,-19.9069457052,3.42,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO553-046,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO553-046,81.7737448817,-20.6780504463,5.07,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO558-011,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO558-011,106.7366606411,-22.040549534,8.4,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO565-003,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO565-003,140.7912426526,-20.167494547,7.52,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,ESO572-034,0,galaxy,Karachentsev et al. 2013 (UNGC),ESO572-034,179.7420750696,-19.0299974474,8.5,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,F8D1,0,galaxy,Karachentsev et al. 2013 (UNGC),F8D1,146.2083346596,67.4755607307,3.77,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,FG202,0,galaxy,Karachentsev et al. 2013 (UNGC),FG202,106.3212450638,-58.5205495402,4.9,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,FM1,0,galaxy,Karachentsev et al. 2013 (UNGC),FM1,146.2916685294,68.7650051705,3.4,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,Fornax,0,galaxy,Karachentsev et al. 2013 (UNGC),Fornax,39.9779143369,-34.5258317188,0.14,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,GBT 1355+5439,0,galaxy,Karachentsev et al. 2013 (UNGC),GBT 1355+5439,208.7108355179,54.6472217837,7.41,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,GR8,0,galaxy,Karachentsev et al. 2013 (UNGC),GR8,194.6683284893,14.2175010456,2.13,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,HIDEEP J1337-33,0,galaxy,Karachentsev et al. 2013 (UNGC),HIDEEP J1337-33,204.2524896367,-33.3630555215,4.37,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,HIJASS J1021+6842,0,galaxy,Karachentsev et al. 2013 (UNGC),HIJASS J1021+6842,155.2508371337,68.7000046098,3.7,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,HIPASS J0457-42,0,galaxy,Karachentsev et al. 2013 (UNGC),HIPASS J0457-42,74.2445806154,-42.8038842552,7.2,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,HIPASS J0630+08,0,galaxy,Karachentsev et al. 2013 (UNGC),HIPASS J0630+08,97.5374933767,8.376950256,3.55,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,HIPASS J0705-20,0,galaxy,Karachentsev et al. 2013 (UNGC),HIPASS J0705-20,106.437493969,-20.9916606495,7.23,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,HIPASS J0801-21,0,galaxy,Karachentsev et al. 2013 (UNGC),HIPASS J0801-21,120.3558267249,-21.9974939526,6.34,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,HIPASS J0905-36,0,galaxy,Karachentsev et al. 2013 (UNGC),HIPASS J0905-36,136.4999919862,-36.0599943613,7.93,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,HIPASS J1131-31,0,galaxy,Karachentsev et al. 2013 (UNGC),HIPASS J1131-31,172.8966571143,-31.6722190303,6.7,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,HIPASS J1133-32,0,galaxy,Karachentsev et al. 2013 (UNGC),HIPASS J1133-32,173.2958236035,-32.9619412886,6.7,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,HIPASS J1247-77,0,galaxy,Karachentsev et al. 2013 (UNGC),HIPASS J1247-77,191.8858000383,-77.583609776,3.16,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,HIPASS J1258-04,0,galaxy,Karachentsev et al. 2013 (UNGC),HIPASS J1258-04,194.7066597934,-4.8886100695,6.5,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,HIPASS J1337-39,0,galaxy,Karachentsev et al. 2013 (UNGC),HIPASS J1337-39,204.3545718904,-39.8977777545,4.83,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,HIPASS J1348-37,0,galaxy,Karachentsev et al. 2013 (UNGC),HIPASS J1348-37,207.1412389003,-37.9675002723,5.75,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,HIPASS J1351-47,0,galaxy,Karachentsev et al. 2013 (UNGC),HIPASS J1351-47,207.841653798,-47.0000003465,5.73,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,HIPASS J1526-51,0,galaxy,Karachentsev et al. 2013 (UNGC),HIPASS J1526-51,231.5954035769,-51.1752805393,5.68,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,HIZSS008,0,galaxy,Karachentsev et al. 2013 (UNGC),HIZSS008,111.3416604616,-24.4752717091,7.43,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,HIZSS012,0,galaxy,Karachentsev et al. 2013 (UNGC),HIZSS012,112.5345770597,-22.01693837,7.2,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,HIZSS014,0,galaxy,Karachentsev et al. 2013 (UNGC),HIZSS014,114.0941603236,-19.4944383663,7.35,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,HIZSS021,0,galaxy,Karachentsev et al. 2013 (UNGC),HIZSS021,116.5687435242,-28.4697161476,3.0,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,HS1053+3624,0,galaxy,Karachentsev et al. 2013 (UNGC),HS1053+3624,164.1683303525,36.141115051,9.2,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,HS117,0,galaxy,Karachentsev et al. 2013 (UNGC),HS117,155.3550052455,71.1161157137,3.96,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,Halogas,0,galaxy,Karachentsev et al. 2013 (UNGC),Halogas,36.8333229721,33.958334624,9.3,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,Hercules,0,galaxy,Karachentsev et al. 2013 (UNGC),Hercules,247.7583279785,12.791662507,0.15,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,HolmIV,0,galaxy,Karachentsev et al. 2013 (UNGC),HolmIV,208.687918621,53.9047217862,7.21,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,IC1959,0,galaxy,Karachentsev et al. 2013 (UNGC),IC1959,53.2991667512,-50.4105526343,6.05,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,IC2171,0,galaxy,Karachentsev et al. 2013 (UNGC),IC2171,101.1137440968,-17.9324940886,9.9,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,IC3023,0,galaxy,Karachentsev et al. 2013 (UNGC),IC3023,182.5070784151,14.366946728,7.7,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,IC3104,0,galaxy,Karachentsev et al. 2013 (UNGC),IC3104,184.6920454373,-79.726109044,2.27,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,IC3687,0,galaxy,Karachentsev et al. 2013 (UNGC),IC3687,190.562914997,38.5019459161,4.57,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,IC3718,0,galaxy,Karachentsev et al. 2013 (UNGC),IC3718,191.1916616004,12.3513902957,6.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,IC3840,0,galaxy,Karachentsev et al. 2013 (UNGC),IC3840,192.9420793457,21.7352790033,5.5,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,IC4182,0,galaxy,Karachentsev et al. 2013 (UNGC),IC4182,196.4554149406,37.6058341917,4.7,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,IC4662,0,galaxy,Karachentsev et al. 2013 (UNGC),IC4662,266.7762376583,-64.6402831547,2.44,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,IC4870,0,galaxy,Karachentsev et al. 2013 (UNGC),IC4870,294.406660266,-65.8119505227,7.3,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,IC4951,0,galaxy,Karachentsev et al. 2013 (UNGC),IC4951,302.3824951823,-61.8505615775,9.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,IC5152,0,galaxy,Karachentsev et al. 2013 (UNGC),IC5152,330.6745814418,-51.295282689,1.97,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,IC5201,0,galaxy,Karachentsev et al. 2013 (UNGC),IC5201,335.239164412,-46.0341712773,8.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,IKN,0,galaxy,Karachentsev et al. 2013 (UNGC),IKN,152.0245863071,68.3991714921,3.75,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KDG002,0,galaxy,Karachentsev et al. 2013 (UNGC),KDG002,12.3379122442,-18.0744457327,3.4,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KDG010,0,galaxy,Karachentsev et al. 2013 (UNGC),KDG010,25.922491932,15.6897223653,7.87,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KDG056,0,galaxy,Karachentsev et al. 2013 (UNGC),KDG056,142.5537446764,19.9916720345,8.9,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KDG058,0,galaxy,Karachentsev et al. 2013 (UNGC),KDG058,145.1124936412,0.0425052352,10.0,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KDG063,0,galaxy,Karachentsev et al. 2013 (UNGC),KDG063,151.2804186831,66.555004873,3.5,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KDG064,0,galaxy,Karachentsev et al. 2013 (UNGC),KDG064,151.7579193198,67.8275048426,3.7,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KDG073,0,galaxy,Karachentsev et al. 2013 (UNGC),KDG073,163.2379225421,69.5458373479,3.7,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KDG078,0,galaxy,Karachentsev et al. 2013 (UNGC),KDG078,172.4750003261,52.4038921188,9.0,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KDG098,0,galaxy,Karachentsev et al. 2013 (UNGC),KDG098,184.6224967599,28.6458354074,9.0,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KDG101,0,galaxy,Karachentsev et al. 2013 (UNGC),KDG101,184.7879164582,47.0897242798,7.24,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KDG104,0,galaxy,Karachentsev et al. 2013 (UNGC),KDG104,185.3662451795,15.0244464442,9.4,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KDG105,0,galaxy,Karachentsev et al. 2013 (UNGC),KDG105,185.4291647897,37.9872242156,7.6,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KDG155,0,galaxy,Karachentsev et al. 2013 (UNGC),KDG155,188.2833269179,-0.5330538505,8.11,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KDG177,0,galaxy,Karachentsev et al. 2013 (UNGC),KDG177,189.9937450818,13.781390419,8.2,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KDG192,0,galaxy,Karachentsev et al. 2013 (UNGC),KDG192,190.9375017569,53.9588903219,7.45,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KDG215,0,galaxy,Karachentsev et al. 2013 (UNGC),KDG215,193.9187457202,19.2091677905,5.5,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KDG216,0,galaxy,Karachentsev et al. 2013 (UNGC),KDG216,194.1041619167,15.0858344379,6.0,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KDG218,0,galaxy,Karachentsev et al. 2013 (UNGC),KDG218,196.4333261527,-7.7555546948,5.0,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK109,0,galaxy,Karachentsev et al. 2013 (UNGC),KK109,176.7966654397,43.6719472772,4.51,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK13,0,galaxy,Karachentsev et al. 2013 (UNGC),KK13,25.5699906263,26.3677778834,7.2,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK132,0,galaxy,Karachentsev et al. 2013 (UNGC),KK132,184.7770832642,47.730835392,7.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK133,0,galaxy,Karachentsev et al. 2013 (UNGC),KK133,184.886665715,43.3863909366,8.23,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK136,0,galaxy,Karachentsev et al. 2013 (UNGC),KK136,185.1691664537,47.0008353528,7.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK138,0,galaxy,Karachentsev et al. 2013 (UNGC),KK138,185.4933300579,28.2427797648,6.3,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK14,0,galaxy,Karachentsev et al. 2013 (UNGC),KK14,26.1779071712,27.2877779479,7.2,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK141,0,galaxy,Karachentsev et al. 2013 (UNGC),KK141,185.7195808271,33.8286130754,7.78,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK144,0,galaxy,Karachentsev et al. 2013 (UNGC),KK144,186.3662467716,28.4825018993,6.15,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK149,0,galaxy,Karachentsev et al. 2013 (UNGC),KK149,187.217915562,42.177779591,8.9,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK15,0,galaxy,Karachentsev et al. 2013 (UNGC),KK15,26.6733239037,26.8013891116,7.2,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK151,0,galaxy,Karachentsev et al. 2013 (UNGC),KK151,187.5991657081,42.9013906635,6.56,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK152,0,galaxy,Karachentsev et al. 2013 (UNGC),KK152,188.3537474802,33.3513905867,6.9,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK16,0,galaxy,Karachentsev et al. 2013 (UNGC),KK16,28.8358237555,27.9541671184,5.47,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK160,0,galaxy,Karachentsev et al. 2013 (UNGC),KK160,190.989165944,43.6613903166,4.31,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK165,0,galaxy,Karachentsev et al. 2013 (UNGC),KK165,192.2195806781,31.9702790783,5.4,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK166,0,galaxy,Karachentsev et al. 2013 (UNGC),KK166,192.3054145598,35.6125012916,4.74,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK167,0,galaxy,Karachentsev et al. 2013 (UNGC),KK167,192.9349965568,26.1105567818,9.2,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK17,0,galaxy,Karachentsev et al. 2013 (UNGC),KK17,30.041240308,28.8325005791,4.9,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK176,0,galaxy,Karachentsev et al. 2013 (UNGC),KK176,194.9845748601,-19.413054543,6.9,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK177,0,galaxy,Karachentsev et al. 2013 (UNGC),KK177,195.6745793982,21.9975009403,4.4,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK180,0,galaxy,Karachentsev et al. 2013 (UNGC),KK180,196.1245788978,17.758889782,4.4,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK182,0,galaxy,Karachentsev et al. 2013 (UNGC),KK182,196.2620719107,-40.0827768991,5.78,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK189,0,galaxy,Karachentsev et al. 2013 (UNGC),KK189,198.1874882319,-41.8319437683,4.21,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK191,0,galaxy,Karachentsev et al. 2013 (UNGC),KK191,198.4154157554,42.0441673188,6.0,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK193,0,galaxy,Karachentsev et al. 2013 (UNGC),KK193,198.8799989903,41.5013894919,8.9,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK194,0,galaxy,Karachentsev et al. 2013 (UNGC),KK194,199.3312495656,44.3966672221,10.0,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK195,0,galaxy,Karachentsev et al. 2013 (UNGC),KK195,200.2841565869,-31.5297217676,5.22,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK197,0,galaxy,Karachentsev et al. 2013 (UNGC),KK197,200.5074880762,-42.5355551245,3.87,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK198,0,galaxy,Karachentsev et al. 2013 (UNGC),KK198,200.7337396137,-33.5727773707,4.6,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK200,0,galaxy,Karachentsev et al. 2013 (UNGC),KK200,201.1499899972,-30.9722218592,4.63,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK203,0,galaxy,Karachentsev et al. 2013 (UNGC),KK203,201.8670708255,-45.3524997129,3.6,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK208,0,galaxy,Karachentsev et al. 2013 (UNGC),KK208,204.1479068568,-29.5708332881,4.68,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK211,0,galaxy,Karachentsev et al. 2013 (UNGC),KK211,205.5233208511,-45.2050001007,3.58,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK213,0,galaxy,Karachentsev et al. 2013 (UNGC),KK213,205.8991544845,-43.7691668072,3.63,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK217,0,galaxy,Karachentsev et al. 2013 (UNGC),KK217,206.571654084,-45.6847224341,3.84,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK218,0,galaxy,Karachentsev et al. 2013 (UNGC),KK218,206.6645734682,-29.9791668884,4.6,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK221,0,galaxy,Karachentsev et al. 2013 (UNGC),KK221,207.1933204615,-46.9969447222,3.98,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK230,0,galaxy,Karachentsev et al. 2013 (UNGC),KK230,211.794581204,35.0602770138,2.14,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK246,0,galaxy,Karachentsev et al. 2013 (UNGC),KK246,300.9891607247,-31.6816727069,7.83,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK252,0,galaxy,Karachentsev et al. 2013 (UNGC),KK252,307.8858244667,60.8133274183,5.89,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK258,0,galaxy,Karachentsev et al. 2013 (UNGC),KK258,340.1829128947,-30.7997264743,2.0,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK55,0,galaxy,Karachentsev et al. 2013 (UNGC),KK55,99.8870782987,-40.7202718981,7.65,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK70,0,galaxy,Karachentsev et al. 2013 (UNGC),KK70,133.8416616361,33.5591724045,7.7,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK71,0,galaxy,Karachentsev et al. 2013 (UNGC),KK71,137.2954092912,-23.3677721712,9.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK72,0,galaxy,Karachentsev et al. 2013 (UNGC),KK72,137.9262425671,-23.9822166418,9.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK73,0,galaxy,Karachentsev et al. 2013 (UNGC),KK73,138.1220758788,-24.241105539,9.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK77,0,galaxy,Karachentsev et al. 2013 (UNGC),KK77,147.5416682935,67.5066717662,3.48,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KK78,0,galaxy,Karachentsev et al. 2013 (UNGC),KK78,147.5816623312,31.4566717639,7.1,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKH11,0,galaxy,Karachentsev et al. 2013 (UNGC),KKH11,36.14581814,56.011667886,3.0,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKH12,0,galaxy,Karachentsev et al. 2013 (UNGC),KKH12,36.8624843208,57.4877790715,3.0,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKH18,0,galaxy,Karachentsev et al. 2013 (UNGC),KKH18,45.7745731936,33.6944466426,4.43,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKH22,0,galaxy,Karachentsev et al. 2013 (UNGC),KKH22,56.2358109883,72.064447635,3.5,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKH34,0,galaxy,Karachentsev et al. 2013 (UNGC),KKH34,89.921651786,73.4275055243,4.61,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKH37,0,galaxy,Karachentsev et al. 2013 (UNGC),KKH37,101.9408193364,80.1238948201,3.39,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKH40,0,galaxy,Karachentsev et al. 2013 (UNGC),KKH40,116.7349939249,51.2961171851,6.98,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKH46,0,galaxy,Karachentsev et al. 2013 (UNGC),KKH46,137.1524938551,5.2922278347,5.6,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKH5,0,galaxy,Karachentsev et al. 2013 (UNGC),KKH5,16.8854027489,51.4402769646,4.27,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKH57,0,galaxy,Karachentsev et al. 2013 (UNGC),KKH57,150.0666672874,63.1850049489,3.91,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKH6,0,galaxy,Karachentsev et al. 2013 (UNGC),KKH6,23.7149858342,52.0916665755,3.73,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKH65,0,galaxy,Karachentsev et al. 2013 (UNGC),KKH65,162.9962460936,28.3625040338,10.0,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKH73,0,galaxy,Karachentsev et al. 2013 (UNGC),KKH73,177.5266682664,55.7833360973,9.0,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKH78,0,galaxy,Karachentsev et al. 2013 (UNGC),KKH78,184.4354140606,33.3452798705,4.7,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKH80,0,galaxy,Karachentsev et al. 2013 (UNGC),KKH80,187.0224960147,22.2908351663,7.43,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKH82,0,galaxy,Karachentsev et al. 2013 (UNGC),KKH82,198.2445823712,41.7866673368,8.06,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKH86,0,galaxy,Karachentsev et al. 2013 (UNGC),KKH86,208.6399940887,4.2430551246,2.59,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKH87,0,galaxy,Karachentsev et al. 2013 (UNGC),KKH87,213.7891695755,57.0874990266,7.2,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKH98,0,galaxy,Karachentsev et al. 2013 (UNGC),KKH98,356.3916560105,38.7177749071,2.45,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKR08,0,galaxy,Karachentsev et al. 2013 (UNGC),KKR08,214.811660632,3.1238878086,8.0,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKR55,0,galaxy,Karachentsev et al. 2013 (UNGC),KKR55,311.3366572183,60.4111052911,5.89,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKR56,0,galaxy,Karachentsev et al. 2013 (UNGC),KKR56,312.1004073046,58.6183275372,5.89,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKR59,0,galaxy,Karachentsev et al. 2013 (UNGC),KKR59,315.8508235382,57.2872165582,5.89,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKR60,0,galaxy,Karachentsev et al. 2013 (UNGC),KKR60,316.4708234541,57.205272138,5.9,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKSG15,0,galaxy,Karachentsev et al. 2013 (UNGC),KKSG15,148.7937432633,-6.2699949739,9.7,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKSG16,0,galaxy,Karachentsev et al. 2013 (UNGC),KKSG16,149.9479097266,-9.3433283771,9.7,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKSG17,0,galaxy,Karachentsev et al. 2013 (UNGC),KKSG17,150.409993123,-8.2488839612,9.7,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKSG19,0,galaxy,Karachentsev et al. 2013 (UNGC),KKSG19,156.1179094169,-12.4324954507,5.11,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKSG30,0,galaxy,Karachentsev et al. 2013 (UNGC),KKSG30,189.399576057,-8.8672206312,9.1,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKSG31,0,galaxy,Karachentsev et al. 2013 (UNGC),KKSG31,189.6404092181,-10.4902762114,9.3,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKSG33,0,galaxy,Karachentsev et al. 2013 (UNGC),KKSG33,190.0370756824,-12.3647206965,9.3,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKSG34,0,galaxy,Karachentsev et al. 2013 (UNGC),KKSG34,190.3287423944,-11.9274985043,9.3,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KKSG9,0,galaxy,Karachentsev et al. 2013 (UNGC),KKSG9,101.7370774095,-17.9413829625,10.0,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KUG 0821+321,0,galaxy,Karachentsev et al. 2013 (UNGC),KUG 0821+321,126.2708277428,32.0175059521,8.15,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KUG 0937+480,0,galaxy,Karachentsev et al. 2013 (UNGC),KUG 0937+480,145.0816637059,47.7772274591,7.88,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KUG 1033+366B,0,galaxy,Karachentsev et al. 2013 (UNGC),KUG 1033+366B,159.0733301161,36.4252821132,8.1,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KUG 1202+286,0,galaxy,Karachentsev et al. 2013 (UNGC),KUG 1202+286,181.347079988,28.3655579527,6.69,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,KUG 1218+387,0,galaxy,Karachentsev et al. 2013 (UNGC),KUG 1218+387,185.2287481894,38.4302797913,8.03,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LGS 3,0,galaxy,Karachentsev et al. 2013 (UNGC),LGS 3,15.9791578914,21.8849990916,0.65,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LSBC D564-08,0,galaxy,Karachentsev et al. 2013 (UNGC),LSBC D564-08,135.7249944404,20.0752834466,8.67,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LSBC D565-06,0,galaxy,Karachentsev et al. 2013 (UNGC),LSBC D565-06,139.8724946675,21.6033388287,9.08,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LSBC D634-03,0,galaxy,Karachentsev et al. 2013 (UNGC),LSBC D634-03,137.2229109145,14.581950054,9.55,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LV J0300+2546,0,galaxy,Karachentsev et al. 2013 (UNGC),LV J0300+2546,45.1637408904,25.7822243598,7.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LV J0913+1937,0,galaxy,Karachentsev et al. 2013 (UNGC),LV J0913+1937,138.4124945146,19.6188944487,4.43,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LV J0935-1348,0,galaxy,Karachentsev et al. 2013 (UNGC),LV J0935-1348,143.8399929082,-13.814439142,7.3,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LV J0939-2507,0,galaxy,Karachentsev et al. 2013 (UNGC),LV J0939-2507,144.895825533,-25.1263836421,6.15,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LV J0944-2254,0,galaxy,Karachentsev et al. 2013 (UNGC),LV J0944-2254,146.0837422959,-22.916105929,6.05,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LV J0956-0929,0,galaxy,Karachentsev et al. 2013 (UNGC),LV J0956-0929,149.1566597291,-9.4863838846,5.18,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LV J1000+3032,0,galaxy,Karachentsev et al. 2013 (UNGC),LV J1000+3032,150.1520790583,30.5361160548,7.1,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LV J1000+5022,0,galaxy,Karachentsev et al. 2013 (UNGC),LV J1000+5022,150.1062479058,50.3791716131,7.97,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LV J1021+0054,0,galaxy,Karachentsev et al. 2013 (UNGC),LV J1021+0054,155.4120770347,0.9000045986,6.78,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LV J1028+4240,0,galaxy,Karachentsev et al. 2013 (UNGC),LV J1028+4240,157.1374974287,42.6688933657,7.55,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LV J1030+0607,0,galaxy,Karachentsev et al. 2013 (UNGC),LV J1030+0607,157.6845774182,6.1272266596,7.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LV J1157+5638,0,galaxy,Karachentsev et al. 2013 (UNGC),LV J1157+5638,179.4758353322,56.6380581338,7.03,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LV J1158+1535,0,galaxy,Karachentsev et al. 2013 (UNGC),LV J1158+1535,179.6683285107,15.5927803375,6.27,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LV J1203+4739,0,galaxy,Karachentsev et al. 2013 (UNGC),LV J1203+4739,180.7499997399,47.6541691219,7.49,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LV J1207+3133,0,galaxy,Karachentsev et al. 2013 (UNGC),LV J1207+3133,181.9583304176,31.5522245596,7.37,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LV J1213+2957,0,galaxy,Karachentsev et al. 2013 (UNGC),LV J1213+2957,183.4516635737,29.9588910793,2.68,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LV J1217+3231,0,galaxy,Karachentsev et al. 2013 (UNGC),LV J1217+3231,184.3833306111,32.5325020979,5.93,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LV J1217+4703,0,galaxy,Karachentsev et al. 2013 (UNGC),LV J1217+4703,184.2920830999,47.0636132181,7.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LV J1218+4655,0,galaxy,Karachentsev et al. 2013 (UNGC),LV J1218+4655,184.5462497451,46.9169465261,6.54,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LV J1235-1104,0,galaxy,Karachentsev et al. 2013 (UNGC),LV J1235-1104,188.9141591608,-11.0672205815,10.0,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LV J1241+3251,0,galaxy,Karachentsev et al. 2013 (UNGC),LV J1241+3251,190.4470807794,32.8577792613,7.3,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LV J1243+3232,0,galaxy,Karachentsev et al. 2013 (UNGC),LV J1243+3232,190.9358307404,32.5344458776,7.3,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LV J1243+4127,0,galaxy,Karachentsev et al. 2013 (UNGC),LV J1243+4127,190.9820821914,41.4569458729,6.09,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LV J1328+4937,0,galaxy,Karachentsev et al. 2013 (UNGC),LV J1328+4937,202.1300007813,49.6272224814,8.02,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LV J1342+4840,0,galaxy,Karachentsev et al. 2013 (UNGC),LV J1342+4840,205.5837505524,48.6824998929,7.44,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LV J1952+1428,0,galaxy,Karachentsev et al. 2013 (UNGC),LV J1952+1428,298.0491602105,14.4733272662,7.13,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LV J2335-3713,0,galaxy,Karachentsev et al. 2013 (UNGC),LV J2335-3713,353.7670809379,-37.2205586685,7.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LeoA,0,galaxy,Karachentsev et al. 2013 (UNGC),LeoA,149.8599957275,30.7463938505,0.81,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LeoII,0,galaxy,Karachentsev et al. 2013 (UNGC),LeoII,168.3716623027,22.1547258123,0.21,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LeoIV,0,galaxy,Karachentsev et al. 2013 (UNGC),LeoIV,173.2374935906,-0.5333301722,0.16,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LeoP,0,galaxy,Karachentsev et al. 2013 (UNGC),LeoP,155.4379116045,18.0880601524,2.0,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,LeoV,0,galaxy,Karachentsev et al. 2013 (UNGC),LeoV,172.7899938392,2.2200032016,0.18,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,MAPS1206+31,0,galaxy,Karachentsev et al. 2013 (UNGC),MAPS1206+31,181.6437470482,31.3425023682,7.43,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,MAPS1231+42,0,galaxy,Karachentsev et al. 2013 (UNGC),MAPS1231+42,187.787498896,42.0941684221,5.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,MAPS1249+44,0,galaxy,Karachentsev et al. 2013 (UNGC),MAPS1249+44,192.3791661153,44.3591679506,7.84,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,MCG +05-28-046,0,galaxy,Karachentsev et al. 2013 (UNGC),MCG +05-28-046,178.8479132589,28.3400026384,7.45,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,MCG +06-27-017,0,galaxy,Karachentsev et al. 2013 (UNGC),MCG +06-27-017,182.4849977966,36.4352800635,4.83,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,MCG +08-25-028,0,galaxy,Karachentsev et al. 2013 (UNGC),MCG +08-25-028,204.1866662993,44.5991667078,7.74,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,MCG +09-20-131,0,galaxy,Karachentsev et al. 2013 (UNGC),MCG +09-20-131,183.9445843557,52.3875021415,4.59,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,MCG -01-26-009,0,galaxy,Karachentsev et al. 2013 (UNGC),MCG -01-26-009,150.3899932321,-6.5249950711,9.7,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,MCG -03-34-002,0,galaxy,Karachentsev et al. 2013 (UNGC),MCG -03-34-002,196.9858251658,-16.689165864,7.9,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,MCG -04-31-038,0,galaxy,Karachentsev et al. 2013 (UNGC),MCG -04-31-038,197.4024905474,-27.1405547967,7.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,MCG-02-33-075,0,galaxy,Karachentsev et al. 2013 (UNGC),MCG-02-33-075,194.6179091877,-10.5769433935,8.7,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,MRK0475,0,galaxy,Karachentsev et al. 2013 (UNGC),MRK0475,219.772498028,36.8061095176,9.2,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,NGC0059,0,galaxy,Karachentsev et al. 2013 (UNGC),NGC0059,3.8545792053,-21.4438910393,5.3,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,NGC0147,0,galaxy,Karachentsev et al. 2013 (UNGC),NGC0147,8.2983203755,48.5077760743,0.76,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,NGC0185,0,galaxy,Karachentsev et al. 2013 (UNGC),NGC0185,9.7416537023,48.3361095551,0.61,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,NGC0784,0,galaxy,Karachentsev et al. 2013 (UNGC),NGC0784,30.3199903081,28.8436117197,4.97,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,NGC1311,0,galaxy,Karachentsev et al. 2013 (UNGC),NGC1311,50.0308340437,-52.1849973873,5.2,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,NGC1560,0,galaxy,Karachentsev et al. 2013 (UNGC),NGC1560,68.207896861,71.8811153054,3.45,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,NGC1592,0,galaxy,Karachentsev et al. 2013 (UNGC),NGC1592,67.4199959498,-27.4086069777,9.1,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,NGC1744,0,galaxy,Karachentsev et al. 2013 (UNGC),NGC1744,74.9924955301,-26.026661982,10.0,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,NGC2188,0,galaxy,Karachentsev et al. 2013 (UNGC),NGC2188,92.5395785165,-34.1061054768,7.4,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,NGC2784,0,galaxy,Karachentsev et al. 2013 (UNGC),NGC2784,138.0808258841,-24.1716610928,9.82,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,NGC2784 dw01,0,galaxy,Karachentsev et al. 2013 (UNGC),NGC2784 dw01,138.0770758823,-24.2111055371,9.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,NGC2903-HI-1,0,galaxy,Karachentsev et al. 2013 (UNGC),NGC2903-HI-1,142.6662447793,21.7236164733,8.9,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,NGC3037,0,galaxy,Karachentsev et al. 2013 (UNGC),NGC3037,147.8499919388,-27.0111060294,8.1,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,NGC3741,0,galaxy,Karachentsev et al. 2013 (UNGC),NGC3741,174.0266655927,45.2852808671,3.03,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,NGC4068,0,galaxy,Karachentsev et al. 2013 (UNGC),NGC4068,181.0100009231,52.5886135411,4.31,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,NGC4163,0,galaxy,Karachentsev et al. 2013 (UNGC),NGC4163,183.0370811057,36.1694466758,2.94,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,NGC4288,0,galaxy,Karachentsev et al. 2013 (UNGC),NGC4288,185.158749636,46.2916686872,8.05,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,NGC4455,0,galaxy,Karachentsev et al. 2013 (UNGC),NGC4455,187.1837460799,22.8225018167,8.4,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,NGC4534,0,galaxy,Karachentsev et al. 2013 (UNGC),NGC4534,188.522914475,35.518335014,9.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,NGC4600,0,galaxy,Karachentsev et al. 2013 (UNGC),NGC4600,190.0958272928,3.1177792974,7.35,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,NGC4707,0,galaxy,Karachentsev et al. 2013 (UNGC),NGC4707,192.0954176776,51.1647235356,5.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,NGC4765,0,galaxy,Karachentsev et al. 2013 (UNGC),NGC4765,193.3099941042,4.4630567428,9.7,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,NGC5011C,0,galaxy,Karachentsev et al. 2013 (UNGC),NGC5011C,198.2995712855,-43.2655548913,3.6,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,NGC5237,0,galaxy,Karachentsev et al. 2013 (UNGC),NGC5237,204.4120713343,-42.8474999828,3.4,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,NGC5398,0,galaxy,Karachentsev et al. 2013 (UNGC),NGC5398,210.3424897019,-33.0644450554,8.1,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,NGC6684,0,galaxy,Karachentsev et al. 2013 (UNGC),NGC6684,282.2412408326,-65.1733392714,8.7,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,NGC6789,0,galaxy,Karachentsev et al. 2013 (UNGC),NGC6789,289.1741614769,63.9727717264,3.63,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,Orion,0,galaxy,Karachentsev et al. 2013 (UNGC),Orion,86.2583267165,5.0683386844,6.46,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,PGC013294,0,galaxy,Karachentsev et al. 2013 (UNGC),PGC013294,53.9866656359,-45.1913859038,7.98,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,PGC051659,0,galaxy,Karachentsev et al. 2013 (UNGC),PGC051659,217.015404094,-46.3016679762,3.58,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,Peg dSph,0,galaxy,Karachentsev et al. 2013 (UNGC),Peg dSph,357.9433244862,24.5861083866,0.82,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,Pegasus,0,galaxy,Karachentsev et al. 2013 (UNGC),Pegasus,352.1420756219,14.7466634069,0.76,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,Phoenix,0,galaxy,Karachentsev et al. 2013 (UNGC),Phoenix,27.7762495912,-44.4447218827,0.44,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,PiscesII,0,galaxy,Karachentsev et al. 2013 (UNGC),PiscesII,344.6291598197,5.9524960974,0.18,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,SBS 1224+533,0,galaxy,Karachentsev et al. 2013 (UNGC),SBS 1224+533,186.7191680127,53.1052796414,5.35,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,Sag dIr,0,galaxy,Karachentsev et al. 2013 (UNGC),Sag dIr,292.495826902,-17.6780616299,1.04,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,Sc22,0,galaxy,Karachentsev et al. 2013 (UNGC),Sc22,5.9654129557,-24.7050019396,4.21,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,Segue 1,0,galaxy,Karachentsev et al. 2013 (UNGC),Segue 1,151.7633280308,16.0736159534,0.02,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,Segue 2,0,galaxy,Karachentsev et al. 2013 (UNGC),Segue 2,34.8166581077,20.1752788586,0.03,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,Segue 3,0,galaxy,Karachentsev et al. 2013 (UNGC),Segue 3,320.3791593884,19.11721675,0.02,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,SexB,0,galaxy,Karachentsev et al. 2013 (UNGC),SexB,150.0004106344,5.3322271752,1.36,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,SexDSph,0,galaxy,Karachentsev et al. 2013 (UNGC),SexDSph,153.2624935318,-1.6144397,0.09,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,Tucana,0,galaxy,Karachentsev et al. 2013 (UNGC),Tucana,340.4541694211,-64.4200042315,0.88,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC00064,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC00064,1.933322117,40.8755532157,9.6,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC00288,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC00288,7.2666548117,43.4316648584,6.73,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC01056,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC01056,22.1966584849,16.6880553034,7.3,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC01104,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC01104,23.1762416274,18.3158331851,7.55,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC01171,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC01171,24.9233252404,15.9030555926,7.38,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC01281,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC01281,27.3845730908,32.592500298,4.94,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC01703,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC01703,33.2324897642,32.8141675817,4.19,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC02172,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC02172,40.5449881214,43.3552794502,9.3,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC02684,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC02684,50.098741931,17.2950026192,6.49,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC02716,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC02716,51.0299918965,17.7541693746,6.4,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC02773,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC02773,53.02957108,47.7936140073,5.4,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC02905,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC02905,59.2524921559,16.5244479028,5.83,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC03303,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC03303,81.2479100424,4.5050050788,7.14,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC03476,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC03476,97.6216591413,33.3019502586,7.01,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC03600,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC03600,103.9166593922,39.0950059735,7.24,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC03755,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC03755,108.4658268521,10.5219504883,7.41,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC03817,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC03817,110.6854098918,45.1083393977,8.55,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC04115,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC04115,119.2574937662,14.3908393914,7.73,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC04879,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC04879,139.0091636229,52.8400055339,1.36,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC04998,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC04998,141.3004172039,68.3830609845,8.24,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC05186,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC05186,145.7491623696,33.264449645,8.3,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC05209,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC05209,146.2674956529,32.2383385052,6.56,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC05288,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC05288,147.8216607637,7.8272273056,6.85,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC05427,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC05427,151.1708290113,29.3663937689,7.11,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC05456,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC05456,151.8320776451,10.3622270601,5.6,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC05497,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC05497,153.2016681225,64.1075047485,3.7,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC06541,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC06541,173.3712496701,49.2380587045,3.89,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC06757,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC06757,176.7462534715,61.3350028374,2.73,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC07298,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC07298,184.1191676548,52.2272243464,4.21,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC07320,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC07320,184.3687493057,44.8113909882,9.2,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC07584,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC07584,187.0120793832,22.5894462785,9.2,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC07596,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC07596,187.14124452,8.6397240432,4.6,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC07605,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC07605,187.1624978093,35.7180573744,4.43,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC07827,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC07827,189.9120828159,44.8208348718,8.5,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC07950,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC07950,191.7350011196,51.6130569062,8.9,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC07983,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC07983,192.4458273713,3.8422234993,9.4,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC08061,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC08061,194.1808282355,11.9311122076,6.49,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC08245,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC08245,197.1425244653,78.9369452306,1.99,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC08508,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC08508,202.685002286,54.9100002004,2.69,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC08638,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC08638,204.8308297777,24.7758333061,4.27,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC08833,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC08833,208.702914684,35.8374995624,3.08,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC08882,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC08882,209.3108353407,54.1008328314,8.32,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC09660,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC09660,225.2887492647,44.6980534056,7.4,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC09992,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC09992,235.4491727491,67.2541635475,7.3,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC11411,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC11411,287.1762458227,70.2838828612,4.73,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC12588,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC12588,351.1766558398,41.3480522098,7.9,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC12894,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC12894,0.0937390795,39.4955530368,8.47,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC1561,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC1561,31.0208242568,24.2077784603,7.2,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC7257,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC7257,183.7624977606,35.9586132707,8.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC7427,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC7427,185.4791643351,35.0513908773,9.7,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC7719,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC7719,188.5024983719,39.0194461271,9.2,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGC7751,0,galaxy,Karachentsev et al. 2013 (UNGC),UGC7751,188.7991654013,41.0608349858,7.9,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGCA086,0,galaxy,Karachentsev et al. 2013 (UNGC),UGCA086,59.9562318927,67.1252812973,2.96,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGCA092,0,galaxy,Karachentsev et al. 2013 (UNGC),UGCA092,68.0012347408,63.6138930673,3.01,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGCA105,0,galaxy,Karachentsev et al. 2013 (UNGC),UGCA105,78.5629034168,62.5808382501,3.15,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGCA127,0,galaxy,Karachentsev et al. 2013 (UNGC),UGCA127,95.2320772729,-8.4955498203,8.5,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGCA127sat,0,galaxy,Karachentsev et al. 2013 (UNGC),UGCA127sat,95.2283272785,-8.6502720427,8.5,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGCA193,0,galaxy,Karachentsev et al. 2013 (UNGC),UGCA193,150.6508265953,-6.0119395318,9.7,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGCA294,0,galaxy,Karachentsev et al. 2013 (UNGC),UGCA294,191.1587468454,28.4725014102,9.9,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGCA319,0,galaxy,Karachentsev et al. 2013 (UNGC),UGCA319,195.5599917763,-17.2374990477,7.3,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGCA361,0,galaxy,Karachentsev et al. 2013 (UNGC),UGCA361,203.1508341704,49.8302779287,8.0,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGCA365,0,galaxy,Karachentsev et al. 2013 (UNGC),UGCA365,204.1283235702,-29.2363888416,5.25,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGCA438,0,galaxy,Karachentsev et al. 2013 (UNGC),UGCA438,351.6145802076,-32.3905588624,2.18,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UGCA442,0,galaxy,Karachentsev et al. 2013 (UNGC),UGCA442,355.941663634,-31.9591695793,4.27,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UMa I,0,galaxy,Karachentsev et al. 2013 (UNGC),UMa I,158.7199990419,51.9200043616,0.1,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,UMa II,0,galaxy,Karachentsev et al. 2013 (UNGC),UMa II,132.8749974059,63.1300057709,0.03,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,VCC0381,0,galaxy,Karachentsev et al. 2013 (UNGC),VCC0381,184.9754109748,6.6658353722,4.71,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,VCC0565,0,galaxy,Karachentsev et al. 2013 (UNGC),VCC0565,185.6604109114,6.0144464147,9.6,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,VCC1675,0,galaxy,Karachentsev et al. 2013 (UNGC),VCC1675,189.1458278014,8.0547238392,7.5,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,VCC1713,0,galaxy,Karachentsev et al. 2013 (UNGC),VCC1713,189.3712441264,4.7513904828,7.2,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,VCC1822,0,galaxy,Karachentsev et al. 2013 (UNGC),VCC1822,190.0433276787,6.8469459695,8.1,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,VCC2033,0,galaxy,Karachentsev et al. 2013 (UNGC),VCC2033,191.5187445213,8.4763902619,9.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,VV747,0,galaxy,Karachentsev et al. 2013 (UNGC),VV747,164.4458303813,36.2608372508,9.2,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,WHI B0619-07,0,galaxy,Karachentsev et al. 2013 (UNGC),WHI B0619-07,95.5574939115,-7.8377720312,8.4,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,[CKT2009]d0926+70,0,galaxy,Karachentsev et al. 2013 (UNGC),[CKT2009]d0926+70,141.6162514456,70.5066720805,3.93,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,[CKT2009]d0934+70,0,galaxy,Karachentsev et al. 2013 (UNGC),[CKT2009]d0934+70,143.5154184827,70.2158386526,3.66,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,[CKT2009]d0944+69,0,galaxy,Karachentsev et al. 2013 (UNGC),[CKT2009]d0944+69,146.0937520091,69.2111162926,3.98,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,[CKT2009]d0944+71,0,galaxy,Karachentsev et al. 2013 (UNGC),[CKT2009]d0944+71,146.1433364731,71.4825051788,3.39,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,[CKT2009]d0955+70,0,galaxy,Karachentsev et al. 2013 (UNGC),[CKT2009]d0955+70,148.8066699126,70.4080605809,3.93,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,[CKT2009]d0958+66,0,galaxy,Karachentsev et al. 2013 (UNGC),[CKT2009]d0958+66,149.7020851521,66.8497271935,4.04,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,[CKT2009]d1006+67,0,galaxy,Karachentsev et al. 2013 (UNGC),[CKT2009]d1006+67,151.6925023653,67.2011159579,3.87,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,[CKT2009]d1009+70,0,galaxy,Karachentsev et al. 2013 (UNGC),[CKT2009]d1009+70,152.3954208594,70.5486159125,9.0,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,[CKT2009]d1014+68,0,galaxy,Karachentsev et al. 2013 (UNGC),[CKT2009]d1014+68,153.7325035128,68.7575047131,4.57,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,[CKT2009]d1015+69,0,galaxy,Karachentsev et al. 2013 (UNGC),[CKT2009]d1015+69,153.7787536674,69.03750471,4.07,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,[CKT2009]d1028+70,0,galaxy,Karachentsev et al. 2013 (UNGC),[CKT2009]d1028+70,157.1654217526,70.233615586,4.0,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,[CKT2009]d1041+70,0,galaxy,Karachentsev et al. 2013 (UNGC),[CKT2009]d1041+70,160.3200056991,70.150837575,3.91,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,[KK2000] 03,0,galaxy,Karachentsev et al. 2013 (UNGC),[KK2000] 03,36.1779304227,-73.5127765552,4.1,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,[KK2000] 51,0,galaxy,Karachentsev et al. 2013 (UNGC),[KK2000] 51,191.089571472,-42.9397208049,3.6,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,[KK2000] 53,0,galaxy,Karachentsev et al. 2013 (UNGC),[KK2000] 53,197.8091554341,-38.9061103951,3.6,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,[KK2000] 54,0,galaxy,Karachentsev et al. 2013 (UNGC),[KK2000] 54,200.3849898676,-31.8863884449,4.6,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,[KK2000] 55,0,galaxy,Karachentsev et al. 2013 (UNGC),[KK2000] 55,200.5516547044,-42.730832907,3.94,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,[KK2000] 57,0,galaxy,Karachentsev et al. 2013 (UNGC),[KK2000] 57,205.4087380537,-42.581944533,3.93,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,[KK2000] 70,0,galaxy,Karachentsev et al. 2013 (UNGC),[KK2000] 70,286.7454086106,-63.965839355,8.3,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,[KK2000] 72,0,galaxy,Karachentsev et al. 2013 (UNGC),[KK2000] 72,288.0954089083,-63.8561171506,8.3,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,[KKH2011]S11,0,galaxy,Karachentsev et al. 2013 (UNGC),[KKH2011]S11,185.1254165583,47.4902798016,7.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,d1219+4705,0,galaxy,Karachentsev et al. 2013 (UNGC),d1219+4705,184.9033331299,47.092502046,7.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0
+,d1220+4649,0,galaxy,Karachentsev et al. 2013 (UNGC),d1220+4649,185.2291664191,46.8291686801,7.8,3.0,ok,ok,ok,0,0,0,0,0,0,0,not_checked_no_obsids,0

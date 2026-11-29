@@ -15,4 +15,6 @@ python -m venv .venv
 - Change the bin size and simulation settings in `lightcurves.py`.
 - Results go to `runs/<date>/`. Keep CIAO working data inside Ubuntu.
 
-`cluster/` holds catalogue inputs and map code. `flaresanddips/` holds simulations and fake-data checks. M104 study files are in [`projects/m104/`](projects/m104/).
+- `cluster/`: catalogue lists, search results and M104 maps.
+- `flaresanddips/`: light curves, simulations, fake-data checks and plots.
+- `runs/`: saved catalogue, extraction and analysis results.

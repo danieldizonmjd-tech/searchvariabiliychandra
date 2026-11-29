@@ -1,0 +1,246 @@
+<?xml version='1.0'?>
+<VOTABLE version="1.2"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.2 http://www.ivoa.net/xml/VOTable/v1.2"
+ xmlns="http://www.ivoa.net/xml/VOTable/v1.2">
+<!--
+ !  VOTable written by STIL version 3.0-3 (edu.harvard.cfa.tap.out.TapVOTableWriter)
+ !  at 2026-11-01T04:52:41
+ !-->
+<RESOURCE type="results">
+<INFO name='QUERY_STATUS' value='OK'/>
+<TABLE name="results">
+<FIELD arraysize="*" datatype="char" name="name">
+<DESCRIPTION>Source name in the format '2CXO Jhhmmss.s{+|-}ddmmss[X]'</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="ra" ucd="pos.eq.ra;meta.main" unit="deg">
+<DESCRIPTION>Source position, ICRS right ascension</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="dec" ucd="pos.eq.dec;meta.main" unit="deg">
+<DESCRIPTION>Source position, ICRS declination</DESCRIPTION>
+</FIELD>
+<FIELD datatype="int" name="obsid">
+<DESCRIPTION>Observation identifier</DESCRIPTION>
+<VALUES null='-2147483648'/>
+</FIELD>
+<FIELD datatype="int" name="obi">
+<DESCRIPTION>Observation interval number</DESCRIPTION>
+<VALUES null='-2147483648'/>
+</FIELD>
+<FIELD datatype="int" name="region_id">
+<DESCRIPTION>Detection region identifier (component number)</DESCRIPTION>
+<VALUES null='-2147483648'/>
+</FIELD>
+<FIELD datatype="double" name="livetime" unit="s">
+<DESCRIPTION>Effective single observation exposure time at the location of the detection, after applying the good time intervals and the deadtime correction factor</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="detector">
+<DESCRIPTION>Detector elements over which the background region bounding box dithers during the observation</DESCRIPTION>
+</FIELD>
+<DATA>
+<TABLEDATA>
+  <TR>
+    <TD>2CXO J172720.2-305001</TD>
+    <TD>261.8341356446508</TD>
+    <TD>-30.83372254284605</TD>
+    <TD>5511</TD>
+    <TD>1</TD>
+    <TD>104</TD>
+    <TD>14567.45466056</TD>
+    <TD>ACIS-3</TD>
+  </TR>
+  <TR>
+    <TD>2CXO J172720.2-305001</TD>
+    <TD>261.8341356446508</TD>
+    <TD>-30.83372254284605</TD>
+    <TD>6344</TD>
+    <TD>1</TD>
+    <TD>104</TD>
+    <TD>11816.41346247</TD>
+    <TD>ACIS-3</TD>
+  </TR>
+  <TR>
+    <TD>2CXO J172721.4-304530</TD>
+    <TD>261.8394308241908</TD>
+    <TD>-30.758531849202082</TD>
+    <TD>5511</TD>
+    <TD>1</TD>
+    <TD>71</TD>
+    <TD>14567.45466056</TD>
+    <TD>ACIS-3</TD>
+  </TR>
+  <TR>
+    <TD>2CXO J172721.4-304530</TD>
+    <TD>261.8394308241908</TD>
+    <TD>-30.758531849202082</TD>
+    <TD>6344</TD>
+    <TD>1</TD>
+    <TD>71</TD>
+    <TD>11816.41346247</TD>
+    <TD>ACIS-3</TD>
+  </TR>
+  <TR>
+    <TD>2CXO J172721.9-304650</TD>
+    <TD>261.8411259814104</TD>
+    <TD>-30.780548323467833</TD>
+    <TD>5511</TD>
+    <TD>1</TD>
+    <TD>16</TD>
+    <TD>14567.45466056</TD>
+    <TD>ACIS-3</TD>
+  </TR>
+  <TR>
+    <TD>2CXO J172721.9-304650</TD>
+    <TD>261.8411259814104</TD>
+    <TD>-30.780548323467833</TD>
+    <TD>6344</TD>
+    <TD>1</TD>
+    <TD>16</TD>
+    <TD>11816.41346247</TD>
+    <TD>ACIS-3</TD>
+  </TR>
+  <TR>
+    <TD>2CXO J172723.5-304555</TD>
+    <TD>261.84806903542244</TD>
+    <TD>-30.7653331460937</TD>
+    <TD>5511</TD>
+    <TD>1</TD>
+    <TD>19</TD>
+    <TD>14567.45466056</TD>
+    <TD>ACIS-3</TD>
+  </TR>
+  <TR>
+    <TD>2CXO J172723.5-304555</TD>
+    <TD>261.84806903542244</TD>
+    <TD>-30.7653331460937</TD>
+    <TD>6344</TD>
+    <TD>1</TD>
+    <TD>19</TD>
+    <TD>11816.41346247</TD>
+    <TD>ACIS-3</TD>
+  </TR>
+  <TR>
+    <TD>2CXO J172726.1-304851</TD>
+    <TD>261.8586405730093</TD>
+    <TD>-30.814308300640675</TD>
+    <TD>5511</TD>
+    <TD>1</TD>
+    <TD>163</TD>
+    <TD>14567.45466056</TD>
+    <TD>ACIS-3</TD>
+  </TR>
+  <TR>
+    <TD>2CXO J172726.1-304851</TD>
+    <TD>261.8586405730093</TD>
+    <TD>-30.814308300640675</TD>
+    <TD>6344</TD>
+    <TD>1</TD>
+    <TD>163</TD>
+    <TD>11816.41346247</TD>
+    <TD>ACIS-3</TD>
+  </TR>
+  <TR>
+    <TD>2CXO J172730.9-304933</TD>
+    <TD>261.8787238946935</TD>
+    <TD>-30.82590400250834</TD>
+    <TD>5511</TD>
+    <TD>1</TD>
+    <TD>39</TD>
+    <TD>14567.45466056</TD>
+    <TD>ACIS-3</TD>
+  </TR>
+  <TR>
+    <TD>2CXO J172730.9-304933</TD>
+    <TD>261.8787238946935</TD>
+    <TD>-30.82590400250834</TD>
+    <TD>6344</TD>
+    <TD>1</TD>
+    <TD>39</TD>
+    <TD>11816.41346247</TD>
+    <TD>ACIS-3</TD>
+  </TR>
+  <TR>
+    <TD>2CXO J172731.0-304751</TD>
+    <TD>261.87927451974383</TD>
+    <TD>-30.797631955497444</TD>
+    <TD>5511</TD>
+    <TD>1</TD>
+    <TD>42</TD>
+    <TD>14567.45466056</TD>
+    <TD>ACIS-3</TD>
+  </TR>
+  <TR>
+    <TD>2CXO J172731.0-304751</TD>
+    <TD>261.87927451974383</TD>
+    <TD>-30.797631955497444</TD>
+    <TD>6344</TD>
+    <TD>1</TD>
+    <TD>42</TD>
+    <TD>11816.41346247</TD>
+    <TD>ACIS-3</TD>
+  </TR>
+  <TR>
+    <TD>2CXO J172733.1-304807</TD>
+    <TD>261.88817501056315</TD>
+    <TD>-30.80220165075564</TD>
+    <TD>5511</TD>
+    <TD>1</TD>
+    <TD>219</TD>
+    <TD>14567.45466056</TD>
+    <TD>ACIS-3</TD>
+  </TR>
+  <TR>
+    <TD>2CXO J172733.1-304807</TD>
+    <TD>261.88817501056315</TD>
+    <TD>-30.80220165075564</TD>
+    <TD>6344</TD>
+    <TD>1</TD>
+    <TD>219</TD>
+    <TD>11816.41346247</TD>
+    <TD>ACIS-3</TD>
+  </TR>
+  <TR>
+    <TD>2CXO J172736.6-304843</TD>
+    <TD>261.90258679962176</TD>
+    <TD>-30.812206437586457</TD>
+    <TD>5511</TD>
+    <TD>1</TD>
+    <TD>40</TD>
+    <TD>14567.45466056</TD>
+    <TD>ACIS-3</TD>
+  </TR>
+  <TR>
+    <TD>2CXO J172736.6-304843</TD>
+    <TD>261.90258679962176</TD>
+    <TD>-30.812206437586457</TD>
+    <TD>6344</TD>
+    <TD>1</TD>
+    <TD>40</TD>
+    <TD>11816.41346247</TD>
+    <TD>ACIS-3</TD>
+  </TR>
+  <TR>
+    <TD>2CXO J172737.0-305100</TD>
+    <TD>261.90429475705696</TD>
+    <TD>-30.85008692424672</TD>
+    <TD>5511</TD>
+    <TD>1</TD>
+    <TD>193</TD>
+    <TD>14567.41414023</TD>
+    <TD>ACIS-2</TD>
+  </TR>
+  <TR>
+    <TD>2CXO J172737.0-305100</TD>
+    <TD>261.90429475705696</TD>
+    <TD>-30.85008692424672</TD>
+    <TD>6344</TD>
+    <TD>1</TD>
+    <TD>193</TD>
+    <TD>11816.41346247</TD>
+    <TD>ACIS-2</TD>
+  </TR>
+</TABLEDATA>
+</DATA>
+</TABLE>
+</RESOURCE>
+</VOTABLE>

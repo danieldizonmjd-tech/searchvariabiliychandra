@@ -1,0 +1,40 @@
+{
+  "run_folder": "/mnt/c/Users/ddizo/Downloads/m104_lc/runs/20261129-102303-863258",
+  "data_folder": "/home/ddizo/chandra_work",
+  "packages_folder": "/mnt/c/Users/ddizo/Downloads/m104_lc/runs/packages",
+  "raw_bin_seconds": 10,
+  "energy_min": 500,
+  "energy_max": 7000,
+  "jobs": [
+    {
+      "source_id": "2CXO J124008.2-113938",
+      "source": "J124008.236023-113938.36986",
+      "obsid": 1586,
+      "ra_deg": 190.03431676217235,
+      "dec_deg": -11.660658293679184,
+      "targets": [
+        "M104 GC 004"
+      ]
+    },
+    {
+      "source_id": "2CXO J124008.2-113938",
+      "source": "J124008.236023-113938.36986",
+      "obsid": 9532,
+      "ra_deg": 190.03431676217235,
+      "dec_deg": -11.660658293679184,
+      "targets": [
+        "M104 GC 004"
+      ]
+    },
+    {
+      "source_id": "2CXO J124008.2-113938",
+      "source": "J124008.236023-113938.36986",
+      "obsid": 9533,
+      "ra_deg": 190.03431676217235,
+      "dec_deg": -11.660658293679184,
+      "targets": [
+        "M104 GC 004"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+<?xml version='1.0'?>
+<VOTABLE version="1.2"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.2 http://www.ivoa.net/xml/VOTable/v1.2"
+ xmlns="http://www.ivoa.net/xml/VOTable/v1.2">
+<!--
+ !  VOTable written by STIL version 3.0-3 (edu.harvard.cfa.tap.out.TapVOTableWriter)
+ !  at 2026-11-01T10:27:00
+ !-->
+<RESOURCE type="results">
+<INFO name='QUERY_STATUS' value='OK'/>
+<TABLE name="results">
+<FIELD datatype="int" name="obsid" ucd="meta.id">
+<DESCRIPTION>Chandra observation identifier</DESCRIPTION>
+<VALUES null='-2147483648'/>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="instrument" ucd="meta.id;instr">
+<DESCRIPTION>Instrument: ACIS, ACIS-I, ACIS-S, HRC, HRC-I, HRC-S</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="exposure_time" ucd="time.duration;obs.exposure" unit="ks">
+<DESCRIPTION>Total exposure time</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="target_name" ucd="meta.id;src">
+<DESCRIPTION>Target name</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="status" ucd="meta.code.qual">
+<DESCRIPTION>Observation status: unobserved, scheduled, observed, archived</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="start_date" ucd="time.start" xtype="adql:TIMESTAMP">
+<DESCRIPTION>Start date of the observation (UTC)</DESCRIPTION>
+</FIELD>
+<DATA>
+<TABLEDATA>
+  <TR>
+    <TD>1564</TD>
+    <TD>ACIS-S</TD>
+    <TD>5.144175461153299</TD>
+    <TD>UGC4305</TD>
+    <TD>archived</TD>
+    <TD>2001-11-02T06:26:46</TD>
+  </TR>
+  <TR>
+    <TD>3816</TD>
+    <TD>HRC-I</TD>
+    <TD>4.8696958259186</TD>
+    <TD>HOLMBERGIIULX</TD>
+    <TD>archived</TD>
+    <TD>2003-07-03T05:55:16</TD>
+  </TR>
+  <TR>
+    <TD>5933</TD>
+    <TD>ACIS-S</TD>
+    <TD>96.96325126719701</TD>
+    <TD>HOLMBERGIIX-1</TD>
+    <TD>archived</TD>
+    <TD>2005-07-06T11:35:03</TD>
+  </TR>
+  <TR>
+    <TD>15771</TD>
+    <TD>ACIS-S</TD>
+    <TD>11.853419725192</TD>
+    <TD>HOLMBERGIIX-1</TD>
+    <TD>archived</TD>
+    <TD>2014-05-25T03:20:45</TD>
+  </TR>
+  <TR>
+    <TD>28102</TD>
+    <TD>ACIS-I</TD>
+    <TD>9.465886504976101</TD>
+    <TD>UGC4305</TD>
+    <TD>archived</TD>
+    <TD>2024-03-31T20:00:22</TD>
+  </TR>
+</TABLEDATA>
+</DATA>
+</TABLE>
+</RESOURCE>
+</VOTABLE>

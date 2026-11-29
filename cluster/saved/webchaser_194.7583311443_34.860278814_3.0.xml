@@ -1,0 +1,78 @@
+<?xml version='1.0'?>
+<VOTABLE version="1.2"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.2 http://www.ivoa.net/xml/VOTable/v1.2"
+ xmlns="http://www.ivoa.net/xml/VOTable/v1.2">
+<!--
+ !  VOTable written by STIL version 3.0-3 (edu.harvard.cfa.tap.out.TapVOTableWriter)
+ !  at 2026-11-01T10:39:55
+ !-->
+<RESOURCE type="results">
+<INFO name='QUERY_STATUS' value='OK'/>
+<TABLE name="results">
+<FIELD datatype="int" name="obsid" ucd="meta.id">
+<DESCRIPTION>Chandra observation identifier</DESCRIPTION>
+<VALUES null='-2147483648'/>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="instrument" ucd="meta.id;instr">
+<DESCRIPTION>Instrument: ACIS, ACIS-I, ACIS-S, HRC, HRC-I, HRC-S</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="exposure_time" ucd="time.duration;obs.exposure" unit="ks">
+<DESCRIPTION>Total exposure time</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="target_name" ucd="meta.id;src">
+<DESCRIPTION>Target name</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="status" ucd="meta.code.qual">
+<DESCRIPTION>Observation status: unobserved, scheduled, observed, archived</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="start_date" ucd="time.start" xtype="adql:TIMESTAMP">
+<DESCRIPTION>Start date of the observation (UTC)</DESCRIPTION>
+</FIELD>
+<DATA>
+<TABLEDATA>
+  <TR>
+    <TD>12473</TD>
+    <TD>ACIS-I</TD>
+    <TD>19.782702696526997</TD>
+    <TD>NGC4861</TD>
+    <TD>archived</TD>
+    <TD>2012-01-03T16:29:10</TD>
+  </TR>
+  <TR>
+    <TD>19497</TD>
+    <TD>ACIS-S</TD>
+    <TD>24.515347512631</TD>
+    <TD>MRK59</TD>
+    <TD>archived</TD>
+    <TD>2018-03-07T11:50:43</TD>
+  </TR>
+  <TR>
+    <TD>20992</TD>
+    <TD>ACIS-S</TD>
+    <TD>58.460854179710005</TD>
+    <TD>MRK59</TD>
+    <TD>archived</TD>
+    <TD>2018-03-11T10:56:22</TD>
+  </TR>
+  <TR>
+    <TD>20993</TD>
+    <TD>ACIS-S</TD>
+    <TD>27.691500480518</TD>
+    <TD>MRK59</TD>
+    <TD>archived</TD>
+    <TD>2018-03-16T03:59:45</TD>
+  </TR>
+  <TR>
+    <TD>21036</TD>
+    <TD>ACIS-S</TD>
+    <TD>37.778659588228</TD>
+    <TD>MRK59</TD>
+    <TD>archived</TD>
+    <TD>2018-03-16T23:19:59</TD>
+  </TR>
+</TABLEDATA>
+</DATA>
+</TABLE>
+</RESOURCE>
+</VOTABLE>

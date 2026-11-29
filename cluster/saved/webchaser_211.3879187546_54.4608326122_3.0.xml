@@ -1,0 +1,78 @@
+<?xml version='1.0'?>
+<VOTABLE version="1.2"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.2 http://www.ivoa.net/xml/VOTable/v1.2"
+ xmlns="http://www.ivoa.net/xml/VOTable/v1.2">
+<!--
+ !  VOTable written by STIL version 3.0-3 (edu.harvard.cfa.tap.out.TapVOTableWriter)
+ !  at 2026-11-01T10:44:08
+ !-->
+<RESOURCE type="results">
+<INFO name='QUERY_STATUS' value='OK'/>
+<TABLE name="results">
+<FIELD datatype="int" name="obsid" ucd="meta.id">
+<DESCRIPTION>Chandra observation identifier</DESCRIPTION>
+<VALUES null='-2147483648'/>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="instrument" ucd="meta.id;instr">
+<DESCRIPTION>Instrument: ACIS, ACIS-I, ACIS-S, HRC, HRC-I, HRC-S</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="exposure_time" ucd="time.duration;obs.exposure" unit="ks">
+<DESCRIPTION>Total exposure time</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="target_name" ucd="meta.id;src">
+<DESCRIPTION>Target name</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="status" ucd="meta.code.qual">
+<DESCRIPTION>Observation status: unobserved, scheduled, observed, archived</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="start_date" ucd="time.start" xtype="adql:TIMESTAMP">
+<DESCRIPTION>Start date of the observation (UTC)</DESCRIPTION>
+</FIELD>
+<DATA>
+<TABLEDATA>
+  <TR>
+    <TD>2065</TD>
+    <TD>ACIS-S</TD>
+    <TD>9.630075238985901</TD>
+    <TD>NGC5457</TD>
+    <TD>archived</TD>
+    <TD>2000-10-29T08:04:32</TD>
+  </TR>
+  <TR>
+    <TD>2779</TD>
+    <TD>ACIS-S</TD>
+    <TD>14.276574804827</TD>
+    <TD>NGC5471B</TD>
+    <TD>archived</TD>
+    <TD>2002-10-31T17:27:29</TD>
+  </TR>
+  <TR>
+    <TD>4736</TD>
+    <TD>ACIS-S</TD>
+    <TD>77.35038107091701</TD>
+    <TD>M101</TD>
+    <TD>archived</TD>
+    <TD>2004-11-01T18:42:05</TD>
+  </TR>
+  <TR>
+    <TD>6152</TD>
+    <TD>ACIS-S</TD>
+    <TD>44.090648063848</TD>
+    <TD>M101</TD>
+    <TD>archived</TD>
+    <TD>2004-11-07T07:02:50</TD>
+  </TR>
+  <TR>
+    <TD>28110</TD>
+    <TD>ACIS-I</TD>
+    <TD>20.320563156502</TD>
+    <TD>NGC5477</TD>
+    <TD>archived</TD>
+    <TD>2024-06-16T16:16:09</TD>
+  </TR>
+</TABLEDATA>
+</DATA>
+</TABLE>
+</RESOURCE>
+</VOTABLE>

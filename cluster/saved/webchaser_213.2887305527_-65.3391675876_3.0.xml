@@ -1,0 +1,278 @@
+<?xml version='1.0'?>
+<VOTABLE version="1.2"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.2 http://www.ivoa.net/xml/VOTable/v1.2"
+ xmlns="http://www.ivoa.net/xml/VOTable/v1.2">
+<!--
+ !  VOTable written by STIL version 3.0-3 (edu.harvard.cfa.tap.out.TapVOTableWriter)
+ !  at 2026-11-01T10:44:14
+ !-->
+<RESOURCE type="results">
+<INFO name='QUERY_STATUS' value='OK'/>
+<TABLE name="results">
+<FIELD datatype="int" name="obsid" ucd="meta.id">
+<DESCRIPTION>Chandra observation identifier</DESCRIPTION>
+<VALUES null='-2147483648'/>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="instrument" ucd="meta.id;instr">
+<DESCRIPTION>Instrument: ACIS, ACIS-I, ACIS-S, HRC, HRC-I, HRC-S</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="exposure_time" ucd="time.duration;obs.exposure" unit="ks">
+<DESCRIPTION>Total exposure time</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="target_name" ucd="meta.id;src">
+<DESCRIPTION>Target name</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="status" ucd="meta.code.qual">
+<DESCRIPTION>Observation status: unobserved, scheduled, observed, archived</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="start_date" ucd="time.start" xtype="adql:TIMESTAMP">
+<DESCRIPTION>Start date of the observation (UTC)</DESCRIPTION>
+</FIELD>
+<DATA>
+<TABLEDATA>
+  <TR>
+    <TD>355</TD>
+    <TD>ACIS-S</TD>
+    <TD>1.3156172778750999</TD>
+    <TD>CIRCINUSGALAXY</TD>
+    <TD>archived</TD>
+    <TD>2000-01-16T10:18:17</TD>
+  </TR>
+  <TR>
+    <TD>356</TD>
+    <TD>ACIS-S</TD>
+    <TD>24.718711817873</TD>
+    <TD>CIRCINUSGALAXY</TD>
+    <TD>archived</TD>
+    <TD>2000-03-14T07:46:18</TD>
+  </TR>
+  <TR>
+    <TD>365</TD>
+    <TD>ACIS-S</TD>
+    <TD>4.974386941539501</TD>
+    <TD>CIRCINUSGALAXY</TD>
+    <TD>archived</TD>
+    <TD>2000-03-14T06:01:26</TD>
+  </TR>
+  <TR>
+    <TD>374</TD>
+    <TD>ACIS-S</TD>
+    <TD>7.118050872218101</TD>
+    <TD>CIRCINUSGALAXY</TD>
+    <TD>archived</TD>
+    <TD>2000-06-15T22:01:09</TD>
+  </TR>
+  <TR>
+    <TD>2454</TD>
+    <TD>ACIS-S</TD>
+    <TD>4.3979957091636</TD>
+    <TD>CIRCINUSGALAXY</TD>
+    <TD>archived</TD>
+    <TD>2001-05-02T16:02:48</TD>
+  </TR>
+  <TR>
+    <TD>4770</TD>
+    <TD>ACIS-S</TD>
+    <TD>55.028191750519994</TD>
+    <TD>CIRCINUSGALAXY</TD>
+    <TD>archived</TD>
+    <TD>2004-06-02T12:40:42</TD>
+  </TR>
+  <TR>
+    <TD>4771</TD>
+    <TD>ACIS-S</TD>
+    <TD>58.967977109709</TD>
+    <TD>CIRCINUSGALAXY</TD>
+    <TD>archived</TD>
+    <TD>2004-11-28T18:26:32</TD>
+  </TR>
+  <TR>
+    <TD>9140</TD>
+    <TD>ACIS-S</TD>
+    <TD>48.762669073527</TD>
+    <TD>SN1996CR</TD>
+    <TD>archived</TD>
+    <TD>2008-10-26T10:24:46</TD>
+  </TR>
+  <TR>
+    <TD>10223</TD>
+    <TD>ACIS-S</TD>
+    <TD>102.93394352981</TD>
+    <TD>SN1996CR</TD>
+    <TD>archived</TD>
+    <TD>2008-12-15T15:46:15</TD>
+  </TR>
+  <TR>
+    <TD>10224</TD>
+    <TD>ACIS-S</TD>
+    <TD>77.099909849881</TD>
+    <TD>SN1996CR</TD>
+    <TD>archived</TD>
+    <TD>2008-12-23T11:25:12</TD>
+  </TR>
+  <TR>
+    <TD>10225</TD>
+    <TD>ACIS-S</TD>
+    <TD>67.888919374437</TD>
+    <TD>SN1996CR</TD>
+    <TD>archived</TD>
+    <TD>2008-12-26T04:02:06</TD>
+  </TR>
+  <TR>
+    <TD>10226</TD>
+    <TD>ACIS-S</TD>
+    <TD>19.672323913299</TD>
+    <TD>SN1996CR</TD>
+    <TD>archived</TD>
+    <TD>2008-12-08T17:57:06</TD>
+  </TR>
+  <TR>
+    <TD>10832</TD>
+    <TD>ACIS-S</TD>
+    <TD>20.607985367148</TD>
+    <TD>SN1996CR</TD>
+    <TD>archived</TD>
+    <TD>2008-12-19T18:15:08</TD>
+  </TR>
+  <TR>
+    <TD>10833</TD>
+    <TD>ACIS-S</TD>
+    <TD>28.364232220427002</TD>
+    <TD>SN1996CR</TD>
+    <TD>archived</TD>
+    <TD>2008-12-22T07:29:35</TD>
+  </TR>
+  <TR>
+    <TD>10842</TD>
+    <TD>ACIS-S</TD>
+    <TD>36.743972641162</TD>
+    <TD>SN1996CR</TD>
+    <TD>archived</TD>
+    <TD>2008-12-27T12:03:26</TD>
+  </TR>
+  <TR>
+    <TD>10843</TD>
+    <TD>ACIS-S</TD>
+    <TD>57.008191902168</TD>
+    <TD>SN1996CR</TD>
+    <TD>archived</TD>
+    <TD>2008-12-29T10:10:49</TD>
+  </TR>
+  <TR>
+    <TD>10844</TD>
+    <TD>ACIS-S</TD>
+    <TD>27.174381687767</TD>
+    <TD>SN1996CR</TD>
+    <TD>archived</TD>
+    <TD>2008-12-24T23:17:37</TD>
+  </TR>
+  <TR>
+    <TD>10850</TD>
+    <TD>ACIS-S</TD>
+    <TD>13.84900736378</TD>
+    <TD>SN1996CR</TD>
+    <TD>archived</TD>
+    <TD>2009-03-03T00:43:18</TD>
+  </TR>
+  <TR>
+    <TD>10872</TD>
+    <TD>ACIS-S</TD>
+    <TD>16.532748010818004</TD>
+    <TD>SN1996CR</TD>
+    <TD>archived</TD>
+    <TD>2009-03-04T15:29:52</TD>
+  </TR>
+  <TR>
+    <TD>10873</TD>
+    <TD>ACIS-S</TD>
+    <TD>18.102535962058997</TD>
+    <TD>SN1996CR</TD>
+    <TD>archived</TD>
+    <TD>2009-03-01T23:28:35</TD>
+  </TR>
+  <TR>
+    <TD>10937</TD>
+    <TD>ACIS-S</TD>
+    <TD>18.309086519794</TD>
+    <TD>SN1996CR</TD>
+    <TD>archived</TD>
+    <TD>2009-12-28T21:10:27</TD>
+  </TR>
+  <TR>
+    <TD>12823</TD>
+    <TD>ACIS-S</TD>
+    <TD>152.35985332267</TD>
+    <TD>CIRCINUSGALAXY</TD>
+    <TD>archived</TD>
+    <TD>2010-12-17T18:10:27</TD>
+  </TR>
+  <TR>
+    <TD>12824</TD>
+    <TD>ACIS-S</TD>
+    <TD>38.88792702225</TD>
+    <TD>CIRCINUSGALAXY</TD>
+    <TD>archived</TD>
+    <TD>2010-12-24T03:38:54</TD>
+  </TR>
+  <TR>
+    <TD>21688</TD>
+    <TD>ACIS-S</TD>
+    <TD>27.64237284615</TD>
+    <TD>SN1996CR</TD>
+    <TD>archived</TD>
+    <TD>2018-11-27T21:04:52</TD>
+  </TR>
+  <TR>
+    <TD>21974</TD>
+    <TD>ACIS-S</TD>
+    <TD>20.984013917431998</TD>
+    <TD>SN1996CR</TD>
+    <TD>archived</TD>
+    <TD>2018-11-30T18:07:40</TD>
+  </TR>
+  <TR>
+    <TD>25365</TD>
+    <TD>ACIS-S</TD>
+    <TD>9.3282791485003</TD>
+    <TD>CIRCINUSGALAXY</TD>
+    <TD>archived</TD>
+    <TD>2022-07-11T19:15:09</TD>
+  </TR>
+  <TR>
+    <TD>25366</TD>
+    <TD>ACIS-S</TD>
+    <TD>9.328272792096302</TD>
+    <TD>CIRCINUSGALAXY</TD>
+    <TD>archived</TD>
+    <TD>2022-07-24T14:49:11</TD>
+  </TR>
+  <TR>
+    <TD>26037</TD>
+    <TD>ACIS-S</TD>
+    <TD>39.181852696881</TD>
+    <TD>CIRCINUSGALAXY</TD>
+    <TD>archived</TD>
+    <TD>2022-07-22T15:18:53</TD>
+  </TR>
+  <TR>
+    <TD>26091</TD>
+    <TD>ACIS-S</TD>
+    <TD>29.405748145535</TD>
+    <TD>CIRCINUSGALAXY</TD>
+    <TD>archived</TD>
+    <TD>2022-07-28T06:05:30</TD>
+  </TR>
+  <TR>
+    <TD>62877</TD>
+    <TD>ACIS-S</TD>
+    <TD>60.22081307871</TD>
+    <TD>CIRCINUSGALAXY</TD>
+    <TD>archived</TD>
+    <TD>2000-06-16T00:38:28</TD>
+  </TR>
+</TABLEDATA>
+</DATA>
+</TABLE>
+</RESOURCE>
+</VOTABLE>

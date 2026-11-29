@@ -1,0 +1,166 @@
+<?xml version='1.0'?>
+<VOTABLE version="1.2"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.2 http://www.ivoa.net/xml/VOTable/v1.2"
+ xmlns="http://www.ivoa.net/xml/VOTable/v1.2">
+<!--
+ !  VOTable written by STIL version 3.0-3 (edu.harvard.cfa.tap.out.TapVOTableWriter)
+ !  at 2026-11-01T10:30:37
+ !-->
+<RESOURCE type="results">
+<INFO name='QUERY_STATUS' value='OK'/>
+<TABLE name="results">
+<FIELD datatype="int" name="obsid" ucd="meta.id">
+<DESCRIPTION>Chandra observation identifier</DESCRIPTION>
+<VALUES null='-2147483648'/>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="instrument" ucd="meta.id;instr">
+<DESCRIPTION>Instrument: ACIS, ACIS-I, ACIS-S, HRC, HRC-I, HRC-S</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="exposure_time" ucd="time.duration;obs.exposure" unit="ks">
+<DESCRIPTION>Total exposure time</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="target_name" ucd="meta.id;src">
+<DESCRIPTION>Target name</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="status" ucd="meta.code.qual">
+<DESCRIPTION>Observation status: unobserved, scheduled, observed, archived</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="start_date" ucd="time.start" xtype="adql:TIMESTAMP">
+<DESCRIPTION>Start date of the observation (UTC)</DESCRIPTION>
+</FIELD>
+<DATA>
+<TABLEDATA>
+  <TR>
+    <TD>14896</TD>
+    <TD>ACIS-S</TD>
+    <TD>29.279379029658</TD>
+    <TD>DDO75</TD>
+    <TD>archived</TD>
+    <TD>2013-03-21T01:28:17</TD>
+  </TR>
+  <TR>
+    <TD>28101</TD>
+    <TD>ACIS-S</TD>
+    <TD>17.348004453735</TD>
+    <TD>SEXTANSA</TD>
+    <TD>archived</TD>
+    <TD>2025-02-01T03:49:23</TD>
+  </TR>
+  <TR>
+    <TD>28529</TD>
+    <TD>ACIS-S</TD>
+    <TD>29.559548384633004</TD>
+    <TD>SEXTANSA</TD>
+    <TD>archived</TD>
+    <TD>2025-04-23T04:53:39</TD>
+  </TR>
+  <TR>
+    <TD>28530</TD>
+    <TD>ACIS-S</TD>
+    <TD>23.757779973264</TD>
+    <TD>SEXTANSA</TD>
+    <TD>archived</TD>
+    <TD>2025-05-23T02:45:57</TD>
+  </TR>
+  <TR>
+    <TD>28531</TD>
+    <TD>ACIS-S</TD>
+    <TD>14.880076084745</TD>
+    <TD>SEXTANSA</TD>
+    <TD>archived</TD>
+    <TD>2025-02-04T03:02:45</TD>
+  </TR>
+  <TR>
+    <TD>28532</TD>
+    <TD>ACIS-S</TD>
+    <TD>12.713319781961</TD>
+    <TD>SEXTANSA</TD>
+    <TD>archived</TD>
+    <TD>2025-02-21T01:41:10</TD>
+  </TR>
+  <TR>
+    <TD>28533</TD>
+    <TD>ACIS-S</TD>
+    <TD>14.880435640439</TD>
+    <TD>SEXTANSA</TD>
+    <TD>archived</TD>
+    <TD>2025-04-11T13:39:01</TD>
+  </TR>
+  <TR>
+    <TD>28534</TD>
+    <TD>ACIS-S</TD>
+    <TD>16.977578931591</TD>
+    <TD>SEXTANSA</TD>
+    <TD>archived</TD>
+    <TD>2025-05-22T12:48:12</TD>
+  </TR>
+  <TR>
+    <TD>28535</TD>
+    <TD>ACIS-S</TD>
+    <TD>16.853641861099</TD>
+    <TD>SEXTANSA</TD>
+    <TD>archived</TD>
+    <TD>2025-06-10T16:24:57</TD>
+  </TR>
+  <TR>
+    <TD>30750</TD>
+    <TD>ACIS-S</TD>
+    <TD>18.825418210502</TD>
+    <TD>SEXTANSA</TD>
+    <TD>archived</TD>
+    <TD>2025-02-01T15:22:01</TD>
+  </TR>
+  <TR>
+    <TD>30751</TD>
+    <TD>ACIS-S</TD>
+    <TD>13.402576315667</TD>
+    <TD>SEXTANSA</TD>
+    <TD>archived</TD>
+    <TD>2025-02-02T16:53:42</TD>
+  </TR>
+  <TR>
+    <TD>30768</TD>
+    <TD>ACIS-S</TD>
+    <TD>13.891958014364</TD>
+    <TD>SEXTANSA</TD>
+    <TD>archived</TD>
+    <TD>2025-02-04T12:49:21</TD>
+  </TR>
+  <TR>
+    <TD>30799</TD>
+    <TD>ACIS-S</TD>
+    <TD>15.865953752664</TD>
+    <TD>SEXTANSA</TD>
+    <TD>archived</TD>
+    <TD>2025-02-22T06:01:58</TD>
+  </TR>
+  <TR>
+    <TD>30889</TD>
+    <TD>ACIS-S</TD>
+    <TD>17.345710677926</TD>
+    <TD>SEXTANSA</TD>
+    <TD>archived</TD>
+    <TD>2025-04-13T16:35:14</TD>
+  </TR>
+  <TR>
+    <TD>30931</TD>
+    <TD>ACIS-S</TD>
+    <TD>9.9498855654645</TD>
+    <TD>SEXTANSA</TD>
+    <TD>archived</TD>
+    <TD>2025-05-23T22:12:54</TD>
+  </TR>
+  <TR>
+    <TD>30962</TD>
+    <TD>ACIS-S</TD>
+    <TD>21.290742640675997</TD>
+    <TD>SEXTANSA</TD>
+    <TD>archived</TD>
+    <TD>2025-06-13T08:38:49</TD>
+  </TR>
+</TABLEDATA>
+</DATA>
+</TABLE>
+</RESOURCE>
+</VOTABLE>

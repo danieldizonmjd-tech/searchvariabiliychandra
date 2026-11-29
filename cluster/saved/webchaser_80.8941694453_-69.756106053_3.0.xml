@@ -1,0 +1,254 @@
+<?xml version='1.0'?>
+<VOTABLE version="1.2"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.2 http://www.ivoa.net/xml/VOTable/v1.2"
+ xmlns="http://www.ivoa.net/xml/VOTable/v1.2">
+<!--
+ !  VOTable written by STIL version 3.0-3 (edu.harvard.cfa.tap.out.TapVOTableWriter)
+ !  at 2026-11-01T10:25:19
+ !-->
+<RESOURCE type="results">
+<INFO name='QUERY_STATUS' value='OK'/>
+<TABLE name="results">
+<FIELD datatype="int" name="obsid" ucd="meta.id">
+<DESCRIPTION>Chandra observation identifier</DESCRIPTION>
+<VALUES null='-2147483648'/>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="instrument" ucd="meta.id;instr">
+<DESCRIPTION>Instrument: ACIS, ACIS-I, ACIS-S, HRC, HRC-I, HRC-S</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="exposure_time" ucd="time.duration;obs.exposure" unit="ks">
+<DESCRIPTION>Total exposure time</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="target_name" ucd="meta.id;src">
+<DESCRIPTION>Target name</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="status" ucd="meta.code.qual">
+<DESCRIPTION>Observation status: unobserved, scheduled, observed, archived</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="start_date" ucd="time.start" xtype="adql:TIMESTAMP">
+<DESCRIPTION>Start date of the observation (UTC)</DESCRIPTION>
+</FIELD>
+<DATA>
+<TABLEDATA>
+  <TR>
+    <TD>1282</TD>
+    <TD>HRC-I</TD>
+    <TD>21.755245261597</TD>
+    <TD>LMCN132D</TD>
+    <TD>archived</TD>
+    <TD>1999-08-30T17:04:06</TD>
+  </TR>
+  <TR>
+    <TD>1297</TD>
+    <TD>HRC-I</TD>
+    <TD>16.45576651506</TD>
+    <TD>LMCN132D</TD>
+    <TD>archived</TD>
+    <TD>1999-09-01T22:52:49</TD>
+  </TR>
+  <TR>
+    <TD>5532</TD>
+    <TD>ACIS-S</TD>
+    <TD>44.586038296435</TD>
+    <TD>LMCN132D</TD>
+    <TD>archived</TD>
+    <TD>2006-01-09T10:35:03</TD>
+  </TR>
+  <TR>
+    <TD>7259</TD>
+    <TD>ACIS-S</TD>
+    <TD>24.846168737059</TD>
+    <TD>LMCN132D</TD>
+    <TD>archived</TD>
+    <TD>2006-01-10T18:32:27</TD>
+  </TR>
+  <TR>
+    <TD>7266</TD>
+    <TD>ACIS-S</TD>
+    <TD>19.895903866155</TD>
+    <TD>LMCN132D</TD>
+    <TD>archived</TD>
+    <TD>2006-01-15T18:24:04</TD>
+  </TR>
+  <TR>
+    <TD>14030</TD>
+    <TD>ACIS-I</TD>
+    <TD>29.588486508645</TD>
+    <TD>LMCN127A</TD>
+    <TD>archived</TD>
+    <TD>2012-11-30T17:19:20</TD>
+  </TR>
+  <TR>
+    <TD>21362</TD>
+    <TD>ACIS-S</TD>
+    <TD>34.432876375854</TD>
+    <TD>LMCN132D</TD>
+    <TD>archived</TD>
+    <TD>2019-03-27T13:42:25</TD>
+  </TR>
+  <TR>
+    <TD>21881</TD>
+    <TD>ACIS-S</TD>
+    <TD>23.264409419294</TD>
+    <TD>LMCN132D</TD>
+    <TD>archived</TD>
+    <TD>2019-10-04T04:27:42</TD>
+  </TR>
+  <TR>
+    <TD>21882</TD>
+    <TD>ACIS-S</TD>
+    <TD>34.595367497451996</TD>
+    <TD>LMCN132D</TD>
+    <TD>archived</TD>
+    <TD>2020-05-30T15:07:00</TD>
+  </TR>
+  <TR>
+    <TD>21883</TD>
+    <TD>ACIS-S</TD>
+    <TD>32.619961478285</TD>
+    <TD>LMCN132D</TD>
+    <TD>archived</TD>
+    <TD>2020-05-31T09:04:37</TD>
+  </TR>
+  <TR>
+    <TD>21884</TD>
+    <TD>ACIS-S</TD>
+    <TD>42.493343296138</TD>
+    <TD>LMCN132D</TD>
+    <TD>archived</TD>
+    <TD>2020-06-09T13:02:07</TD>
+  </TR>
+  <TR>
+    <TD>21887</TD>
+    <TD>ACIS-S</TD>
+    <TD>51.371565867099</TD>
+    <TD>LMCN132D</TD>
+    <TD>archived</TD>
+    <TD>2020-06-10T11:46:50</TD>
+  </TR>
+  <TR>
+    <TD>22740</TD>
+    <TD>ACIS-S</TD>
+    <TD>19.787567342005996</TD>
+    <TD>LMCN132D</TD>
+    <TD>archived</TD>
+    <TD>2019-09-26T01:00:10</TD>
+  </TR>
+  <TR>
+    <TD>22853</TD>
+    <TD>ACIS-S</TD>
+    <TD>19.788821689128</TD>
+    <TD>LMCN132D</TD>
+    <TD>archived</TD>
+    <TD>2019-09-22T05:29:56</TD>
+  </TR>
+  <TR>
+    <TD>22858</TD>
+    <TD>ACIS-S</TD>
+    <TD>19.788821689128</TD>
+    <TD>LMCN132D</TD>
+    <TD>archived</TD>
+    <TD>2019-09-27T19:58:00</TD>
+  </TR>
+  <TR>
+    <TD>22859</TD>
+    <TD>ACIS-S</TD>
+    <TD>18.802959186009</TD>
+    <TD>LMCN132D</TD>
+    <TD>archived</TD>
+    <TD>2019-09-28T13:44:13</TD>
+  </TR>
+  <TR>
+    <TD>22860</TD>
+    <TD>ACIS-S</TD>
+    <TD>17.812387117220002</TD>
+    <TD>LMCN132D</TD>
+    <TD>archived</TD>
+    <TD>2019-10-06T11:42:36</TD>
+  </TR>
+  <TR>
+    <TD>23270</TD>
+    <TD>ACIS-S</TD>
+    <TD>27.685381488035</TD>
+    <TD>LMCN132D</TD>
+    <TD>archived</TD>
+    <TD>2020-05-29T23:09:53</TD>
+  </TR>
+  <TR>
+    <TD>23277</TD>
+    <TD>ACIS-S</TD>
+    <TD>14.853096319027</TD>
+    <TD>LMCN132D</TD>
+    <TD>archived</TD>
+    <TD>2020-06-08T11:45:56</TD>
+  </TR>
+  <TR>
+    <TD>25206</TD>
+    <TD>HRC-I</TD>
+    <TD>12.194170477976</TD>
+    <TD>LMCN132D</TD>
+    <TD>archived</TD>
+    <TD>2023-06-11T23:43:35</TD>
+  </TR>
+  <TR>
+    <TD>26016</TD>
+    <TD>HRC-I</TD>
+    <TD>12.180943843761</TD>
+    <TD>LMCN132D</TD>
+    <TD>archived</TD>
+    <TD>2023-06-23T04:03:00</TD>
+  </TR>
+  <TR>
+    <TD>26170</TD>
+    <TD>HRC-I</TD>
+    <TD>12.302854844462999</TD>
+    <TD>LMCN132D</TD>
+    <TD>archived</TD>
+    <TD>2023-06-18T18:04:41</TD>
+  </TR>
+  <TR>
+    <TD>26171</TD>
+    <TD>HRC-I</TD>
+    <TD>12.409016633343999</TD>
+    <TD>LMCN132D</TD>
+    <TD>archived</TD>
+    <TD>2023-08-04T10:42:36</TD>
+  </TR>
+  <TR>
+    <TD>27497</TD>
+    <TD>HRC-I</TD>
+    <TD>11.787020165926</TD>
+    <TD>LMCN132D</TD>
+    <TD>archived</TD>
+    <TD>2023-08-04T23:34:54</TD>
+  </TR>
+  <TR>
+    <TD>27498</TD>
+    <TD>HRC-I</TD>
+    <TD>11.873251807232</TD>
+    <TD>LMCN132D</TD>
+    <TD>archived</TD>
+    <TD>2023-07-18T00:18:52</TD>
+  </TR>
+  <TR>
+    <TD>27499</TD>
+    <TD>HRC-I</TD>
+    <TD>12.231353608072</TD>
+    <TD>LMCN132D</TD>
+    <TD>archived</TD>
+    <TD>2023-07-21T22:43:29</TD>
+  </TR>
+  <TR>
+    <TD>27500</TD>
+    <TD>HRC-I</TD>
+    <TD>12.217767801299</TD>
+    <TD>LMCN132D</TD>
+    <TD>archived</TD>
+    <TD>2023-07-30T16:45:32</TD>
+  </TR>
+</TABLEDATA>
+</DATA>
+</TABLE>
+</RESOURCE>
+</VOTABLE>

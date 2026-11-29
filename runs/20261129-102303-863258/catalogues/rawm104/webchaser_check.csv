@@ -1,0 +1,5 @@
+﻿target,obsid,crosscheck,webchaser_instrument,webchaser_exposure_ks,webchaser_target,webchaser_status,webchaser_date,csc_source_count,footprint_instrument,footprint_exposure_ks,instrument_agrees,exposure_difference_ks,exposure_agrees
+M104 GC 004,407,webchaser_only_no_csc_source_in_region,ACIS-S,1.76600761,NGC4594,archived,1999-12-20T14:22:46,0,ACIS-S,1.77,True,-0.00399239,True
+M104 GC 004,1586,both,ACIS-S,18.5145509,NGC4594,archived,2001-05-31T03:57:07,1,ACIS-S,18.51,True,0.0045509,True
+M104 GC 004,9532,both,ACIS-I,84.91313729,SOMBRERO,archived,2008-04-29T19:54:39,1,ACIS-I,84.91,True,0.00313729,True
+M104 GC 004,9533,both,ACIS-I,88.97316977,SOMBRERO,archived,2008-12-02T12:49:22,1,ACIS-I,88.97,True,0.00316977,True

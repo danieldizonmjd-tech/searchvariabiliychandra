@@ -1,0 +1,270 @@
+<?xml version='1.0'?>
+<VOTABLE version="1.2"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.2 http://www.ivoa.net/xml/VOTable/v1.2"
+ xmlns="http://www.ivoa.net/xml/VOTable/v1.2">
+<!--
+ !  VOTable written by STIL version 3.0-3 (edu.harvard.cfa.tap.out.TapVOTableWriter)
+ !  at 2026-11-10T00:11:13
+ !-->
+<RESOURCE type="results">
+<INFO name='QUERY_STATUS' value='OK'/>
+<TABLE name="results">
+<FIELD datatype="int" name="obsid" ucd="meta.id">
+<DESCRIPTION>Chandra observation identifier</DESCRIPTION>
+<VALUES null='-2147483648'/>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="instrument" ucd="meta.id;instr">
+<DESCRIPTION>Instrument: ACIS, ACIS-I, ACIS-S, HRC, HRC-I, HRC-S</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="exposure_time" ucd="time.duration;obs.exposure" unit="ks">
+<DESCRIPTION>Total exposure time</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="target_name" ucd="meta.id;src">
+<DESCRIPTION>Target name</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="status" ucd="meta.code.qual">
+<DESCRIPTION>Observation status: unobserved, scheduled, observed, archived</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="start_date" ucd="time.start" xtype="adql:TIMESTAMP">
+<DESCRIPTION>Start date of the observation (UTC)</DESCRIPTION>
+</FIELD>
+<DATA>
+<TABLEDATA>
+  <TR>
+    <TD>2935</TD>
+    <TD>HRC-I</TD>
+    <TD>1.7572193516708</TD>
+    <TD>NGC1313SAANDSB</TD>
+    <TD>archived</TD>
+    <TD>2002-09-19T09:19:41</TD>
+  </TR>
+  <TR>
+    <TD>2950</TD>
+    <TD>ACIS-S</TD>
+    <TD>19.901562387293</TD>
+    <TD>NGC1313</TD>
+    <TD>archived</TD>
+    <TD>2002-10-13T20:05:31</TD>
+  </TR>
+  <TR>
+    <TD>3550</TD>
+    <TD>ACIS-I</TD>
+    <TD>14.571520198475</TD>
+    <TD>NGC1313</TD>
+    <TD>archived</TD>
+    <TD>2002-11-09T19:13:31</TD>
+  </TR>
+  <TR>
+    <TD>3551</TD>
+    <TD>ACIS-I</TD>
+    <TD>14.827438051049999</TD>
+    <TD>NGC1313</TD>
+    <TD>archived</TD>
+    <TD>2003-10-02T09:46:10</TD>
+  </TR>
+  <TR>
+    <TD>4747</TD>
+    <TD>ACIS-S</TD>
+    <TD>5.2847077617095</TD>
+    <TD>NGC1313X-1</TD>
+    <TD>archived</TD>
+    <TD>2003-11-17T06:01:08</TD>
+  </TR>
+  <TR>
+    <TD>4748</TD>
+    <TD>ACIS-S</TD>
+    <TD>5.050840862547</TD>
+    <TD>NGC1313X-1</TD>
+    <TD>archived</TD>
+    <TD>2004-02-22T02:41:32</TD>
+  </TR>
+  <TR>
+    <TD>4749</TD>
+    <TD>ACIS-S</TD>
+    <TD>5.2180289747219</TD>
+    <TD>NGC1313X-2</TD>
+    <TD>archived</TD>
+    <TD>2004-03-10T04:50:49</TD>
+  </TR>
+  <TR>
+    <TD>4750</TD>
+    <TD>ACIS-S</TD>
+    <TD>4.6531091430573</TD>
+    <TD>NGC1313X-2</TD>
+    <TD>archived</TD>
+    <TD>2004-02-22T04:24:30</TD>
+  </TR>
+  <TR>
+    <TD>9120</TD>
+    <TD>ACIS-S</TD>
+    <TD>5.0609284798695</TD>
+    <TD>SN1978K</TD>
+    <TD>archived</TD>
+    <TD>2007-12-24T09:09:57</TD>
+  </TR>
+  <TR>
+    <TD>14676</TD>
+    <TD>ACIS-I</TD>
+    <TD>9.8449386250478</TD>
+    <TD>NGC1313</TD>
+    <TD>archived</TD>
+    <TD>2012-12-17T09:47:50</TD>
+  </TR>
+  <TR>
+    <TD>15594</TD>
+    <TD>ACIS-I</TD>
+    <TD>9.8416056318267</TD>
+    <TD>NGC1313</TD>
+    <TD>archived</TD>
+    <TD>2012-12-23T16:11:10</TD>
+  </TR>
+  <TR>
+    <TD>19712</TD>
+    <TD>ACIS-S</TD>
+    <TD>49.313159473994006</TD>
+    <TD>NGC1313X-1</TD>
+    <TD>archived</TD>
+    <TD>2017-07-18T13:54:26</TD>
+  </TR>
+  <TR>
+    <TD>19713</TD>
+    <TD>ACIS-S</TD>
+    <TD>31.512650729984998</TD>
+    <TD>NGC1313X-1</TD>
+    <TD>archived</TD>
+    <TD>2017-09-26T04:57:03</TD>
+  </TR>
+  <TR>
+    <TD>19714</TD>
+    <TD>ACIS-S</TD>
+    <TD>19.696196576171</TD>
+    <TD>NGC1313X-1</TD>
+    <TD>archived</TD>
+    <TD>2017-08-03T12:16:32</TD>
+  </TR>
+  <TR>
+    <TD>19927</TD>
+    <TD>ACIS-S</TD>
+    <TD>24.634463378954997</TD>
+    <TD>NGC1313X-1</TD>
+    <TD>archived</TD>
+    <TD>2017-08-05T06:29:27</TD>
+  </TR>
+  <TR>
+    <TD>19928</TD>
+    <TD>ACIS-S</TD>
+    <TD>21.326488111831</TD>
+    <TD>NGC1313X-1</TD>
+    <TD>archived</TD>
+    <TD>2017-08-28T02:38:57</TD>
+  </TR>
+  <TR>
+    <TD>19929</TD>
+    <TD>ACIS-S</TD>
+    <TD>17.718362271281</TD>
+    <TD>NGC1313X-1</TD>
+    <TD>archived</TD>
+    <TD>2017-07-03T07:48:00</TD>
+  </TR>
+  <TR>
+    <TD>19930</TD>
+    <TD>ACIS-S</TD>
+    <TD>45.755585308968</TD>
+    <TD>NGC1313X-1</TD>
+    <TD>archived</TD>
+    <TD>2018-02-14T17:28:59</TD>
+  </TR>
+  <TR>
+    <TD>19932</TD>
+    <TD>ACIS-S</TD>
+    <TD>50.085864743969005</TD>
+    <TD>NGC1313X-1</TD>
+    <TD>archived</TD>
+    <TD>2017-11-22T03:38:25</TD>
+  </TR>
+  <TR>
+    <TD>19933</TD>
+    <TD>ACIS-S</TD>
+    <TD>24.874583837695997</TD>
+    <TD>NGC1313X-1</TD>
+    <TD>archived</TD>
+    <TD>2017-12-19T21:08:45</TD>
+  </TR>
+  <TR>
+    <TD>20105</TD>
+    <TD>ACIS-S</TD>
+    <TD>31.10507784607</TD>
+    <TD>NGC1313X-1</TD>
+    <TD>archived</TD>
+    <TD>2017-07-06T05:05:05</TD>
+  </TR>
+  <TR>
+    <TD>20125</TD>
+    <TD>ACIS-S</TD>
+    <TD>25.04519574259</TD>
+    <TD>NGC1313X-1</TD>
+    <TD>archived</TD>
+    <TD>2017-08-01T16:30:34</TD>
+  </TR>
+  <TR>
+    <TD>20126</TD>
+    <TD>ACIS-S</TD>
+    <TD>27.101229611945</TD>
+    <TD>NGC1313X-1</TD>
+    <TD>archived</TD>
+    <TD>2017-08-02T15:33:44</TD>
+  </TR>
+  <TR>
+    <TD>20637</TD>
+    <TD>ACIS-S</TD>
+    <TD>27.594895876849</TD>
+    <TD>NGC1313X-1</TD>
+    <TD>archived</TD>
+    <TD>2017-09-24T14:27:14</TD>
+  </TR>
+  <TR>
+    <TD>20729</TD>
+    <TD>ACIS-S</TD>
+    <TD>9.821659509311699</TD>
+    <TD>NGC1313X-1</TD>
+    <TD>archived</TD>
+    <TD>2017-09-16T14:47:43</TD>
+  </TR>
+  <TR>
+    <TD>20730</TD>
+    <TD>ACIS-S</TD>
+    <TD>28.661360789024002</TD>
+    <TD>NGC1313X-1</TD>
+    <TD>archived</TD>
+    <TD>2017-12-13T15:05:12</TD>
+  </TR>
+  <TR>
+    <TD>20798</TD>
+    <TD>ACIS-S</TD>
+    <TD>17.279194590162998</TD>
+    <TD>NGC1313X-1</TD>
+    <TD>archived</TD>
+    <TD>2017-09-29T21:19:51</TD>
+  </TR>
+  <TR>
+    <TD>20885</TD>
+    <TD>ACIS-S</TD>
+    <TD>19.785762192886</TD>
+    <TD>NGC1313X-1</TD>
+    <TD>archived</TD>
+    <TD>2017-12-14T11:02:54</TD>
+  </TR>
+  <TR>
+    <TD>20886</TD>
+    <TD>ACIS-S</TD>
+    <TD>9.8250713632752</TD>
+    <TD>NGC1313X-1</TD>
+    <TD>archived</TD>
+    <TD>2017-12-18T04:58:16</TD>
+  </TR>
+</TABLEDATA>
+</DATA>
+</TABLE>
+</RESOURCE>
+</VOTABLE>

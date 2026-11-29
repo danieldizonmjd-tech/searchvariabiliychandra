@@ -1,0 +1,134 @@
+<?xml version='1.0'?>
+<VOTABLE version="1.2"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.2 http://www.ivoa.net/xml/VOTable/v1.2"
+ xmlns="http://www.ivoa.net/xml/VOTable/v1.2">
+<!--
+ !  VOTable written by STIL version 3.0-3 (edu.harvard.cfa.tap.out.TapVOTableWriter)
+ !  at 2026-11-01T04:56:21
+ !-->
+<RESOURCE type="results">
+<INFO name='QUERY_STATUS' value='OK'/>
+<TABLE name="results">
+<FIELD datatype="int" name="obsid" ucd="meta.id">
+<DESCRIPTION>Chandra observation identifier</DESCRIPTION>
+<VALUES null='-2147483648'/>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="instrument" ucd="meta.id;instr">
+<DESCRIPTION>Instrument: ACIS, ACIS-I, ACIS-S, HRC, HRC-I, HRC-S</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="exposure_time" ucd="time.duration;obs.exposure" unit="ks">
+<DESCRIPTION>Total exposure time</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="target_name" ucd="meta.id;src">
+<DESCRIPTION>Target name</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="status" ucd="meta.code.qual">
+<DESCRIPTION>Observation status: unobserved, scheduled, observed, archived</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="start_date" ucd="time.start" xtype="adql:TIMESTAMP">
+<DESCRIPTION>Start date of the observation (UTC)</DESCRIPTION>
+</FIELD>
+<DATA>
+<TABLEDATA>
+  <TR>
+    <TD>675</TD>
+    <TD>ACIS-S</TD>
+    <TD>19.804883040015</TD>
+    <TD>4U2127+119</TD>
+    <TD>archived</TD>
+    <TD>2000-08-24T04:23:22</TD>
+  </TR>
+  <TR>
+    <TD>1903</TD>
+    <TD>HRC-I</TD>
+    <TD>9.096261112280299</TD>
+    <TD>M15</TD>
+    <TD>archived</TD>
+    <TD>2001-07-13T07:06:39</TD>
+  </TR>
+  <TR>
+    <TD>2412</TD>
+    <TD>HRC-I</TD>
+    <TD>8.820704420592</TD>
+    <TD>M15</TD>
+    <TD>archived</TD>
+    <TD>2001-08-03T16:23:31</TD>
+  </TR>
+  <TR>
+    <TD>2413</TD>
+    <TD>HRC-I</TD>
+    <TD>10.789622369901</TD>
+    <TD>M15</TD>
+    <TD>archived</TD>
+    <TD>2001-08-22T04:56:03</TD>
+  </TR>
+  <TR>
+    <TD>4572</TD>
+    <TD>ACIS-S</TD>
+    <TD>59.166227214054004</TD>
+    <TD>CL*NGC7078AC185</TD>
+    <TD>archived</TD>
+    <TD>2004-04-17T11:09:33</TD>
+  </TR>
+  <TR>
+    <TD>9584</TD>
+    <TD>HRC-I</TD>
+    <TD>2.1493621486667998</TD>
+    <TD>M15</TD>
+    <TD>archived</TD>
+    <TD>2007-09-05T15:01:50</TD>
+  </TR>
+  <TR>
+    <TD>11029</TD>
+    <TD>ACIS-S</TD>
+    <TD>34.182410456976</TD>
+    <TD>M15</TD>
+    <TD>archived</TD>
+    <TD>2009-08-26T04:44:02</TD>
+  </TR>
+  <TR>
+    <TD>11030</TD>
+    <TD>ACIS-S</TD>
+    <TD>49.215214686018996</TD>
+    <TD>M15</TD>
+    <TD>archived</TD>
+    <TD>2009-09-23T00:23:33</TD>
+  </TR>
+  <TR>
+    <TD>11886</TD>
+    <TD>ACIS-S</TD>
+    <TD>13.620516820446</TD>
+    <TD>M15</TD>
+    <TD>archived</TD>
+    <TD>2009-08-28T01:00:28</TD>
+  </TR>
+  <TR>
+    <TD>13420</TD>
+    <TD>HRC-I</TD>
+    <TD>1.449045527325</TD>
+    <TD>M15</TD>
+    <TD>archived</TD>
+    <TD>2011-05-30T16:35:32</TD>
+  </TR>
+  <TR>
+    <TD>13710</TD>
+    <TD>ACIS-S</TD>
+    <TD>4.876899338158499</TD>
+    <TD>M15</TD>
+    <TD>archived</TD>
+    <TD>2012-09-18T01:35:09</TD>
+  </TR>
+  <TR>
+    <TD>27459</TD>
+    <TD>ACIS-S</TD>
+    <TD>9.3278685494603</TD>
+    <TD>M15X-2</TD>
+    <TD>archived</TD>
+    <TD>2022-09-27T05:05:45</TD>
+  </TR>
+</TABLEDATA>
+</DATA>
+</TABLE>
+</RESOURCE>
+</VOTABLE>

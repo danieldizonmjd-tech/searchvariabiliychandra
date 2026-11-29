@@ -15,10 +15,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 folder = os.path.dirname(os.path.abspath(__file__))
-study_folder = os.path.join(os.path.dirname(folder), "projects", "m104")
-images = os.path.join(study_folder, "images")
-plots = os.path.join(study_folder, "plots")
-os.makedirs(plots, exist_ok=True)
+images = os.path.join(folder, "saved", "m104-map")
 with open(os.path.join(images, "m104-analysis.json"), encoding="utf-8") as handle:
     data = json.load(handle)
 
@@ -169,7 +166,7 @@ wide.set_title("M104 globular clusters and Chandra observations", pad=10)
 
 handles = [matched_points, other_points, outside_points]
 fig.legend(handles=handles, loc="lower center", bbox_to_anchor=(0.54, 0.015),ncol=3, frameon=False, fontsize=9, columnspacing=1.2,handletextpad=0.5)
-output = os.path.join(plots, "m104-full-field.png")
+output = os.path.join(folder, "m104-full-field.png")
 fig.savefig(output, dpi=300)
 plt.close(fig)
 print("Saved", output)
@@ -186,7 +183,7 @@ label(zoom, "GC 115", zoom_center, (2.8, 2.7), "#fff0c5")
 zoom.set(xlim=(-6, 6), ylim=(-6, 6), xticks=(-6, -3, 0, 3, 6), yticks=(-6, -3, 0, 3, 6),xlabel="West offset ~ arcmin", ylabel="North offset ~ arcmin")
 zoom.set_title("M104 central region (12′ × 12′)", pad=10)
 fig.legend(handles=[matched_points, other_points], labels=["X-ray candidate", "Other clusters"],loc="lower center", bbox_to_anchor=(0.54, 0.015),ncol=2, frameon=False, fontsize=9, columnspacing=1.3, handletextpad=0.5)
-output = os.path.join(plots, "m104-central-region.png")
+output = os.path.join(folder, "m104-central-region.png")
 fig.savefig(output, dpi=300)
 plt.close(fig)
 print("Saved", output)
@@ -213,7 +210,7 @@ assert len(drawn) == 2
 detail.text(-6.9, 6.5, "5″ match radius", color="white", fontsize=10)
 detail.set(xlim=(-7.5, 7.5), ylim=(-7.5, 7.5), xticks=(-6, -3, 0, 3, 6), yticks=(-6, -3, 0, 3, 6), xlabel="West offset ~ arcsec", ylabel="North offset ~ arcsec ")
 detail.set_title("M104 GC 115 and nearby X-ray sources", pad=10)
-output = os.path.join(plots, "m104-gc115-detail.png")
+output = os.path.join(folder, "m104-gc115-detail.png")
 fig.savefig(output, dpi=300)
 plt.close(fig)
 print("Saved", output)

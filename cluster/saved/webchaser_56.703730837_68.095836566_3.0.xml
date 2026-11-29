@@ -1,0 +1,118 @@
+<?xml version='1.0'?>
+<VOTABLE version="1.2"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.2 http://www.ivoa.net/xml/VOTable/v1.2"
+ xmlns="http://www.ivoa.net/xml/VOTable/v1.2">
+<!--
+ !  VOTable written by STIL version 3.0-3 (edu.harvard.cfa.tap.out.TapVOTableWriter)
+ !  at 2026-11-01T10:24:39
+ !-->
+<RESOURCE type="results">
+<INFO name='QUERY_STATUS' value='OK'/>
+<TABLE name="results">
+<FIELD datatype="int" name="obsid" ucd="meta.id">
+<DESCRIPTION>Chandra observation identifier</DESCRIPTION>
+<VALUES null='-2147483648'/>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="instrument" ucd="meta.id;instr">
+<DESCRIPTION>Instrument: ACIS, ACIS-I, ACIS-S, HRC, HRC-I, HRC-S</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="exposure_time" ucd="time.duration;obs.exposure" unit="ks">
+<DESCRIPTION>Total exposure time</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="target_name" ucd="meta.id;src">
+<DESCRIPTION>Target name</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="status" ucd="meta.code.qual">
+<DESCRIPTION>Observation status: unobserved, scheduled, observed, archived</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="start_date" ucd="time.start" xtype="adql:TIMESTAMP">
+<DESCRIPTION>Start date of the observation (UTC)</DESCRIPTION>
+</FIELD>
+<DATA>
+<TABLEDATA>
+  <TR>
+    <TD>2916</TD>
+    <TD>ACIS-S</TD>
+    <TD>9.3366078513623</TD>
+    <TD>IC342X-1</TD>
+    <TD>archived</TD>
+    <TD>2002-04-29T14:41:20</TD>
+  </TR>
+  <TR>
+    <TD>2936</TD>
+    <TD>HRC-I</TD>
+    <TD>2.7480914796350997</TD>
+    <TD>IC342S1ANDS2</TD>
+    <TD>archived</TD>
+    <TD>2002-09-15T05:16:11</TD>
+  </TR>
+  <TR>
+    <TD>6902</TD>
+    <TD>HRC-I</TD>
+    <TD>12.053231229255</TD>
+    <TD>IC342</TD>
+    <TD>archived</TD>
+    <TD>2006-04-02T15:15:44</TD>
+  </TR>
+  <TR>
+    <TD>7069</TD>
+    <TD>ACIS-S</TD>
+    <TD>57.802680405762004</TD>
+    <TD>IC342X-1</TD>
+    <TD>archived</TD>
+    <TD>2006-11-12T14:24:47</TD>
+  </TR>
+  <TR>
+    <TD>13686</TD>
+    <TD>ACIS-S</TD>
+    <TD>9.1338893301946</TD>
+    <TD>IC342X-1</TD>
+    <TD>archived</TD>
+    <TD>2012-10-29T07:10:25</TD>
+  </TR>
+  <TR>
+    <TD>22478</TD>
+    <TD>ACIS-I</TD>
+    <TD>19.697952619252</TD>
+    <TD>IC342CENTER</TD>
+    <TD>archived</TD>
+    <TD>2020-05-09T14:26:34</TD>
+  </TR>
+  <TR>
+    <TD>22479</TD>
+    <TD>ACIS-I</TD>
+    <TD>40.53220620543701</TD>
+    <TD>IC342NE</TD>
+    <TD>archived</TD>
+    <TD>2019-12-07T16:55:39</TD>
+  </TR>
+  <TR>
+    <TD>22480</TD>
+    <TD>ACIS-I</TD>
+    <TD>44.469696978715</TD>
+    <TD>IC342NW</TD>
+    <TD>archived</TD>
+    <TD>2020-07-13T20:45:18</TD>
+  </TR>
+  <TR>
+    <TD>22481</TD>
+    <TD>ACIS-I</TD>
+    <TD>44.386592959786</TD>
+    <TD>IC342SW</TD>
+    <TD>archived</TD>
+    <TD>2021-08-12T19:34:44</TD>
+  </TR>
+  <TR>
+    <TD>22482</TD>
+    <TD>ACIS-I</TD>
+    <TD>44.469234762941994</TD>
+    <TD>IC342SE</TD>
+    <TD>archived</TD>
+    <TD>2020-04-21T05:25:56</TD>
+  </TR>
+</TABLEDATA>
+</DATA>
+</TABLE>
+</RESOURCE>
+</VOTABLE>

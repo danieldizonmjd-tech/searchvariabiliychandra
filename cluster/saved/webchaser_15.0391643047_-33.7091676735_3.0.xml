@@ -1,0 +1,214 @@
+<?xml version='1.0'?>
+<VOTABLE version="1.2"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.2 http://www.ivoa.net/xml/VOTable/v1.2"
+ xmlns="http://www.ivoa.net/xml/VOTable/v1.2">
+<!--
+ !  VOTable written by STIL version 3.0-3 (edu.harvard.cfa.tap.out.TapVOTableWriter)
+ !  at 2026-11-01T10:21:42
+ !-->
+<RESOURCE type="results">
+<INFO name='QUERY_STATUS' value='OK'/>
+<TABLE name="results">
+<FIELD datatype="int" name="obsid" ucd="meta.id">
+<DESCRIPTION>Chandra observation identifier</DESCRIPTION>
+<VALUES null='-2147483648'/>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="instrument" ucd="meta.id;instr">
+<DESCRIPTION>Instrument: ACIS, ACIS-I, ACIS-S, HRC, HRC-I, HRC-S</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="exposure_time" ucd="time.duration;obs.exposure" unit="ks">
+<DESCRIPTION>Total exposure time</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="target_name" ucd="meta.id;src">
+<DESCRIPTION>Target name</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="status" ucd="meta.code.qual">
+<DESCRIPTION>Observation status: unobserved, scheduled, observed, archived</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="start_date" ucd="time.start" xtype="adql:TIMESTAMP">
+<DESCRIPTION>Start date of the observation (UTC)</DESCRIPTION>
+</FIELD>
+<DATA>
+<TABLEDATA>
+  <TR>
+    <TD>4698</TD>
+    <TD>ACIS-S</TD>
+    <TD>6.0598819906061</TD>
+    <TD>SCULPTORDWARFSPHEROIDAL</TD>
+    <TD>archived</TD>
+    <TD>2004-04-26T08:33:34</TD>
+  </TR>
+  <TR>
+    <TD>4699</TD>
+    <TD>ACIS-S</TD>
+    <TD>6.2747266075828</TD>
+    <TD>SCULPTORDWARFSPHEROIDAL</TD>
+    <TD>archived</TD>
+    <TD>2004-05-07T04:39:34</TD>
+  </TR>
+  <TR>
+    <TD>4700</TD>
+    <TD>ACIS-S</TD>
+    <TD>6.1041147058659995</TD>
+    <TD>SCULPTORDWARFSPHEROIDAL</TD>
+    <TD>archived</TD>
+    <TD>2004-05-17T10:26:45</TD>
+  </TR>
+  <TR>
+    <TD>4701</TD>
+    <TD>ACIS-S</TD>
+    <TD>6.069360429590399</TD>
+    <TD>SCULPTORDWARFSPHEROIDAL</TD>
+    <TD>archived</TD>
+    <TD>2004-05-30T22:16:43</TD>
+  </TR>
+  <TR>
+    <TD>4702</TD>
+    <TD>ACIS-S</TD>
+    <TD>5.8829511295665995</TD>
+    <TD>SCULPTORDWARFSPHEROIDAL</TD>
+    <TD>archived</TD>
+    <TD>2004-06-12T14:19:32</TD>
+  </TR>
+  <TR>
+    <TD>4703</TD>
+    <TD>ACIS-S</TD>
+    <TD>5.8797916499050995</TD>
+    <TD>SCULPTORDWARFSPHEROIDAL</TD>
+    <TD>archived</TD>
+    <TD>2004-06-27T20:08:18</TD>
+  </TR>
+  <TR>
+    <TD>4704</TD>
+    <TD>ACIS-S</TD>
+    <TD>5.9145459261808</TD>
+    <TD>SCULPTORDWARFSPHEROIDAL</TD>
+    <TD>archived</TD>
+    <TD>2004-07-12T01:08:02</TD>
+  </TR>
+  <TR>
+    <TD>4705</TD>
+    <TD>ACIS-S</TD>
+    <TD>5.8323994549838</TD>
+    <TD>SCULPTORDWARFSPHEROIDAL</TD>
+    <TD>archived</TD>
+    <TD>2004-07-24T07:51:23</TD>
+  </TR>
+  <TR>
+    <TD>4706</TD>
+    <TD>ACIS-S</TD>
+    <TD>6.0756793889133</TD>
+    <TD>SCULPTORDWARFSPHEROIDAL</TD>
+    <TD>archived</TD>
+    <TD>2004-08-04T11:08:39</TD>
+  </TR>
+  <TR>
+    <TD>4707</TD>
+    <TD>ACIS-S</TD>
+    <TD>5.8821939758526005</TD>
+    <TD>SCULPTORDWARFSPHEROIDAL</TD>
+    <TD>archived</TD>
+    <TD>2004-08-17T04:52:59</TD>
+  </TR>
+  <TR>
+    <TD>4708</TD>
+    <TD>ACIS-S</TD>
+    <TD>5.8797916499050995</TD>
+    <TD>SCULPTORDWARFSPHEROIDAL</TD>
+    <TD>archived</TD>
+    <TD>2004-08-31T05:46:02</TD>
+  </TR>
+  <TR>
+    <TD>4709</TD>
+    <TD>ACIS-S</TD>
+    <TD>6.0914767872204</TD>
+    <TD>SCULPTORDWARFSPHEROIDAL</TD>
+    <TD>archived</TD>
+    <TD>2004-09-16T03:47:43</TD>
+  </TR>
+  <TR>
+    <TD>4710</TD>
+    <TD>ACIS-S</TD>
+    <TD>5.8829511295665995</TD>
+    <TD>SCULPTORDWARFSPHEROIDAL</TD>
+    <TD>archived</TD>
+    <TD>2004-10-01T10:50:52</TD>
+  </TR>
+  <TR>
+    <TD>4711</TD>
+    <TD>ACIS-S</TD>
+    <TD>5.8797916499050995</TD>
+    <TD>SCULPTORDWARFSPHEROIDAL</TD>
+    <TD>archived</TD>
+    <TD>2004-10-11T14:32:47</TD>
+  </TR>
+  <TR>
+    <TD>4712</TD>
+    <TD>ACIS-S</TD>
+    <TD>6.0819983482361</TD>
+    <TD>SCULPTORDWARFSPHEROIDAL</TD>
+    <TD>archived</TD>
+    <TD>2004-10-24T01:32:41</TD>
+  </TR>
+  <TR>
+    <TD>4713</TD>
+    <TD>ACIS-S</TD>
+    <TD>6.0725199092518</TD>
+    <TD>SCULPTORDWARFSPHEROIDAL</TD>
+    <TD>archived</TD>
+    <TD>2004-11-05T02:28:24</TD>
+  </TR>
+  <TR>
+    <TD>4714</TD>
+    <TD>ACIS-S</TD>
+    <TD>6.044084592299</TD>
+    <TD>SCULPTORDWARFSPHEROIDAL</TD>
+    <TD>archived</TD>
+    <TD>2004-11-20T18:48:32</TD>
+  </TR>
+  <TR>
+    <TD>4715</TD>
+    <TD>ACIS-S</TD>
+    <TD>5.6804410172142</TD>
+    <TD>SCULPTORDWARFSPHEROIDAL</TD>
+    <TD>archived</TD>
+    <TD>2004-12-05T06:40:06</TD>
+  </TR>
+  <TR>
+    <TD>4716</TD>
+    <TD>ACIS-S</TD>
+    <TD>6.014223654651</TD>
+    <TD>SCULPTORDWARFSPHEROIDAL</TD>
+    <TD>archived</TD>
+    <TD>2004-12-19T08:46:48</TD>
+  </TR>
+  <TR>
+    <TD>4717</TD>
+    <TD>ACIS-S</TD>
+    <TD>6.0725199092518</TD>
+    <TD>SCULPTORDWARFSPHEROIDAL</TD>
+    <TD>archived</TD>
+    <TD>2004-12-29T23:47:24</TD>
+  </TR>
+  <TR>
+    <TD>4718</TD>
+    <TD>ACIS-S</TD>
+    <TD>6.0598819906061</TD>
+    <TD>SCULPTORDWARFSPHEROIDAL</TD>
+    <TD>archived</TD>
+    <TD>2005-01-10T04:08:34</TD>
+  </TR>
+  <TR>
+    <TD>9555</TD>
+    <TD>ACIS-S</TD>
+    <TD>49.527125154869</TD>
+    <TD>SCULPTORDWARFGALAXY</TD>
+    <TD>archived</TD>
+    <TD>2008-09-12T00:11:10</TD>
+  </TR>
+</TABLEDATA>
+</DATA>
+</TABLE>
+</RESOURCE>
+</VOTABLE>

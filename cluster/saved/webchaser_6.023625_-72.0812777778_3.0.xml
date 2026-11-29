@@ -1,0 +1,206 @@
+<?xml version='1.0'?>
+<VOTABLE version="1.2"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.2 http://www.ivoa.net/xml/VOTable/v1.2"
+ xmlns="http://www.ivoa.net/xml/VOTable/v1.2">
+<!--
+ !  VOTable written by STIL version 3.0-3 (edu.harvard.cfa.tap.out.TapVOTableWriter)
+ !  at 2026-11-01T04:49:24
+ !-->
+<RESOURCE type="results">
+<INFO name='QUERY_STATUS' value='OK'/>
+<TABLE name="results">
+<FIELD datatype="int" name="obsid" ucd="meta.id">
+<DESCRIPTION>Chandra observation identifier</DESCRIPTION>
+<VALUES null='-2147483648'/>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="instrument" ucd="meta.id;instr">
+<DESCRIPTION>Instrument: ACIS, ACIS-I, ACIS-S, HRC, HRC-I, HRC-S</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="exposure_time" ucd="time.duration;obs.exposure" unit="ks">
+<DESCRIPTION>Total exposure time</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="target_name" ucd="meta.id;src">
+<DESCRIPTION>Target name</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="status" ucd="meta.code.qual">
+<DESCRIPTION>Observation status: unobserved, scheduled, observed, archived</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="start_date" ucd="time.start" xtype="adql:TIMESTAMP">
+<DESCRIPTION>Start date of the observation (UTC)</DESCRIPTION>
+</FIELD>
+<DATA>
+<TABLEDATA>
+  <TR>
+    <TD>78</TD>
+    <TD>ACIS-I</TD>
+    <TD>3.8742349147169</TD>
+    <TD>47TUC</TD>
+    <TD>archived</TD>
+    <TD>2000-03-16T07:17:27</TD>
+  </TR>
+  <TR>
+    <TD>953</TD>
+    <TD>ACIS-I</TD>
+    <TD>31.673783753227</TD>
+    <TD>47TUC</TD>
+    <TD>archived</TD>
+    <TD>2000-03-16T08:38:40</TD>
+  </TR>
+  <TR>
+    <TD>954</TD>
+    <TD>ACIS-I</TD>
+    <TD>0.8451315984030701</TD>
+    <TD>47TUC</TD>
+    <TD>archived</TD>
+    <TD>2000-03-16T18:01:59</TD>
+  </TR>
+  <TR>
+    <TD>955</TD>
+    <TD>ACIS-I</TD>
+    <TD>31.673783753227</TD>
+    <TD>47TUC</TD>
+    <TD>archived</TD>
+    <TD>2000-03-16T18:32:00</TD>
+  </TR>
+  <TR>
+    <TD>956</TD>
+    <TD>ACIS-I</TD>
+    <TD>4.6910864886042</TD>
+    <TD>47TUC</TD>
+    <TD>archived</TD>
+    <TD>2000-03-17T03:55:20</TD>
+  </TR>
+  <TR>
+    <TD>2735</TD>
+    <TD>ACIS-S</TD>
+    <TD>65.23752893379199</TD>
+    <TD>47TUCANAE</TD>
+    <TD>archived</TD>
+    <TD>2002-09-29T16:57:56</TD>
+  </TR>
+  <TR>
+    <TD>2736</TD>
+    <TD>ACIS-S</TD>
+    <TD>65.24312628281801</TD>
+    <TD>47TUCANAE</TD>
+    <TD>archived</TD>
+    <TD>2002-09-30T13:24:28</TD>
+  </TR>
+  <TR>
+    <TD>2737</TD>
+    <TD>ACIS-S</TD>
+    <TD>65.240697223179</TD>
+    <TD>47TUCANAE</TD>
+    <TD>archived</TD>
+    <TD>2002-10-02T18:50:07</TD>
+  </TR>
+  <TR>
+    <TD>2738</TD>
+    <TD>ACIS-S</TD>
+    <TD>68.77135585174699</TD>
+    <TD>47TUCANAE</TD>
+    <TD>archived</TD>
+    <TD>2002-10-11T01:41:55</TD>
+  </TR>
+  <TR>
+    <TD>3384</TD>
+    <TD>ACIS-S</TD>
+    <TD>5.306953374999099</TD>
+    <TD>47TUCANAE</TD>
+    <TD>archived</TD>
+    <TD>2002-09-30T11:37:18</TD>
+  </TR>
+  <TR>
+    <TD>3385</TD>
+    <TD>ACIS-S</TD>
+    <TD>5.306953374999099</TD>
+    <TD>47TUCANAE</TD>
+    <TD>archived</TD>
+    <TD>2002-10-01T08:12:28</TD>
+  </TR>
+  <TR>
+    <TD>3386</TD>
+    <TD>ACIS-S</TD>
+    <TD>5.5448083366221</TD>
+    <TD>47TUCANAE</TD>
+    <TD>archived</TD>
+    <TD>2002-10-03T13:37:18</TD>
+  </TR>
+  <TR>
+    <TD>3387</TD>
+    <TD>ACIS-S</TD>
+    <TD>5.734614372525599</TD>
+    <TD>47TUCANAE</TD>
+    <TD>archived</TD>
+    <TD>2002-10-11T21:22:09</TD>
+  </TR>
+  <TR>
+    <TD>15747</TD>
+    <TD>ACIS-S</TD>
+    <TD>50.035112812594</TD>
+    <TD>47TUC</TD>
+    <TD>archived</TD>
+    <TD>2014-09-09T19:32:57</TD>
+  </TR>
+  <TR>
+    <TD>15748</TD>
+    <TD>ACIS-S</TD>
+    <TD>16.238294989546002</TD>
+    <TD>47TUC</TD>
+    <TD>archived</TD>
+    <TD>2014-10-02T06:17:00</TD>
+  </TR>
+  <TR>
+    <TD>16527</TD>
+    <TD>ACIS-S</TD>
+    <TD>40.875720558453004</TD>
+    <TD>47TUC</TD>
+    <TD>archived</TD>
+    <TD>2014-09-05T04:38:37</TD>
+  </TR>
+  <TR>
+    <TD>16528</TD>
+    <TD>ACIS-S</TD>
+    <TD>40.283690687859</TD>
+    <TD>47TUC</TD>
+    <TD>archived</TD>
+    <TD>2015-02-02T14:23:34</TD>
+  </TR>
+  <TR>
+    <TD>16529</TD>
+    <TD>ACIS-S</TD>
+    <TD>24.700423009692</TD>
+    <TD>47TUC</TD>
+    <TD>archived</TD>
+    <TD>2014-09-21T07:55:51</TD>
+  </TR>
+  <TR>
+    <TD>17420</TD>
+    <TD>ACIS-S</TD>
+    <TD>9.132184327221799</TD>
+    <TD>47TUC</TD>
+    <TD>archived</TD>
+    <TD>2014-09-30T22:56:03</TD>
+  </TR>
+  <TR>
+    <TD>26229</TD>
+    <TD>ACIS-S</TD>
+    <TD>9.648015152710899</TD>
+    <TD>47TUC</TD>
+    <TD>archived</TD>
+    <TD>2022-01-26T15:20:22</TD>
+  </TR>
+  <TR>
+    <TD>26286</TD>
+    <TD>ACIS-S</TD>
+    <TD>9.8255767867942</TD>
+    <TD>47TUC</TD>
+    <TD>archived</TD>
+    <TD>2022-01-27T02:10:56</TD>
+  </TR>
+</TABLEDATA>
+</DATA>
+</TABLE>
+</RESOURCE>
+</VOTABLE>

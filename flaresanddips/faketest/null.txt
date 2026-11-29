@@ -1,0 +1,30 @@
+PASS  both            got both      expected both  (peak 6.11 sigma)
+PASS  fl              got flare     expected flare  (peak 5.24 sigma)
+PASS  d               got dip       expected dip  (peak 3.37 sigma)
+PASS  g               got no_event  expected no_event  (peak 1.88 sigma)
+PASS  cons            got no_event  expected no_event  (peak 1.61 sigma)
+PASS  0               got empty     expected empty  (peak 0.00 sigma)
+
+10 of 200 null sources have p_global < 0.05
+
+Steady controls at 4 counts/ks (200 curves):
+Single bins: 1 flagged
+Windows, old correction (p < 0.05): 4 flagged
+Windows, simulations (p < 0.05): 11 flagged
+
+Dip recovery: old p < 0.05; simulations p < 0.05:
+10% dip, 1 ks: old 0/20, simulations 0/20 (0%)
+10% dip, 5 ks: old 0/20, simulations 1/20 (5%)
+10% dip, 10 ks: old 0/20, simulations 0/20 (0%)
+25% dip, 1 ks: old 0/20, simulations 0/20 (0%)
+25% dip, 5 ks: old 0/20, simulations 0/20 (0%)
+25% dip, 10 ks: old 0/20, simulations 0/20 (0%)
+50% dip, 1 ks: old 0/20, simulations 0/20 (0%)
+50% dip, 5 ks: old 0/20, simulations 1/20 (5%)
+50% dip, 10 ks: old 3/20, simulations 3/20 (15%)
+75% dip, 1 ks: old 0/20, simulations 0/20 (0%)
+75% dip, 5 ks: old 11/20, simulations 16/20 (80%)
+75% dip, 10 ks: old 20/20, simulations 20/20 (100%)
+100% dip, 1 ks: old 0/20, simulations 0/20 (0%)
+100% dip, 5 ks: old 20/20, simulations 20/20 (100%)
+100% dip, 10 ks: old 20/20, simulations 20/20 (100%)

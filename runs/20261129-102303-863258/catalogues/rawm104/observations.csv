@@ -1,0 +1,5 @@
+﻿target,obsid,instrument,exposure_ks,obs_date,archive_target,aimpoint_ra_deg,aimpoint_dec_deg,grating,center_covered,csc_source_count,archive_link
+M104 GC 004,407,ACIS-S,1.77,1999-12-20T14:22:46.0,NGC 4594,189.995,-11.624444444444444,NONE,False,0,https://cda.harvard.edu/chaser/?obsid=407
+M104 GC 004,1586,ACIS-S,18.51,2001-05-31T03:57:07.0,NGC4594,189.99583333333334,-11.624444444444444,NONE,True,1,https://cda.harvard.edu/chaser/?obsid=1586
+M104 GC 004,9532,ACIS-I,84.91,2008-04-29T19:54:39.0,Sombrero,189.9975,-11.614722222222222,NONE,True,1,https://cda.harvard.edu/chaser/?obsid=9532
+M104 GC 004,9533,ACIS-I,88.97,2008-12-02T12:49:22.0,Sombrero,189.997625,-11.623056,NONE,True,1,https://cda.harvard.edu/chaser/?obsid=9533

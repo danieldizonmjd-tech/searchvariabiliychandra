@@ -1,0 +1,70 @@
+<?xml version='1.0'?>
+<VOTABLE version="1.2"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.2 http://www.ivoa.net/xml/VOTable/v1.2"
+ xmlns="http://www.ivoa.net/xml/VOTable/v1.2">
+<!--
+ !  VOTable written by STIL version 3.0-3 (edu.harvard.cfa.tap.out.TapVOTableWriter)
+ !  at 2026-11-01T10:36:15
+ !-->
+<RESOURCE type="results">
+<INFO name='QUERY_STATUS' value='OK'/>
+<TABLE name="results">
+<FIELD datatype="int" name="obsid" ucd="meta.id">
+<DESCRIPTION>Chandra observation identifier</DESCRIPTION>
+<VALUES null='-2147483648'/>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="instrument" ucd="meta.id;instr">
+<DESCRIPTION>Instrument: ACIS, ACIS-I, ACIS-S, HRC, HRC-I, HRC-S</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="exposure_time" ucd="time.duration;obs.exposure" unit="ks">
+<DESCRIPTION>Total exposure time</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="target_name" ucd="meta.id;src">
+<DESCRIPTION>Target name</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="status" ucd="meta.code.qual">
+<DESCRIPTION>Observation status: unobserved, scheduled, observed, archived</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="start_date" ucd="time.start" xtype="adql:TIMESTAMP">
+<DESCRIPTION>Start date of the observation (UTC)</DESCRIPTION>
+</FIELD>
+<DATA>
+<TABLEDATA>
+  <TR>
+    <TD>2031</TD>
+    <TD>ACIS-S</TD>
+    <TD>26.59649991368</TD>
+    <TD>NGC4449</TD>
+    <TD>archived</TD>
+    <TD>2001-02-04T17:50:46</TD>
+  </TR>
+  <TR>
+    <TD>10125</TD>
+    <TD>ACIS-S</TD>
+    <TD>14.947498278243</TD>
+    <TD>NGC4449-SNR</TD>
+    <TD>archived</TD>
+    <TD>2009-03-04T20:59:44</TD>
+  </TR>
+  <TR>
+    <TD>10875</TD>
+    <TD>ACIS-S</TD>
+    <TD>59.385579716135</TD>
+    <TD>NGC4449-SNR</TD>
+    <TD>archived</TD>
+    <TD>2009-03-07T13:34:18</TD>
+  </TR>
+  <TR>
+    <TD>28776</TD>
+    <TD>HRC-I</TD>
+    <TD>11.73423210593</TD>
+    <TD>NGC4449</TD>
+    <TD>archived</TD>
+    <TD>2025-05-18T00:48:41</TD>
+  </TR>
+</TABLEDATA>
+</DATA>
+</TABLE>
+</RESOURCE>
+</VOTABLE>

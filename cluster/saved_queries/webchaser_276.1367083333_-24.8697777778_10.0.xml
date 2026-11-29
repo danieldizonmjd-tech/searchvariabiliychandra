@@ -1,0 +1,278 @@
+<?xml version='1.0'?>
+<VOTABLE version="1.2"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.2 http://www.ivoa.net/xml/VOTable/v1.2"
+ xmlns="http://www.ivoa.net/xml/VOTable/v1.2">
+<!--
+ !  VOTable written by STIL version 3.0-3 (edu.harvard.cfa.tap.out.TapVOTableWriter)
+ !  at 2026-11-29T02:38:53
+ !-->
+<RESOURCE type="results">
+<INFO name='QUERY_STATUS' value='OK'/>
+<TABLE name="results">
+<FIELD datatype="int" name="obsid" ucd="meta.id">
+<DESCRIPTION>Chandra observation identifier</DESCRIPTION>
+<VALUES null='-2147483648'/>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="instrument" ucd="meta.id;instr">
+<DESCRIPTION>Instrument: ACIS, ACIS-I, ACIS-S, HRC, HRC-I, HRC-S</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="exposure_time" ucd="time.duration;obs.exposure" unit="ks">
+<DESCRIPTION>Total exposure time</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="target_name" ucd="meta.id;src">
+<DESCRIPTION>Target name</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="status" ucd="meta.code.qual">
+<DESCRIPTION>Observation status: unobserved, scheduled, observed, archived</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="start_date" ucd="time.start" xtype="adql:TIMESTAMP">
+<DESCRIPTION>Start date of the observation (UTC)</DESCRIPTION>
+</FIELD>
+<DATA>
+<TABLEDATA>
+  <TR>
+    <TD>2683</TD>
+    <TD>ACIS-S</TD>
+    <TD>14.109082662026001</TD>
+    <TD>M28</TD>
+    <TD>archived</TD>
+    <TD>2002-09-09T16:55:03</TD>
+  </TR>
+  <TR>
+    <TD>2684</TD>
+    <TD>ACIS-S</TD>
+    <TD>12.745861218874001</TD>
+    <TD>M28</TD>
+    <TD>archived</TD>
+    <TD>2002-07-04T18:02:19</TD>
+  </TR>
+  <TR>
+    <TD>2685</TD>
+    <TD>ACIS-S</TD>
+    <TD>13.509811877705001</TD>
+    <TD>M28</TD>
+    <TD>archived</TD>
+    <TD>2002-08-04T23:46:25</TD>
+  </TR>
+  <TR>
+    <TD>2797</TD>
+    <TD>HRC-S</TD>
+    <TD>48.281043255736</TD>
+    <TD>PSRB1821-24</TD>
+    <TD>archived</TD>
+    <TD>2002-11-08T05:40:52</TD>
+  </TR>
+  <TR>
+    <TD>6769</TD>
+    <TD>HRC-S</TD>
+    <TD>40.885048615982</TD>
+    <TD>PSRB1821-24</TD>
+    <TD>archived</TD>
+    <TD>2006-05-27T12:29:17</TD>
+  </TR>
+  <TR>
+    <TD>9132</TD>
+    <TD>ACIS-S</TD>
+    <TD>142.25739673375</TD>
+    <TD>NGC6626</TD>
+    <TD>archived</TD>
+    <TD>2008-08-07T20:45:43</TD>
+  </TR>
+  <TR>
+    <TD>9133</TD>
+    <TD>ACIS-S</TD>
+    <TD>54.455973599673996</TD>
+    <TD>NGC6626</TD>
+    <TD>archived</TD>
+    <TD>2008-08-10T23:50:24</TD>
+  </TR>
+  <TR>
+    <TD>14616</TD>
+    <TD>ACIS-S</TD>
+    <TD>14.794892977794</TD>
+    <TD>M28</TD>
+    <TD>archived</TD>
+    <TD>2013-04-28T19:37:19</TD>
+  </TR>
+  <TR>
+    <TD>15645</TD>
+    <TD>HRC-S</TD>
+    <TD>52.838128300249004</TD>
+    <TD>IGRJ18245-2452</TD>
+    <TD>archived</TD>
+    <TD>2013-04-29T00:13:55</TD>
+  </TR>
+  <TR>
+    <TD>16748</TD>
+    <TD>ACIS-S</TD>
+    <TD>29.655697067461</TD>
+    <TD>M28</TD>
+    <TD>archived</TD>
+    <TD>2015-05-30T02:34:33</TD>
+  </TR>
+  <TR>
+    <TD>16749</TD>
+    <TD>ACIS-S</TD>
+    <TD>29.547454343976998</TD>
+    <TD>M28</TD>
+    <TD>archived</TD>
+    <TD>2015-08-07T20:13:25</TD>
+  </TR>
+  <TR>
+    <TD>16750</TD>
+    <TD>ACIS-S</TD>
+    <TD>29.565832109202</TD>
+    <TD>M28</TD>
+    <TD>archived</TD>
+    <TD>2015-11-07T16:05:40</TD>
+  </TR>
+  <TR>
+    <TD>28007</TD>
+    <TD>HRC-S</TD>
+    <TD>12.859103881598</TD>
+    <TD>M28</TD>
+    <TD>archived</TD>
+    <TD>2024-06-17T04:52:47</TD>
+  </TR>
+  <TR>
+    <TD>28865</TD>
+    <TD>HRC-S</TD>
+    <TD>13.85560310869</TD>
+    <TD>M28</TD>
+    <TD>archived</TD>
+    <TD>2024-06-24T16:22:03</TD>
+  </TR>
+  <TR>
+    <TD>28866</TD>
+    <TD>HRC-S</TD>
+    <TD>14.380849484833</TD>
+    <TD>M28</TD>
+    <TD>archived</TD>
+    <TD>2024-07-02T06:06:27</TD>
+  </TR>
+  <TR>
+    <TD>28877</TD>
+    <TD>HRC-S</TD>
+    <TD>12.380981630812</TD>
+    <TD>M28</TD>
+    <TD>archived</TD>
+    <TD>2024-07-08T00:12:54</TD>
+  </TR>
+  <TR>
+    <TD>29445</TD>
+    <TD>ACIS-S</TD>
+    <TD>20.799463341489002</TD>
+    <TD>PSRB1821-24</TD>
+    <TD>archived</TD>
+    <TD>2024-06-13T14:24:03</TD>
+  </TR>
+  <TR>
+    <TD>29456</TD>
+    <TD>HRC-S</TD>
+    <TD>11.878714840963001</TD>
+    <TD>M28</TD>
+    <TD>archived</TD>
+    <TD>2024-06-17T19:09:20</TD>
+  </TR>
+  <TR>
+    <TD>29457</TD>
+    <TD>HRC-S</TD>
+    <TD>14.279475229562</TD>
+    <TD>M28</TD>
+    <TD>archived</TD>
+    <TD>2024-06-19T01:53:34</TD>
+  </TR>
+  <TR>
+    <TD>29458</TD>
+    <TD>HRC-S</TD>
+    <TD>14.475104480091</TD>
+    <TD>M28</TD>
+    <TD>archived</TD>
+    <TD>2024-06-20T08:01:55</TD>
+  </TR>
+  <TR>
+    <TD>29459</TD>
+    <TD>HRC-S</TD>
+    <TD>14.483836038814001</TD>
+    <TD>M28</TD>
+    <TD>archived</TD>
+    <TD>2024-06-22T09:07:21</TD>
+  </TR>
+  <TR>
+    <TD>29460</TD>
+    <TD>HRC-S</TD>
+    <TD>10.367494750322999</TD>
+    <TD>M28</TD>
+    <TD>archived</TD>
+    <TD>2024-06-23T01:12:48</TD>
+  </TR>
+  <TR>
+    <TD>29467</TD>
+    <TD>HRC-S</TD>
+    <TD>13.856772452682</TD>
+    <TD>M28</TD>
+    <TD>archived</TD>
+    <TD>2024-06-25T09:14:13</TD>
+  </TR>
+  <TR>
+    <TD>29468</TD>
+    <TD>HRC-S</TD>
+    <TD>13.900101370726999</TD>
+    <TD>M28</TD>
+    <TD>archived</TD>
+    <TD>2024-06-29T13:46:26</TD>
+  </TR>
+  <TR>
+    <TD>29469</TD>
+    <TD>HRC-S</TD>
+    <TD>9.949099459572802</TD>
+    <TD>M28</TD>
+    <TD>archived</TD>
+    <TD>2024-06-30T12:12:11</TD>
+  </TR>
+  <TR>
+    <TD>29472</TD>
+    <TD>HRC-S</TD>
+    <TD>14.342512942368</TD>
+    <TD>M28</TD>
+    <TD>archived</TD>
+    <TD>2024-07-03T04:17:31</TD>
+  </TR>
+  <TR>
+    <TD>29473</TD>
+    <TD>HRC-S</TD>
+    <TD>14.374420553233</TD>
+    <TD>M28</TD>
+    <TD>archived</TD>
+    <TD>2024-07-03T21:16:59</TD>
+  </TR>
+  <TR>
+    <TD>29474</TD>
+    <TD>HRC-S</TD>
+    <TD>14.373078292986</TD>
+    <TD>M28</TD>
+    <TD>archived</TD>
+    <TD>2024-07-05T05:03:52</TD>
+  </TR>
+  <TR>
+    <TD>29475</TD>
+    <TD>HRC-S</TD>
+    <TD>9.865334915857</TD>
+    <TD>M28</TD>
+    <TD>archived</TD>
+    <TD>2024-07-05T18:37:44</TD>
+  </TR>
+  <TR>
+    <TD>29480</TD>
+    <TD>HRC-S</TD>
+    <TD>13.393726541071</TD>
+    <TD>M28</TD>
+    <TD>archived</TD>
+    <TD>2024-07-08T14:07:52</TD>
+  </TR>
+</TABLEDATA>
+</DATA>
+</TABLE>
+</RESOURCE>
+</VOTABLE>

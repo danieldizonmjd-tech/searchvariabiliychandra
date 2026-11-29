@@ -1,0 +1,158 @@
+<?xml version='1.0'?>
+<VOTABLE version="1.2"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.2 http://www.ivoa.net/xml/VOTable/v1.2"
+ xmlns="http://www.ivoa.net/xml/VOTable/v1.2">
+<!--
+ !  VOTable written by STIL version 3.0-3 (edu.harvard.cfa.tap.out.TapVOTableWriter)
+ !  at 2026-11-01T10:36:32
+ !-->
+<RESOURCE type="results">
+<INFO name='QUERY_STATUS' value='OK'/>
+<TABLE name="results">
+<FIELD datatype="int" name="obsid" ucd="meta.id">
+<DESCRIPTION>Chandra observation identifier</DESCRIPTION>
+<VALUES null='-2147483648'/>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="instrument" ucd="meta.id;instr">
+<DESCRIPTION>Instrument: ACIS, ACIS-I, ACIS-S, HRC, HRC-I, HRC-S</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="exposure_time" ucd="time.duration;obs.exposure" unit="ks">
+<DESCRIPTION>Total exposure time</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="target_name" ucd="meta.id;src">
+<DESCRIPTION>Target name</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="status" ucd="meta.code.qual">
+<DESCRIPTION>Observation status: unobserved, scheduled, observed, archived</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="start_date" ucd="time.start" xtype="adql:TIMESTAMP">
+<DESCRIPTION>Start date of the observation (UTC)</DESCRIPTION>
+</FIELD>
+<DATA>
+<TABLEDATA>
+  <TR>
+    <TD>1579</TD>
+    <TD>ACIS-S</TD>
+    <TD>19.51926543914</TD>
+    <TD>NGC4485/NGC4490</TD>
+    <TD>archived</TD>
+    <TD>2000-11-03T01:24:04</TD>
+  </TR>
+  <TR>
+    <TD>4725</TD>
+    <TD>ACIS-S</TD>
+    <TD>38.466606922517</TD>
+    <TD>NGC4485/NGC4490</TD>
+    <TD>archived</TD>
+    <TD>2004-07-29T20:43:39</TD>
+  </TR>
+  <TR>
+    <TD>4726</TD>
+    <TD>ACIS-S</TD>
+    <TD>39.632179596646</TD>
+    <TD>NGC4485/NGC4490</TD>
+    <TD>archived</TD>
+    <TD>2004-11-20T06:30:59</TD>
+  </TR>
+  <TR>
+    <TD>20999</TD>
+    <TD>ACIS-S</TD>
+    <TD>14.886121567573998</TD>
+    <TD>SN2008AX</TD>
+    <TD>archived</TD>
+    <TD>2018-11-06T02:32:44</TD>
+  </TR>
+  <TR>
+    <TD>23482</TD>
+    <TD>ACIS-S</TD>
+    <TD>28.682777262713003</TD>
+    <TD>NGC4485/NGC4490</TD>
+    <TD>archived</TD>
+    <TD>2020-11-27T03:07:14</TD>
+  </TR>
+  <TR>
+    <TD>23483</TD>
+    <TD>ACIS-S</TD>
+    <TD>29.568720860456</TD>
+    <TD>NGC4485/NGC4490</TD>
+    <TD>archived</TD>
+    <TD>2020-12-27T12:32:22</TD>
+  </TR>
+  <TR>
+    <TD>23484</TD>
+    <TD>ACIS-S</TD>
+    <TD>29.565920678882</TD>
+    <TD>NGC4485/NGC4490</TD>
+    <TD>archived</TD>
+    <TD>2021-01-24T18:21:01</TD>
+  </TR>
+  <TR>
+    <TD>23485</TD>
+    <TD>ACIS-S</TD>
+    <TD>32.237984373767</TD>
+    <TD>NGC4485/NGC4490</TD>
+    <TD>archived</TD>
+    <TD>2021-02-21T00:46:41</TD>
+  </TR>
+  <TR>
+    <TD>23486</TD>
+    <TD>ACIS-S</TD>
+    <TD>29.661816059942996</TD>
+    <TD>NGC4485/NGC4490</TD>
+    <TD>archived</TD>
+    <TD>2021-03-19T12:33:11</TD>
+  </TR>
+  <TR>
+    <TD>23487</TD>
+    <TD>ACIS-S</TD>
+    <TD>29.572730181739</TD>
+    <TD>NGC4485/NGC4490</TD>
+    <TD>archived</TD>
+    <TD>2021-04-18T07:32:59</TD>
+  </TR>
+  <TR>
+    <TD>23488</TD>
+    <TD>ACIS-S</TD>
+    <TD>29.568402612817998</TD>
+    <TD>NGC4485/NGC4490</TD>
+    <TD>archived</TD>
+    <TD>2021-05-15T01:54:53</TD>
+  </TR>
+  <TR>
+    <TD>23489</TD>
+    <TD>ACIS-S</TD>
+    <TD>29.685820080531</TD>
+    <TD>NGC4485/NGC4490</TD>
+    <TD>archived</TD>
+    <TD>2021-06-12T13:16:25</TD>
+  </TR>
+  <TR>
+    <TD>23490</TD>
+    <TD>ACIS-S</TD>
+    <TD>29.572052231303</TD>
+    <TD>NGC4485/NGC4490</TD>
+    <TD>archived</TD>
+    <TD>2021-07-08T12:31:44</TD>
+  </TR>
+  <TR>
+    <TD>23491</TD>
+    <TD>ACIS-S</TD>
+    <TD>29.661816059942996</TD>
+    <TD>NGC4485/NGC4490</TD>
+    <TD>archived</TD>
+    <TD>2021-08-06T15:22:42</TD>
+  </TR>
+  <TR>
+    <TD>28115</TD>
+    <TD>ACIS-I</TD>
+    <TD>7.127790267710401</TD>
+    <TD>NGC4485</TD>
+    <TD>archived</TD>
+    <TD>2025-04-15T14:33:48</TD>
+  </TR>
+</TABLEDATA>
+</DATA>
+</TABLE>
+</RESOURCE>
+</VOTABLE>
