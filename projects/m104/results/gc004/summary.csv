@@ -1,0 +1,4 @@
+source_obsid,total_counts,n_bins,peak_sigma,p_global,event_type,tier,p_dip_simulated,p_flare_simulated,bin_event_type
+J124008.236023-113938.36986_9533,50,19,1.988065687405867,0.8892840868697947,no_event,5_nothing_to_see_here,0.8504,0.3986,no_event
+J124008.236023-113938.36986_9532,45,18,1.9601914199744899,0.8995215773698387,no_event,5_nothing_to_see_here,0.1696,0.401,no_event
+J124008.236023-113938.36986_1586,2,4,1.4762659237793199,0.5594900727954685,flare,5_nothing_to_see_here,0.7572,0.0456,no_event
